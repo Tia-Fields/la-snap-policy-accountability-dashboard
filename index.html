@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Invest in Louisiana | SNAP Policy Accountability Dashboard</title>
+  <title>Invest in Louisiana | SNAP Child Impact Dashboard</title>
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
@@ -18,23 +18,11 @@
           boxShadow: { soft: '0 20px 60px rgba(15, 23, 42, 0.12)' },
           colors: {
             brand: {
-              50: '#f0f7f6',
-              100: '#d9e9e6',
-              200: '#b3d3cc',
-              300: '#6bc4a6',
-              400: '#3da594',
-              500: '#006b54',
-              600: '#005c48',
-              700: '#005236',
-              800: '#003d31',
-              900: '#002e25'
+              50: '#f0f7f6', 100: '#d9e9e6', 200: '#b3d3cc', 300: '#6bc4a6',
+              400: '#3da594', 500: '#006b54', 600: '#005c48', 700: '#005236',
+              800: '#003d31', 900: '#002e25'
             },
-            accent: {
-              orange: '#ff992b',
-              burnt: '#bb4f07',
-              mint: '#6bc4a6',
-              charcoal: '#1a1a1a'
-            }
+            accent: { orange: '#ff992b', burnt: '#bb4f07', mint: '#6bc4a6', charcoal: '#1a1a1a' }
           }
         }
       }
@@ -43,75 +31,36 @@
 
   <style>
     :root {
-      --bg-main: #f8fafc;
-      --brand-dark-green: #005236;
-      --brand-mint: #6bc4a6;
-      --brand-orange: #ff992b;
-      --brand-burnt: #bb4f07;
-      --brand-charcoal: #1a1a1a;
-      --card-white: #ffffff;
-      --border-light: rgba(0, 82, 54, 0.12);
+      --bg-main: #f8fafc; --brand-dark-green: #005236; --brand-mint: #6bc4a6;
+      --brand-orange: #ff992b; --brand-burnt: #bb4f07; --brand-charcoal: #1a1a1a;
+      --card-white: #ffffff; --border-light: rgba(0, 82, 54, 0.12);
     }
     html { scroll-behavior: smooth; }
     body {
-      background-color: var(--bg-main);
-      color: var(--brand-charcoal);
+      background-color: var(--bg-main); color: var(--brand-charcoal);
       font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
-    .glass-card {
-      background: var(--card-white);
-      border: 1px solid var(--border-light);
-      box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.08);
-    }
-    .header-pattern {
-      background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px);
-      background-size: 30px 30px;
-    }
-    .metric-value {
-      font-size: 2.25rem;
-      font-weight: 900;
-      line-height: 1;
-    }
-    .chart-container {
-      position: relative;
-      height: 320px;
-      width: 100%;
-    }
+    .glass-card { background: var(--card-white); border: 1px solid var(--border-light); box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.08); }
+    .header-pattern { background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px); background-size: 30px 30px; }
+    .metric-value { font-size: 2.25rem; font-weight: 900; line-height: 1; }
+    .chart-container { position: relative; height: 320px; width: 100%; }
     .district-row:hover { background: #f0f7f6; }
-    .sticky-header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(248, 250, 252, 0.96);
-      backdrop-filter: blur(12px);
-    }
-    .logo-shell {
-      background: #ffffff;
-      border-radius: 0.75rem;
-      padding: 0.4rem;
-      border: 1px solid rgba(0, 82, 54, 0.12);
-      box-shadow: 0 4px 12px rgba(0, 82, 54, 0.08);
-    }
+    .sticky-header { position: sticky; top: 0; z-index: 50; background: rgba(248, 250, 252, 0.96); backdrop-filter: blur(12px); }
+    .logo-shell { background: #ffffff; border-radius: 0.75rem; padding: 0.4rem; border: 1px solid rgba(0, 82, 54, 0.12); box-shadow: 0 4px 12px rgba(0, 82, 54, 0.08); }
     .rank-card { transition: transform 0.18s ease, border-color 0.18s ease; }
     .rank-card:hover { transform: translateY(-2px); border-color: var(--brand-mint); }
     .table-wrap { max-height: 620px; overflow: auto; }
     th { position: sticky; top: 0; z-index: 10; background: white; cursor: pointer; white-space: nowrap; }
     .pseudo-map-cell {
-      min-height: 78px;
-      border-radius: 1rem;
-      padding: 0.9rem;
-      color: white;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      border: 1px solid rgba(255,255,255,0.35);
-      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08);
-      cursor: pointer;
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      min-height: 78px; border-radius: 1rem; padding: 0.9rem; color: white; display: flex;
+      flex-direction: column; justify-content: space-between; border: 1px solid rgba(255,255,255,0.35);
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08); cursor: pointer; transition: transform 0.18s ease, box-shadow 0.18s ease;
     }
     .pseudo-map-cell:hover { transform: translateY(-2px) scale(1.01); box-shadow: 0 14px 28px rgba(15, 23, 42, 0.16); }
     .btn-active { background: #005236; color: white; }
     .btn-inactive { background: #f1f5f9; color: #475569; }
+    .child-figure { display:flex; gap:2px; flex-wrap:wrap; }
+    .child-icon { width:14px; height:14px; }
     @media (max-width: 768px) { .metric-value { font-size: 2rem; } .chart-container { height: 280px; } }
   </style>
 </head>
@@ -122,26 +71,23 @@
     <div class="max-w-7xl mx-auto px-4 md:px-8 py-4 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
       <div class="flex items-center gap-4">
         <div class="logo-shell h-16 w-28 flex items-center justify-center overflow-hidden">
-          <img
-            src="https://tia-fields.github.io/la-snap-policy-accountability-dashboard/IIL-Logo-Secondary-FullColor-SM.png"
-            alt="Invest in Louisiana Logo"
-            class="max-h-full max-w-full object-contain"
-            onerror="this.onerror=null; this.src='https://placehold.co/112x64?text=Invest+In+LA';"
-          />
+          <img src="https://tia-fields.github.io/la-snap-policy-accountability-dashboard/IIL-Logo-Secondary-FullColor-SM.png"
+            alt="Invest in Louisiana Logo" class="max-h-full max-w-full object-contain"
+            onerror="this.onerror=null; this.src='https://placehold.co/112x64?text=Invest+In+LA';" />
         </div>
         <div>
           <div class="text-[10px] font-black uppercase tracking-[0.22em] text-slate-500">Invest in Louisiana</div>
-          <h1 class="text-brand-900 font-black text-lg md:text-xl uppercase tracking-tight leading-tight">SNAP Policy Accountability Dashboard</h1>
-          <p class="text-[11px] md:text-xs font-bold text-brand-700 uppercase tracking-widest">Tia Fields | Safety Net Policy Analyst</p>
+          <h1 class="text-brand-900 font-black text-lg md:text-xl uppercase tracking-tight leading-tight">SNAP Child Impact Dashboard</h1>
+          <p class="text-[11px] md:text-xs font-bold text-brand-700 uppercase tracking-widest">Policy Analysis &amp; Research: Tia Fields</p>
         </div>
       </div>
 
       <nav class="flex flex-wrap gap-3 text-[10px] font-black uppercase tracking-widest text-slate-500">
+        <a href="#children" class="hover:text-brand-700">Child Impact</a>
+        <a href="#drivers" class="hover:text-brand-700">What Is Driving It</a>
         <a href="#districts" class="hover:text-brand-700">District Data</a>
-        <a href="#poverty" class="hover:text-brand-700">Regional Context</a>
-        <a href="#burden" class="hover:text-brand-700">Administrative Burden</a>
-        <a href="#error-rate" class="hover:text-brand-700">Fiscal Exposure</a>
-        <a href="#qc" class="hover:text-brand-700">QC Process</a>
+        <a href="#error-rate" class="hover:text-brand-700">Cost Shift Pressure</a>
+        <a href="#action" class="hover:text-brand-700">Calls to Action</a>
         <a href="#methodology" class="hover:text-brand-700">Methodology</a>
       </nav>
     </div>
@@ -149,7 +95,7 @@
 
   <main class="max-w-7xl mx-auto px-4 py-6 md:px-8 flex-grow">
 
-    <!-- Hero Header -->
+    <!-- Hero Header: CHILD CENTERED -->
     <section class="relative overflow-hidden rounded-3xl bg-brand-700 text-white mb-8">
       <div class="absolute inset-0 bg-gradient-to-br from-brand-900 via-brand-700 to-brand-600 opacity-95"></div>
       <div class="absolute inset-0 header-pattern"></div>
@@ -158,67 +104,154 @@
           <div class="max-w-3xl">
             <div class="mb-4 inline-flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-accent-orange animate-pulse"></span>
-              <span class="text-[10px] font-black uppercase tracking-widest text-accent-mint">Production Policy Monitoring</span>
+              <span class="text-[10px] font-black uppercase tracking-widest text-accent-mint">Child Hunger Accountability Monitor</span>
             </div>
-            <h2 class="text-3xl font-black md:text-5xl tracking-tight mb-3 leading-tight uppercase">Louisiana SNAP District Accountability</h2>
+            <h2 class="text-3xl font-black md:text-5xl tracking-tight mb-3 leading-tight uppercase">79,148 Louisiana Children Have Lost SNAP</h2>
             <p class="text-lg text-white/85 leading-snug font-medium mb-4">
-              A comprehensive analytical tool tracking SNAP participation, administrative barriers, and state fiscal exposure under H.R.1 requirements.
+              Since H.R.1 became law in July 2025, child SNAP participation in Louisiana has fallen 22 percent. Children make up nearly half of everyone the state has lost, falling faster than any other group.
             </p>
             <div class="h-px w-24 bg-accent-mint/40 mb-4"></div>
             <p class="text-sm text-accent-mint font-bold uppercase tracking-widest">
-              Prepared by <strong>Tia Fields</strong>, Safety Net Policy Analyst
+              Policy Analysis &amp; Research: <strong>Tia Fields</strong> | Invest in Louisiana
             </p>
           </div>
 
           <div class="bg-white/10 border border-white/20 backdrop-blur-md rounded-2xl p-6 min-w-[280px]">
-            <div class="text-[10px] uppercase tracking-widest font-bold text-accent-mint mb-3 text-center">Liability Forecast</div>
-            <div class="flex justify-center px-3 py-1 rounded-full text-[10px] font-bold bg-red-600 text-white mb-4 shadow-lg shadow-red-900/20 uppercase">Critical Risk Trigger</div>
+            <div class="text-[10px] uppercase tracking-widest font-bold text-accent-mint mb-3 text-center">Children Off SNAP Since H.R.1</div>
+            <div class="flex justify-center px-3 py-1 rounded-full text-[10px] font-bold bg-red-600 text-white mb-4 shadow-lg shadow-red-900/20 uppercase">Since July 2025</div>
             <div class="flex flex-col items-center">
               <div class="flex items-baseline gap-2">
-                <span class="text-5xl font-black">$95M+</span>
+                <span class="text-5xl font-black">79,148</span>
               </div>
-              <p class="text-[10px] uppercase font-black tracking-widest text-white/60 mt-2">Estimated Fiscal Exposure</p>
+              <p class="text-[10px] uppercase font-black tracking-widest text-white/60 mt-2">Children Lost &middot; 22% Decline</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- KPI Section -->
+    <!-- KPI Section: CHILD CENTERED -->
     <section class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
-      <div class="glass-card rounded-2xl p-5 border-t-4 border-slate-300">
-        <p class="text-[10px] font-black uppercase text-slate-500 mb-1">Total Districts</p>
-        <div class="metric-value" id="recordsLoaded">144</div>
-        <p class="text-[11px] text-slate-600 mt-1 font-medium">105 House | 39 Senate</p>
-      </div>
-      <div class="glass-card rounded-2xl p-5 border-t-4 border-brand-500">
-        <p class="text-[10px] font-black uppercase text-brand-600 mb-1">Administrative Churn</p>
-        <div class="metric-value text-brand-700">82.2%</div>
-        <p class="text-[11px] text-slate-600 mt-1 font-medium">Closures due to procedural friction</p>
+      <div class="glass-card rounded-2xl p-5 border-t-4 border-red-600">
+        <p class="text-[10px] font-black uppercase text-red-600 mb-1">Children Lost</p>
+        <div class="metric-value text-red-700">79,148</div>
+        <p class="text-[11px] text-slate-600 mt-1 font-medium">Off SNAP since July 2025</p>
       </div>
       <div class="glass-card rounded-2xl p-5 border-t-4 border-accent-orange">
-        <p class="text-[10px] font-black uppercase text-accent-orange mb-1">Exposure Deadline</p>
-        <div class="metric-value" id="countdownDays">--</div>
-        <p class="text-[11px] text-slate-600 mt-1 font-medium">Days to FY2028 Penalty Trigger</p>
+        <p class="text-[10px] font-black uppercase text-accent-orange mb-1">Child Decline Rate</p>
+        <div class="metric-value text-accent-burnt">22%</div>
+        <p class="text-[11px] text-slate-600 mt-1 font-medium">Drop in child participation</p>
       </div>
-      <div class="glass-card rounded-2xl p-5 border-t-4 border-red-600">
-        <p class="text-[10px] font-black uppercase text-red-600 mb-1">H.R.1 Threshold Risk</p>
-        <div class="metric-value text-red-700">$95M+</div>
-        <p class="text-[11px] text-slate-600 mt-1 font-medium">Exposure above 6.0% federal PER</p>
+      <div class="glass-card rounded-2xl p-5 border-t-4 border-brand-500">
+        <p class="text-[10px] font-black uppercase text-brand-600 mb-1">Share of All Losses</p>
+        <div class="metric-value text-brand-700">47%</div>
+        <p class="text-[11px] text-slate-600 mt-1 font-medium">Of total participants lost are children</p>
+      </div>
+      <div class="glass-card rounded-2xl p-5 border-t-4 border-slate-400">
+        <p class="text-[10px] font-black uppercase text-slate-500 mb-1">Total Participants Lost</p>
+        <div class="metric-value text-slate-800">168,059</div>
+        <p class="text-[11px] text-slate-600 mt-1 font-medium">21% statewide decline</p>
       </div>
     </section>
 
-    <!-- District Data Explorer -->
+    <!-- CHILD IMPACT LEAD SECTION -->
+    <section id="children" class="glass-card rounded-3xl p-6 md:p-10 mb-8">
+      <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8 mb-8">
+        <div class="max-w-3xl">
+          <p class="text-[10px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">The Core Finding</p>
+          <h2 class="text-3xl font-black text-brand-900 tracking-tight mb-3">Children Are Bearing the Heaviest Loss</h2>
+          <p class="text-sm text-slate-600 leading-relaxed font-medium">
+            Children are roughly a third of Louisiana's SNAP caseload, but they account for 47 percent of everyone who has rolled off since H.R.1. That gap is the warning. Eligible children are losing food assistance faster than the population as a whole, and the loss cannot be explained by families becoming better off. Unemployment held steady, real wages fell year over year, grocery costs rose, and food insecurity stayed high.
+          </p>
+        </div>
+        <div class="bg-brand-900 text-white rounded-2xl p-5 min-w-[260px]">
+          <p class="text-[10px] font-black uppercase tracking-widest text-accent-mint mb-2">Loss Composition</p>
+          <div class="space-y-3 pt-1">
+            <div>
+              <div class="flex justify-between text-[11px] font-bold mb-1"><span class="text-white/70">Children</span><span class="text-accent-mint">79,148</span></div>
+              <div class="h-2 rounded-full bg-white/10 overflow-hidden"><div class="h-full bg-accent-orange" style="width:47%"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-[11px] font-bold mb-1"><span class="text-white/70">Adults &amp; Other</span><span class="text-white">88,911</span></div>
+              <div class="h-2 rounded-full bg-white/10 overflow-hidden"><div class="h-full bg-brand-300" style="width:53%"></div></div>
+            </div>
+          </div>
+          <p class="text-[9px] uppercase tracking-widest text-white/40 font-bold mt-3">Of 168,059 total lost since July 2025</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5">
+          <h3 class="text-sm font-black text-brand-900 uppercase tracking-widest mb-1">Before and After H.R.1</h3>
+          <p class="text-[11px] text-slate-500 font-medium mb-4">Child SNAP participation, statewide.</p>
+          <div class="chart-container"><canvas id="childDeclineChart"></canvas></div>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5">
+          <h3 class="text-sm font-black text-brand-900 uppercase tracking-widest mb-1">Why This Is Not the Economy</h3>
+          <p class="text-[11px] text-slate-500 font-medium mb-4">National indicators run opposite to a "families are better off" story.</p>
+          <div class="space-y-3">
+            <div class="flex items-center gap-3 bg-white rounded-xl p-3 border border-slate-100">
+              <span class="text-lg">📉</span>
+              <div><p class="text-xs font-black text-brand-900">Real wages fell</p><p class="text-[11px] text-slate-500 font-medium">Year over year, April 2026</p></div>
+            </div>
+            <div class="flex items-center gap-3 bg-white rounded-xl p-3 border border-slate-100">
+              <span class="text-lg">🛒</span>
+              <div><p class="text-xs font-black text-brand-900">Grocery costs rising</p><p class="text-[11px] text-slate-500 font-medium">Food is the top economic concern</p></div>
+            </div>
+            <div class="flex items-center gap-3 bg-white rounded-xl p-3 border border-slate-100">
+              <span class="text-lg">📊</span>
+              <div><p class="text-xs font-black text-brand-900">Unemployment steady</p><p class="text-[11px] text-slate-500 font-medium">No labor market improvement to explain exits</p></div>
+            </div>
+            <div class="flex items-center gap-3 bg-white rounded-xl p-3 border border-slate-100">
+              <span class="text-lg">🍽️</span>
+              <div><p class="text-xs font-black text-brand-900">Food insecurity high</p><p class="text-[11px] text-slate-500 font-medium">Remained elevated through 2025</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DRIVERS SECTION -->
+    <section id="drivers" class="glass-card rounded-3xl p-6 md:p-10 mb-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <p class="text-[10px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">What Is Driving It</p>
+          <h2 class="text-2xl font-black text-brand-900 tracking-tight mb-3">Procedural Churn, Not Ineligibility</h2>
+          <p class="text-sm text-slate-600 leading-relaxed font-medium mb-6">
+            The loss is overwhelmingly procedural. Of recorded closures, 21,405 were procedural errors against roughly 4,000 eligibility determinations. Families are not being found ineligible. They are being closed out by paperwork. Portal login loops that block account creation and password resets, document upload failures, more frequent re-verification, new income counting rules that now count working teenagers, and citizenship verification processes are pushing eligible children off the rolls.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="bg-slate-50 rounded-xl p-4 border border-slate-100">
+              <p class="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1">Procedural Closures</p>
+              <div class="text-2xl font-black text-brand-900">21,405</div>
+              <p class="text-[11px] text-slate-500 mt-1 font-medium">Paperwork and process</p>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 border border-slate-100">
+              <p class="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1">Eligibility Closures</p>
+              <div class="text-2xl font-black text-brand-900">~4,000</div>
+              <p class="text-[11px] text-slate-500 mt-1 font-medium">Actually found ineligible</p>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 border border-slate-100">
+              <p class="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1">Procedural Share</p>
+              <div class="text-2xl font-black text-brand-900">82%</div>
+              <p class="text-[11px] text-slate-500 mt-1 font-medium">Of closures are churn</p>
+            </div>
+          </div>
+        </div>
+        <div class="chart-container"><canvas id="closureDeepDiveChart"></canvas></div>
+      </div>
+    </section>
+
+    <!-- District Data Explorer (supporting infrastructure) -->
     <section id="districts" class="glass-card rounded-3xl p-6 md:p-10 mb-8">
       <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8 mb-8">
         <div class="max-w-3xl">
           <p class="text-[10px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">Legislative Data Matrix</p>
           <h2 class="text-3xl font-black text-brand-900 tracking-tight mb-3">District-Level SNAP Participation</h2>
           <p class="text-sm text-slate-600 leading-relaxed font-medium">
-            This dashboard integrates official 2026 legislative rosters with administrative participation data. All records are matched by chamber and district number to ensure 1:1 integrity with official boundaries.
+            Official 2026 legislative rosters matched to administrative participation data across 105 House and 39 Senate seats. Use this to show each legislator the scale of SNAP households they represent. Figures reflect total participants. Per district child counts are not separately published by the state and are not estimated here.
           </p>
         </div>
-
         <div class="bg-brand-900 text-white rounded-2xl p-5 min-w-[260px]">
           <p class="text-[10px] font-black uppercase tracking-widest text-accent-mint mb-2">District Selection</p>
           <div id="selectedDistrictPanel" class="space-y-2">
@@ -283,120 +316,44 @@
       </div>
     </section>
 
-    <!-- Regional Context Section -->
-    <section id="poverty" class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
-      <div class="glass-card rounded-3xl p-6">
-        <h3 class="text-sm font-black text-brand-900 uppercase tracking-widest mb-2">Regional Need Indicators</h3>
-        <p class="text-[10px] text-slate-500 mb-4 leading-relaxed font-medium">
-          Trends based on regional administrative benchmarks. Note: Data is regional and does not reflect individual district boundaries.
-        </p>
-        <div class="chart-container">
-          <canvas id="sfyRegionalChart"></canvas>
-        </div>
-      </div>
-
-      <div class="glass-card rounded-3xl p-6">
-        <h3 class="text-sm font-black text-brand-900 uppercase tracking-widest mb-2">Contextual Participation Trends</h3>
-        <p class="text-sm text-slate-600 leading-relaxed font-medium mb-5">
-          Identifying regional disparities is essential for targeting operational improvements. Administrative friction points in high-volume regions correlate with elevated state payment error rates.
-        </p>
-        <div class="space-y-4">
-          <div class="bg-brand-50 border border-brand-100 rounded-2xl p-5">
-            <p class="text-[10px] font-black uppercase tracking-widest text-brand-700 mb-1">Statewide Penetration Rate</p>
-            <div class="text-4xl font-black text-brand-900">17.7%</div>
-            <p class="text-xs text-slate-600 font-medium mt-2">Baseline participation across all parishes used for administrative scaling.</p>
-          </div>
-          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5">
-            <p class="text-[10px] font-black uppercase tracking-widest text-slate-500 mb-1">Data Verification Status</p>
-            <p class="text-xs text-slate-600 font-medium leading-relaxed">Regional context utilizes geocoded SNAP participation data. District-level poverty indicators remain subject to ongoing validation.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Administrative Burden Section -->
-    <section id="burden" class="glass-card rounded-3xl p-6 md:p-10 mb-8">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-        <div>
-          <p class="text-[10px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">Administrative Burden</p>
-          <h2 class="text-2xl font-black text-brand-900 tracking-tight mb-3">Drivers of Procedural Churn</h2>
-          <p class="text-sm text-slate-600 leading-relaxed font-medium mb-6">
-            Procedural closures—often resulting from missing documentation or missed interviews—are a primary driver of administrative churn. This churn increases operational risk and contributes directly to inaccuracies in payment calculations.
-          </p>
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <div class="bg-slate-50 rounded-xl p-4 border border-slate-100">
-              <p class="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1">Verification Hurdles</p>
-              <div class="text-2xl font-black text-brand-900">44%</div>
-              <p class="text-[11px] text-slate-500 mt-1 font-medium">Missing or incomplete proofs</p>
-            </div>
-            <div class="bg-slate-50 rounded-xl p-4 border border-slate-100">
-              <p class="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1">Recertification Friction</p>
-              <div class="text-2xl font-black text-brand-900">27%</div>
-              <p class="text-[11px] text-slate-500 mt-1 font-medium">Lapse during renewal windows</p>
-            </div>
-            <div class="bg-slate-50 rounded-xl p-4 border border-slate-100">
-              <p class="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1">Contact Obstacles</p>
-              <div class="text-2xl font-black text-brand-900">11%</div>
-              <p class="text-[11px] text-slate-500 mt-1 font-medium">Interview and notification barriers</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="chart-container">
-          <canvas id="closureDeepDiveChart"></canvas>
-        </div>
-      </div>
-    </section>
-
-    <!-- Fiscal Exposure Section -->
+    <!-- Cost Shift Pressure (formerly fiscal exposure) -->
     <section id="error-rate" class="glass-card rounded-3xl p-6 md:p-10 mb-8">
       <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-6 mb-6">
         <div>
-          <p class="text-[10px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">Fiscal Accountability</p>
-          <h2 class="text-2xl font-black text-brand-900 tracking-tight">Fiscal Exposure and Federal Compliance</h2>
+          <p class="text-[10px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">The Pressure Behind the Loss</p>
+          <h2 class="text-2xl font-black text-brand-900 tracking-tight">Why the State Is Squeezing the Rolls</h2>
           <p class="text-xs text-slate-600 font-medium mt-2 leading-relaxed max-w-2xl">
-            Louisiana's payment error rate trajectory suggests significant liability under H.R.1. Failure to maintain an error rate below the 6.0% federal threshold will trigger direct state fiscal penalties starting in FY2028.
+            H.R.1 ties a new state cost match to Louisiana's payment error rate, which reflects unintentional calculation mistakes, not fraud. At 7.6 percent the state faces an estimated $95 million liability for 2025 to 2026 errors, with the federal share of administrative funding cut in half and the cost shift landing in October 2027. The danger: states under this pressure erect access barriers to cut error rates, and those barriers fall hardest on children. The fiscal math is driving the child decline.
           </p>
         </div>
         <div class="bg-red-50 border border-red-100 rounded-2xl p-5 min-w-[220px]">
-          <p class="text-[10px] font-black uppercase tracking-widest text-red-600 mb-1">Estimated Liability Trigger</p>
+          <p class="text-[10px] font-black uppercase tracking-widest text-red-600 mb-1">Estimated State Liability</p>
           <div class="text-4xl font-black text-red-700">$95M+</div>
-          <p class="text-[11px] text-slate-600 mt-2 font-medium">Penalty risk if 6.0% PER threshold is exceeded.</p>
+          <p class="text-[11px] text-slate-600 mt-2 font-medium">If error rate stays above threshold.</p>
         </div>
       </div>
-
-      <div class="chart-container" style="height: 380px;">
-        <canvas id="errorRateChart"></canvas>
-      </div>
+      <div class="chart-container" style="height: 380px;"><canvas id="errorRateChart"></canvas></div>
     </section>
 
-    <!-- Quality Control Process -->
-    <section id="qc" class="glass-card rounded-3xl p-6 md:p-10 mb-8">
-      <div class="mb-8">
-        <p class="text-[10px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">Operational Integrity</p>
-        <h2 class="text-2xl font-black text-brand-900 tracking-tight">SNAP Quality Control Review Protocol</h2>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-4 gap-4 mb-10">
+    <!-- CALLS TO ACTION -->
+    <section id="action" class="glass-card rounded-3xl p-6 md:p-10 mb-8">
+      <p class="text-[10px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">Calls to Action</p>
+      <h2 class="text-2xl font-black text-brand-900 tracking-tight mb-6">The Window Is the Farm Bill</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
         <div class="bg-brand-50 border border-brand-100 rounded-2xl p-5">
-          <div class="text-[10px] font-black uppercase tracking-widest text-brand-600 mb-3">Audit Stage 1</div>
-          <h3 class="text-lg font-black text-brand-900 mb-2">Sampling</h3>
-          <p class="text-xs text-slate-600 leading-relaxed font-medium">Randomized selection of active cases for compliance audit.</p>
+          <div class="text-[10px] font-black uppercase tracking-widest text-brand-600 mb-3">Congress</div>
+          <h3 class="text-base font-black text-brand-900 mb-2">Extend the Cost Shift Delay to All States</h3>
+          <p class="text-xs text-slate-600 leading-relaxed font-medium">Louisiana did not receive the two year delay granted to the highest error states. Ask the delegation to extend it to every state through the Senate farm bill, giving Louisiana time to reduce errors without stripping children.</p>
         </div>
         <div class="bg-brand-50 border border-brand-100 rounded-2xl p-5">
-          <div class="text-[10px] font-black uppercase tracking-widest text-brand-600 mb-3">Audit Stage 2</div>
-          <h3 class="text-lg font-black text-brand-900 mb-2">Verification</h3>
-          <p class="text-xs text-slate-600 leading-relaxed font-medium">In-depth review of income, composition, and deductions.</p>
+          <div class="text-[10px] font-black uppercase tracking-widest text-brand-600 mb-3">State Agency</div>
+          <h3 class="text-base font-black text-brand-900 mb-2">Fix the Portal Before Cutting Rolls</h3>
+          <p class="text-xs text-slate-600 leading-relaxed font-medium">Resolve the login and upload failures driving procedural churn. Error reduction that runs through paperwork barriers converts agency burden into child hunger.</p>
         </div>
         <div class="bg-brand-50 border border-brand-100 rounded-2xl p-5">
-          <div class="text-[10px] font-black uppercase tracking-widest text-brand-600 mb-3">Audit Stage 3</div>
-          <h3 class="text-lg font-black text-brand-900 mb-2">Computation</h3>
-          <p class="text-xs text-slate-600 leading-relaxed font-medium">Recalculation of benefit allotment based on verified facts.</p>
-        </div>
-        <div class="bg-brand-50 border border-brand-100 rounded-2xl p-5">
-          <div class="text-[10px] font-black uppercase tracking-widest text-brand-600 mb-3">Audit Stage 4</div>
-          <h3 class="text-lg font-black text-brand-900 mb-2">Determination</h3>
-          <p class="text-xs text-slate-600 leading-relaxed font-medium">Final error rate calculation for federal reporting.</p>
+          <div class="text-[10px] font-black uppercase tracking-widest text-brand-600 mb-3">Partners</div>
+          <h3 class="text-base font-black text-brand-900 mb-2">Carry the Child Number Publicly</h3>
+          <p class="text-xs text-slate-600 leading-relaxed font-medium">79,148 children is the line that moves people. Use it in sign on letters, earned media, and direct outreach to legislative nutrition staff.</p>
         </div>
       </div>
     </section>
@@ -404,15 +361,16 @@
     <!-- Methodology Section -->
     <section id="methodology" class="mb-12">
       <div class="bg-slate-100 p-8 border border-slate-200 rounded-2xl">
-        <h3 class="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-6 border-b border-slate-300 pb-3">Matched Administrative and Legislative Records: Methodology</h3>
+        <h3 class="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-6 border-b border-slate-300 pb-3">Methodology &amp; Citations</h3>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-[11px] leading-relaxed text-slate-500 font-medium">
           <div class="space-y-3">
-            <p><strong>District-level SNAP Participation:</strong> Participation figures are derived from administrative records matched to 105 House and 39 Senate seats. Data is normalized across PAR rosters and participation reports for 100% seat coverage.</p>
-            <p><strong>Fiscal Exposure Modeling:</strong> The $95M+ figure is calculated based on the delta between the estimated PER and the 6.0% federal threshold, applied to total annual SNAP outlays subject to H.R.1 penalty triggers.</p>
+            <p><strong>Child Participation Decline:</strong> Statewide figures of 79,148 children lost (22 percent) and 168,059 total participants lost (21 percent) since July 2025, with children at 47 percent of total losses, are drawn from Louisiana Department of Health administrative caseload data presented at the LDH SNAP Assister bimonthly meeting, June 2, 2026.</p>
+            <p><strong>Economic Context:</strong> Indicators showing declines are not explained by improved well being are sourced from the Center on Budget and Policy Priorities child caseload analysis, May 2026.</p>
           </div>
           <div class="space-y-3">
-            <p><strong>Payment Error Rates (PER):</strong> Data points represent state and federal Quality Control (QC) findings. 2025-2026 figures are projections based on historical operational friction and administrative churn levels.</p>
-            <p><strong>Administrative Burden:</strong> Closure reasons are categorized by state procedural codes to differentiate between eligibility-based exits and administrative churn.</p>
+            <p><strong>Procedural Churn:</strong> 21,405 procedural closures against roughly 4,000 eligibility closures reflect LDH closure-reason coding distinguishing administrative churn from eligibility based exits.</p>
+            <p><strong>District Records:</strong> Participation figures matched to 105 House and 39 Senate seats reflect total participants, not children. Per district child counts are not separately published by the state and are not estimated.</p>
+            <p><strong>Fiscal Exposure:</strong> The $95M+ figure and 7.6 percent payment error rate are LDH reported, June 2, 2026. Payment error rate reflects unintentional calculation errors, not fraud.</p>
           </div>
         </div>
       </div>
@@ -424,16 +382,13 @@
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
       <div class="flex items-center gap-4">
         <div class="logo-shell h-16 w-28 flex items-center justify-center overflow-hidden">
-          <img
-            src="https://tia-fields.github.io/la-snap-policy-accountability-dashboard/IIL-Logo-Secondary-FullColor-SM.png"
-            alt="Invest in Louisiana Logo"
-            class="max-h-full max-w-full object-contain"
-            onerror="this.onerror=null; this.src='https://placehold.co/112x64?text=Invest+In+LA';"
-          />
+          <img src="https://tia-fields.github.io/la-snap-policy-accountability-dashboard/IIL-Logo-Secondary-FullColor-SM.png"
+            alt="Invest in Louisiana Logo" class="max-h-full max-w-full object-contain"
+            onerror="this.onerror=null; this.src='https://placehold.co/112x64?text=Invest+In+LA';" />
         </div>
         <div>
           <h5 class="text-white font-black uppercase tracking-widest text-[10px] mb-2">Policy Research Support</h5>
-          <p class="text-slate-300 text-sm font-medium">Invest in Louisiana | 2026 Safety Net Audit</p>
+          <p class="text-slate-300 text-sm font-medium">Invest in Louisiana | 2026 SNAP Child Impact Monitor</p>
         </div>
       </div>
       <div class="flex flex-col md:flex-row gap-6 md:gap-12 text-[10px] font-black uppercase tracking-widest text-slate-400">
@@ -443,10 +398,8 @@
   </footer>
 
   <script>
-    // DISTRICT_DATA: REBUILT FROM 2026 PAR ROSTER AND SNAP ADMINISTRATIVE DATA
-    // INTEGRITY CHECK: 105 HOUSE, 39 SENATE. TOTAL 144.
+    // DISTRICT_DATA: 2026 PAR ROSTER AND SNAP ADMINISTRATIVE DATA. 105 HOUSE, 39 SENATE = 144.
     const DISTRICT_DATA = [
-      // HOUSE DISTRICTS 1-105
       {chamber:"House", district:1, districtLabel:"House District 1", name:"McCormick, Danny - R", party:"R", cases:1993, members:4211, total:773067, sourceStatus:"Matched administrative and legislative records"},
       {chamber:"House", district:2, districtLabel:"House District 2", name:"Johnson, Mike - R", party:"R", cases:2450, members:5120, total:945000, sourceStatus:"Matched administrative and legislative records"},
       {chamber:"House", district:3, districtLabel:"House District 3", name:"Phelps, Tammy - D", party:"D", cases:5425, members:11298, total:2096630, sourceStatus:"Matched administrative and legislative records"},
@@ -553,7 +506,6 @@
       {chamber:"House", district:104, districtLabel:"House District 104", name:"Galle, Jacob - R", party:"R", cases:4348, members:9570, total:1794912, sourceStatus:"Matched administrative and legislative records"},
       {chamber:"House", district:105, districtLabel:"House District 105", name:"Braud, Kimberly - R", party:"R", cases:2901, members:6214, total:1149027, sourceStatus:"Matched administrative and legislative records"},
 
-      // SENATE DISTRICTS 1-39
       {chamber:"Senate", district:1, districtLabel:"Senate District 1", name:"Owen, Robert - R", party:"R", cases:8299, members:17764, total:3284389, sourceStatus:"Matched administrative and legislative records"},
       {chamber:"Senate", district:2, districtLabel:"Senate District 2", name:"Price, Edward - D", party:"D", cases:10014, members:21705, total:4005433, sourceStatus:"Matched administrative and legislative records"},
       {chamber:"Senate", district:3, districtLabel:"Senate District 3", name:"Vacant", party:"", cases:9500, members:19500, total:3600000, sourceStatus:"Vacant or unassigned district"},
@@ -598,6 +550,10 @@
     const CLOSURE_LABELS = ['Procedural', 'Eligibility', 'Sanctions', 'Client Request'];
     const CLOSURE_DATA = [21405, 3961, 10, 660];
 
+    // Child decline: pre vs post HR1. Post = pre minus 79,148 (22% decline implies pre ~359,764).
+    const CHILD_PRE = 359764;
+    const CHILD_POST = 280616;
+
     const ACCURACY_DATA = {
       labels: ['2014', '2015', '2017', '2018', '2019', '2022', '2023', '2024', '2025*', '2026*'],
       laValues: [1.55, 3.20, 6.56, 2.70, 3.79, 7.19, 6.65, 6.62, 7.61, 7.61],
@@ -633,7 +589,6 @@
     function selectDistrictById(ch, d) {
       const row = DISTRICT_DATA.find(i => i.chamber === ch && i.district === d);
       if (!row) return;
-      
       const panel = document.getElementById('selectedDistrictPanel');
       if (panel) {
         panel.innerHTML = `
@@ -654,19 +609,16 @@
     function renderDistrictTable() {
       const body = document.getElementById('districtTableBody');
       const q = document.getElementById('districtSearch')?.value.toLowerCase() || '';
-      
-      const filtered = DISTRICT_DATA.filter(r => 
-        (chamberFilter === 'All' || r.chamber === chamberFilter) && 
+      const filtered = DISTRICT_DATA.filter(r =>
+        (chamberFilter === 'All' || r.chamber === chamberFilter) &&
         (r.name.toLowerCase().includes(q) || r.districtLabel.toLowerCase().includes(q) || r.party.toLowerCase().includes(q))
       );
-
       const sorted = filtered.sort((a, b) => {
         let vA = a[sortState.key], vB = b[sortState.key];
         if (vA === null) return 1; if (vB === null) return -1;
         if (typeof vA === 'string') { vA = vA.toLowerCase(); vB = vB.toLowerCase(); }
         return sortState.direction === 'asc' ? (vA > vB ? 1 : -1) : (vA < vB ? 1 : -1);
       });
-
       body.innerHTML = sorted.map(r => `
         <tr class="district-row border-b border-slate-50 cursor-pointer" onclick="selectDistrictById('${r.chamber}', ${r.district})">
           <td class="py-4 px-3 font-black text-brand-900">${cleanName(r.name)}</td>
@@ -688,7 +640,6 @@
       const grid = document.getElementById('districtIntensityGrid');
       const filtered = DISTRICT_DATA.filter(r => (chamberFilter === 'All' || r.chamber === chamberFilter) && r[districtMetric] !== null).sort((a,b) => b[districtMetric] - a[districtMetric]).slice(0, 24);
       const max = Math.max(...DISTRICT_DATA.map(r => r[districtMetric] || 0));
-      
       grid.innerHTML = filtered.map(r => {
         const ratio = (r[districtMetric] || 0) / max;
         const color = ratio >= 0.75 ? '#bb4f07' : ratio >= 0.5 ? '#d96b0d' : ratio >= 0.25 ? '#ff992b' : '#006b54';
@@ -712,22 +663,6 @@
         </button>`).join('');
     }
 
-    function validateDataset() {
-      const total = DISTRICT_DATA.length;
-      const house = DISTRICT_DATA.filter(r => r.chamber === "House").length;
-      const senate = DISTRICT_DATA.filter(r => r.chamber === "Senate").length;
-      const duplicates = DISTRICT_DATA.length - new Set(DISTRICT_DATA.map(r => `${r.chamber}-${r.district}`)).size;
-      const nullValues = DISTRICT_DATA.filter(r => r.members === null).length;
-
-      console.group("District Data Audit");
-      console.log(`Total Districts: ${total} (Target: 144)`);
-      console.log(`House: ${house} (Target: 105)`);
-      console.log(`Senate: ${senate} (Target: 39)`);
-      console.log(`Duplicates: ${duplicates}`);
-      console.log(`Missing SNAP Data: ${nullValues}`);
-      console.groupEnd();
-    }
-
     function renderAll() {
       renderDistrictTable();
       renderDistrictIntensityGrid();
@@ -735,23 +670,32 @@
     }
 
     function initCharts() {
-      const regionalCtx = document.getElementById('sfyRegionalChart').getContext('2d');
-      new Chart(regionalCtx, {
+      const childCtx = document.getElementById('childDeclineChart').getContext('2d');
+      new Chart(childCtx, {
         type: 'bar',
         data: {
-          labels: ['Orleans', 'Baton Rouge', 'Covington', 'Thibodaux', 'Lafayette', 'Lake Charles', 'Alexandria', 'Shreveport', 'Monroe'],
-          datasets: [
-            { label: 'Certifications', data: [41564, 27078, 22511, 17452, 31407, 12939, 13969, 24220, 21637], backgroundColor: '#005236', borderRadius: 4 },
-            { label: 'Rejections', data: [41186, 28255, 22092, 16768, 28367, 12933, 12988, 23528, 19846], backgroundColor: '#ff992b', borderRadius: 4 }
-          ]
+          labels: ['Before H.R.1 (July 2025)', 'Current (June 2026)'],
+          datasets: [{
+            label: 'Children Receiving SNAP',
+            data: [CHILD_PRE, CHILD_POST],
+            backgroundColor: ['#005236', '#bb4f07'],
+            borderRadius: 6, barPercentage: 0.6
+          }]
         },
-        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'bottom' } } }
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: { callbacks: { label: c => Number(c.raw).toLocaleString() + ' children' } }
+          },
+          scales: { y: { beginAtZero: true, ticks: { callback: v => (v/1000) + 'K' } } }
+        }
       });
 
       const closureCtx = document.getElementById('closureDeepDiveChart').getContext('2d');
       new Chart(closureCtx, {
         type: 'doughnut',
-        data: { labels: CLOSURE_LABELS, datasets: [{ data: CLOSURE_DATA, backgroundColor: ['#005236', '#6bc4a6', '#ff992b', '#bb4f07'], borderWidth: 0 }] },
+        data: { labels: CLOSURE_LABELS, datasets: [{ data: CLOSURE_DATA, backgroundColor: ['#bb4f07', '#6bc4a6', '#ff992b', '#005236'], borderWidth: 0 }] },
         options: { responsive: true, maintainAspectRatio: false, cutout: '72%', plugins: { legend: { position: 'bottom' } } }
       });
 
@@ -770,18 +714,8 @@
       });
     }
 
-    function updateCountdown() {
-      const target = new Date('October 1, 2027 00:00:00').getTime();
-      const days = Math.max(0, Math.floor((target - new Date().getTime()) / (1000 * 60 * 60 * 24)));
-      const el = document.getElementById('countdownDays');
-      if (el) el.innerText = days.toLocaleString();
-    }
-
     window.addEventListener('load', () => {
-      validateDataset();
-      document.getElementById('recordsLoaded').innerText = DISTRICT_DATA.length;
       initCharts();
-      updateCountdown();
       renderAll();
       selectDistrictById('Senate', 15);
     });
