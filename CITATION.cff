@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: Louisiana SNAP Child Impact Dashboard
+message: >-
+  If you use or reference this dashboard, please cite it
+  using the metadata below.
+type: dataset
+authors:
+  - given-names: Tia
+    family-names: Fields
+    affiliation: Invest in Louisiana
+    website: https://tia-fields.github.io/la-snap-policy-accountability-dashboard/
+abstract: >-
+  An interactive accountability dashboard tracking the decline in child
+  SNAP participation in Louisiana following H.R.1 (July 2025), including
+  district level participation data across 144 legislative seats,
+  procedural churn analysis, and federal payment error rate context.
+  Sourced from Louisiana Department of Health SNAP program statistics,
+  USDA Food and Nutrition Service quality control payment error rate
+  tables, and the Center on Budget and Policy Priorities.
+keywords:
+  - SNAP
+  - food assistance
+  - child hunger
+  - Louisiana
+  - safety net policy
+  - H.R.1
+  - payment error rate
+  - policy accountability
+license: MIT
+repository-code: >-
+  https://github.com/Tia-Fields/la-snap-policy-accountability-dashboard
+url: https://tia-fields.github.io/la-snap-policy-accountability-dashboard/
+date-released: 2026-06-10
