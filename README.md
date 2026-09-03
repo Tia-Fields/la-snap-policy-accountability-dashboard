@@ -10,7 +10,7 @@
 
 ## What This Is
 
-This dashboard documents a single, urgent finding: since H.R.1 became law in July 2025, **79,148 Louisiana children have lost SNAP**, a 22 percent decline. Children make up roughly a third of the state's SNAP caseload but account for 47 percent of everyone the state has lost. They are falling off the rolls faster than any other group, and the loss cannot be explained by families becoming better off.
+This dashboard documents a single, urgent finding: since H.R.1 became law in July 2025, **82,064 Louisiana children have lost SNAP**, a 22 percent decline. Children make up roughly a third of the state's SNAP caseload but account for 47 percent of everyone the state has lost. They are falling off the rolls faster than any other group, and the loss cannot be explained by families becoming better off.
 
 The tool pairs that headline with the machinery behind it: the procedural churn driving closures, the federal payment error rate pressure pushing the state to tighten access, and a district level participation table that lets any legislator see the scale of SNAP households in their own seat.
 
@@ -22,10 +22,10 @@ It is built as a single self contained HTML file with no backend, so it loads in
 
 | Metric | Value | Meaning |
 |---|---|---|
-| Children lost from SNAP | **79,148** | Off the rolls since July 2025 |
+| Children lost from SNAP | **82,064** | Off the rolls since July 2025 |
 | Child participation decline | **22%** | Steeper than the statewide rate |
 | Children's share of total losses | **47%** | Far above their share of the caseload |
-| Total participants lost | **168,059** | 21 percent statewide decline |
+| Total participants lost | **170,227** | 21 percent statewide decline |
 | Procedural closures | **21,405** | Versus ~4,000 eligibility closures |
 | Current payment error rate | **7.6%** | LDH reported, above the last certified rate |
 | Last federally certified error rate | **6.62%** | USDA FNS, FY2024 |
