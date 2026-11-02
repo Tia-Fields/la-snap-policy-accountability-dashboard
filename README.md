@@ -22,15 +22,27 @@ Review of November 2, 2026
 
 July 2025 remains the fixed baseline. H.R. 1 was enacted July 4, 2025; its provisions have different implementation dates. The content review date does not advance an observation cutoff.
 
-Participation and renewal observations remain through June 2026. Closure observations remain through July 2026 effective dates, from reports dated July 2025 through June 2026. District data remain the December 2025 benefit month. USDA's latest listed certified payment error rate is FY2025.
+New Published Data
 
-CBPP's public tracker, updated October 23, identifies Louisiana participation observations through September 2026. The original newer LDH tables could not be retrieved during this review. June is the dashboard's retained reporting cutoff, not a claim about the latest published Louisiana observation. No new endpoint was inferred from secondary differences, rounded percentages, chart images, or working spreadsheets.
+The latest data section now appears before the historical LDH analysis, with two distinct published snapshots:
+
+September 2026: CBPP's public tracker directly reports 67,391 fewer Louisiana children and 154,090 fewer total participants since July 2025. CBPP publishes each decline as 19 percent and children's share of the decline as 44 percent. Those are attributed secondary calculations, with the published whole percentage precision retained. They are not reconstructed September recipient counts or new original LDH chart observations. The tracker was updated October 23 using state data as of October 22.
+
+July 2026: Original USDA tables report 613,661 Louisiana recipients, 309,714 households, and $115,648,323 in benefits. Relative to June in those same federal tables, recipients fell by 12,914, or 2.1 percent; households fell by 6,989, or 2.2 percent; benefits fell by $2,741,989, or 2.3 percent. The federal July 2025 to July 2026 recipient decline is 186,385, or 23.3 percent. The tables are dated October 9 and label the newest observations as preliminary or initial, subject to revision.
+
+The federal recipient series differs from LDH's published series. For example, USDA reports 800,046 recipients in July 2025 versus LDH's 805,633. The dashboard does not splice those sources or use federal totals to estimate children. Exact inputs and source labels are preserved in data/current-snapshot.json and SOURCES.md.
+
+Original LDH Series
+
+Original LDH participation and renewal observations remain through June 2026. Closure observations remain through July 2026 effective dates, from reports dated July 2025 through June 2026. District data remain the December 2025 benefit month. USDA's latest listed certified payment error rate is FY2025.
+
+The newer LDH statistics index returned HTTP 403 with Cloudflare error code 1010 in the renewed check. This automated access restriction prevented retrieval of the original newer tables; it does not establish that reports are unpublished. Original LDH reports for July 2026 onward are still needed before extending the monthly charts, and October publication availability remains undetermined. November 2 is the review date, not an observation month.
 
 The original total recipient and case series, June earned income household figures, closure categories, and USDA rates were independently rechecked. Child, renewal, and benefit observations retain their earlier source provenance where a current original report could not be retrieved. SOURCES.md records those distinctions and the reports still needed.
 
 The update adds an illustrated timeline before Methodology, explicit comparison labels, a more precise closure caveat, direct source links, accessible chart descriptions, and a fallback that keeps district controls available if Chart.js fails to load. Existing colors, typography, logo, attribution, district observations, map geometry, navigation styling, and chart types are preserved.
 
-Key Findings
+Historical LDH Findings Through June 2026
 Metric	Value	Meaning
 Net change in child participation	82,064 fewer	Decline from 363,165 children in July 2025 to 281,101 in June 2026
 Child participation decline	22.6%	Decline in child participation over the same period

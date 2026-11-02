@@ -1,0 +1,66 @@
+{
+  "review_date": "2026-11-02",
+  "baseline_month": "2025-07",
+  "implementation": "Public snapshot inputs transcribed into index.html; this file is a provenance record, not an automatic data feed.",
+  "cbpp_published_comparison": {
+    "source_type": "secondary published calculations",
+    "source_url": "https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-harmful-2025",
+    "publication_updated": "2026-10-23",
+    "source_data_as_of": "2026-10-22",
+    "observation_month": "2026-09",
+    "child_participation_change": -67391,
+    "child_percent_change_as_published": -19,
+    "total_participation_change": -154090,
+    "total_percent_change_as_published": -19,
+    "child_share_of_decline_as_published": 44,
+    "percent_precision": "Whole percentages published by CBPP; no additional decimal precision inferred.",
+    "verification_status": "Checked directly against CBPP's public Louisiana row. Newer original LDH tables were inaccessible. These changes are not inserted as original monthly LDH observations.",
+    "child_endpoint": null,
+    "total_endpoint": null
+  },
+  "usda_published_snapshot": {
+    "source_type": "primary federal administrative tables",
+    "index_url": "https://fns-prod.azureedge.us/pd/supplemental-nutrition-assistance-program-snap",
+    "index_updated": "2026-10-20",
+    "source_data_as_of": "2026-10-09",
+    "observation_month": "2026-07",
+    "sources": {
+      "persons": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-10.pdf",
+      "households": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-10.pdf",
+      "benefits": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-10.pdf"
+    },
+    "records": [
+      {"month": "2025-07", "persons": 800046, "households": 393849, "benefits_usd": 147901883},
+      {"month": "2026-06", "status": "preliminary", "persons": 626575, "households": 316703, "benefits_usd": 118390312},
+      {"month": "2026-07", "status": "initial", "persons": 613661, "households": 309714, "benefits_usd": 115648323}
+    ],
+    "cautions": [
+      "June and July 2026 data are preliminary and subject to significant revision.",
+      "Federal data may include disaster assistance.",
+      "The federal recipient and household counts differ from LDH's published counts. The reason for Louisiana's differences was not independently established.",
+      "All federal comparisons use federal observations for both endpoints. They are not appended to the LDH series or used to calculate child participation."
+    ]
+  },
+  "original_ldh_cutoffs": {
+    "participation": "2026-06",
+    "renewals": "2026-06",
+    "earned_income_households": "2026-06",
+    "benefits": "2026-06",
+    "closures_report_month": "2026-06",
+    "closures_effective_month": "2026-07",
+    "district_benefit_month": "2025-12"
+  },
+  "access_gap": {
+    "source_index": "https://ldh.la.gov/page/program-statistics-2026-2027",
+    "observed_response": "HTTP 403; Cloudflare error code 1010",
+    "interpretation": "Automated access restriction, not evidence that reports are missing or unpublished. October 2026 publication availability remains undetermined.",
+    "needed_original_reports": [
+      "FY2027 SNAP Recipients by Children and Adults",
+      "FY2027 SNAP Cases and Recipients",
+      "FY2027 SNAP Redeterminations Certified and Rejected",
+      "FY2027 SNAP Cases Closed by Reason",
+      "FY2027 SNAP Households with Earned Income",
+      "FY2027 SNAP benefit issuance and state fiscal year totals"
+    ]
+  }
+}

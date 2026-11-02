@@ -6,8 +6,34 @@ This document identifies the source, calculation method, and limitations of the 
 
 The fixed baseline remains July 2025, the month in which H.R. 1 was enacted on July 4. Implementation dates differ by provision. The content review date is separate from every observation cutoff.
 
+### New published snapshots added in the second November 2 refresh
+
+The top of the dashboard now displays two newer published snapshots. Their source identities and reporting months stay separate from the historical LDH series. No September endpoint has been reconstructed, and the original LDH monthly charts have not been extended using secondary calculations.
+
+**September 2026, CBPP published comparison.** The [public tracker](https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-harmful-2025), updated October 23 with state agency data as of October 22, directly reports Louisiana's change since July 2025: 67,391 fewer children and 154,090 fewer total participants. It publishes both declines as 19 percent and children's share of the decline as 44 percent. Those percentages are displayed with CBPP's original whole number precision. These are attributed secondary findings, not independently retrieved September LDH observations. No new total, child, or adult endpoint is inferred from them.
+
+**July 2026, original USDA snapshot.** The [official federal index](https://fns-prod.azureedge.us/pd/supplemental-nutrition-assistance-program-snap), updated October 20, identifies July 2026 as its latest month. The three original tables are dated October 9, 2026. Each has one page, with a Louisiana row:
+
+* [Persons](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-10.pdf)
+* [Households](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-10.pdf)
+* [Benefits](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-10.pdf)
+
+| Federal observation | Persons | Households | Benefits |
+| :--- | ---: | ---: | ---: |
+| July 2025 | 800,046 | 393,849 | $147,901,883 |
+| June 2026, preliminary | 626,575 | 316,703 | $118,390,312 |
+| July 2026, initial | 613,661 | 309,714 | $115,648,323 |
+
+The federal monthly comparisons use June and July from these same tables. Persons fell by 12,914, or 2.1 percent; households fell by 6,989, or 2.2 percent; benefits fell by $2,741,989, or 2.3 percent. The separate July 2025 to July 2026 federal recipient decline is 186,385, or 23.3 percent. Percent changes divide the difference by the earlier observation and round to one decimal place. July benefits display as $115.6 million, with the exact amount beside the card.
+
+USDA warns that June and July observations are preliminary, subject to significant revision, and may include disaster assistance. Its Louisiana recipient counts differ from LDH's original table: July 2025 is 800,046 federally versus 805,633 in LDH, and June 2026 is 626,575 federally versus 635,406 in LDH. No retrieved official explanation reconciles the Louisiana differences. The dashboard therefore retains both source identities, uses each source's own comparison values, and does not connect the federal July point to the LDH June point. Federal totals provide no child breakdown.
+
+The exact inputs, source URLs, cutoff dates, status labels, and missing endpoint fields are recorded in [data/current-snapshot.json](data/current-snapshot.json). This file is a provenance record for the embedded display, not an automated pipeline.
+
 | Series | Displayed cutoff | Verification in this review |
 | :--- | :--- | :--- |
+| CBPP published participation changes | September 2026 | Public Louisiana row checked; secondary source clearly attributed; no original monthly endpoint inferred |
+| USDA persons, households, and benefits | July 2026 | Three original federal tables retrieved; preliminary status and separate comparison basis disclosed |
 | Total recipients and cases | June 2026 | Original two page LDH table retrieved; twelve monthly observations reconciled |
 | Children and adults | June 2026 | Historical inputs retained from the earlier dashboard review; current June original age table not retrieved |
 | Renewal outcomes | June 2026 | Historical monthly series retained; current original table not retrieved |
@@ -18,9 +44,9 @@ The fixed baseline remains July 2025, the month in which H.R. 1 was enacted on J
 | Certified payment error rates | Federal FY2025 | All displayed Louisiana and national certified rates rechecked against original USDA tables |
 | FRAC fiscal reference | August 2026 publication using federal FY2025 issuance | Original FRAC table rechecked |
 
-CBPP's public tracker, updated October 23, 2026, identifies Louisiana participation observations through September 2026. Its downloadable workbook links to the [LDH FY2027 statistics index](https://ldh.la.gov/page/program-statistics-2026-2027). That index and newer original tables could not be retrieved during this review. This is an access gap, not evidence that later reports are unpublished. The dashboard does not infer new endpoints from CBPP's differences or insert its secondary values as original LDH observations.
+CBPP's downloadable workbook links to the [LDH FY2027 statistics index](https://ldh.la.gov/page/program-statistics-2026-2027). The renewed retrieval returned HTTP 403 with Cloudflare error code 1010, establishing an automated access restriction. Retrieval stopped without bypassing that restriction. This is an access gap, not evidence that later reports are unpublished. CBPP's directly published changes are shown in the new attributed snapshot, while the original LDH monthly series retains its earlier cutoff.
 
-Reports needed before extending the series:
+Reports needed before extending the original LDH monthly series:
 
 1. Original children and adults tables for July, August, and September 2026, plus a current FY2026 age table to repeat the June endpoint check.
 2. Original total recipient, case, benefit issuance, renewal, and earned income household tables for July 2026 onward.
@@ -97,9 +123,9 @@ The primary procedural share is 242,560 divided by 322,048, or 75.3 percent. The
 | Expanded ABAWD age range for applicable applications and redeterminations | November 1, 2025 | [LDH applicability chart](https://www.ldh.la.gov/page/abawd), also identified by [page 5514](https://ldh.la.gov/page/5514) |
 | Shutdown disruption; restoration announcement | November 2025; November 17, 2025 | [LDH notice](https://ldh.la.gov/news/shutdown-snap-benefits) and [governor announcement](https://www.gov.louisiana.gov/news/4989) |
 | New 36 month ABAWD time limit period | April 1, 2026 | [LDH time limit guidance](https://www.ldh.la.gov/page/abawd) identifies April 2026 through March 2029 |
-| Displayed participation cutoff | June 2026 | [Original LDH recipient table](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Cases_Rec.pdf), page 2 |
+| Original LDH participation series cutoff | June 2026 | [Original LDH recipient table](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Cases_Rec.pdf), page 2 |
 | State administrative share rises to 75 percent | October 1, 2026 | [Public Law 119 21](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm), section 10106 |
-| Content review; no new observation month | November 2, 2026 | This review ledger |
+| Content review; separate September CBPP and July USDA snapshots | November 2, 2026 | This review ledger; November is not a new observation month |
 | General benefit sharing start, scheduled future policy | October 1, 2027 | Same law, section 10105; statutory exceptions apply |
 
 Official indexed LDH statements were available where direct page retrieval returned 403. The governor's full louisiana.gov URL worked during this review; the shorter gov.la.gov URL did not. Only public statements are cited. Restricted advocate correspondence is not published, anonymously paraphrased as agency reporting, or used to resolve source ambiguities. A public agency explanation is not an independent causal finding. The timeline's proximity and sequence do not establish causation.
