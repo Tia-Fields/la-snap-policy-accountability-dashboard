@@ -16,20 +16,32 @@ The dashboard pairs that headline with the administrative machinery behind SNAP 
 
 The dashboard does not claim that H.R.1 alone caused the observed decline. It documents the timing and scale of the change and presents administrative closure and payment-error data that provide important context for understanding the policy environment.
 
-It is built as a single self-contained HTML file with no backend, so it loads instantly, can be hosted anywhere, audited line by line, and forked without dependencies.
+It is a static HTML application with analytical inputs embedded in index.html and no backend or live data pipeline. Chart.js, Leaflet, Tailwind CSS, and Inter are loaded from external providers. The repository description's reference to an Airtable pipeline does not describe the current implementation.
+
+Review of November 2, 2026
+
+July 2025 remains the fixed baseline. H.R. 1 was enacted July 4, 2025; its provisions have different implementation dates. The content review date does not advance an observation cutoff.
+
+Participation and renewal observations remain through June 2026. Closure observations remain through July 2026 effective dates, from reports dated July 2025 through June 2026. District data remain the December 2025 benefit month. USDA's latest listed certified payment error rate is FY2025.
+
+CBPP's public tracker, updated October 23, identifies Louisiana participation observations through September 2026. The original newer LDH tables could not be retrieved during this review. June is the dashboard's retained reporting cutoff, not a claim about the latest published Louisiana observation. No new endpoint was inferred from secondary differences, rounded percentages, chart images, or working spreadsheets.
+
+The original total recipient and case series, June earned income household figures, closure categories, and USDA rates were independently rechecked. Child, renewal, and benefit observations retain their earlier source provenance where a current original report could not be retrieved. SOURCES.md records those distinctions and the reports still needed.
+
+The update adds an illustrated timeline before Methodology, explicit comparison labels, a more precise closure caveat, direct source links, accessible chart descriptions, and a fallback that keeps district controls available if Chart.js fails to load. Existing colors, typography, logo, attribution, district observations, map geometry, navigation styling, and chart types are preserved.
 
 Key Findings
 Metric	Value	Meaning
-Children lost from SNAP	82,064	Decline from 363,165 children in July 2025 to 281,101 in June 2026
+Net change in child participation	82,064 fewer	Decline from 363,165 children in July 2025 to 281,101 in June 2026
 Child participation decline	22.6%	Decline in child participation over the same period
 Children's share of total losses	48.2%	Children represented 45.1% of the baseline caseload
 Total participants lost	170,227	Statewide decline in SNAP participation over the analyzed period
-Procedural closures	242,560	Cases closed through procedural categories during the analyzed reporting period
+Procedural closure events	242,560	Recorded events in procedural categories, not unique households or people across months
 Procedural share of closures	75.3%	Share of reported closures classified as procedural
 Income-based closures	16,017	Closures classified under income-related eligibility reasons
 FY2025 payment error rate	8.14%	Louisiana's federally certified FY2025 SNAP payment error rate
 FY2024 payment error rate	6.62%	Louisiana's federally certified FY2024 rate
-Estimated FY2028 state exposure	$226.4M	Illustrative annual exposure under the dashboard's stated cost-share assumptions
+FRAC reference exposure	$226.4M	Illustrative benefit share plus additional administrative costs; components have different statutory start years
 
 Note: The statewide participant figures and closure totals are based on different reporting periods and should not be interpreted as a single matched cohort.
 
@@ -51,7 +63,7 @@ Children represented approximately 45.1 percent of all SNAP participants at the 
 
 The dashboard also presents economic context, including SNAP participation relative to a fixed 125-percent-of-poverty population benchmark and average monthly benefits per recipient.
 
-What Is Driving It
+What Closure Records Show
 
 The closure section separates procedural closures from eligibility-related closures.
 
@@ -88,14 +100,16 @@ Louisiana's certified rate increased from:
 6.62 percent in FY2024
 to 8.14 percent in FY2025
 
-The FY2025 rate places Louisiana in the federal cost-sharing band associated with a 10 percent state share of SNAP benefit costs under the framework described in the dashboard.
+The FY2025 rate falls in the band associated with a 10 percent state share. For FY2028, states may elect FY2025 or FY2026. The FY2025 scenario does not settle Louisiana's final FY2028 assessment.
 
 The dashboard estimates potential state exposure using specified benefit-issuance and administrative-cost assumptions. These are scenario estimates, not forecasts of an exact future state payment.
 
-The FY2028 illustrative estimate is approximately $226.4 million annually, consisting of:
+The FRAC reference estimate is approximately $226.4 million, consisting of:
 
 approximately $184.1 million in benefit cost exposure
 approximately $42.3 million in administrative cost exposure
+
+The administrative component is additional exposure, not the total state administrative share. Federal administrative reimbursement fell to 25 percent on October 1, 2026. The general benefit sharing start under enacted law is October 1, 2027, subject to statutory exceptions.
 
 The dashboard also provides sensitivity calculations using more recent issuance levels.
 
@@ -103,14 +117,14 @@ Important Data-Quality Note on Closure Reports
 
 The closure analysis aggregates monthly LDH SNAP closure reports.
 
-The dashboard identifies a potential duplication between the December 2025 and February 2026 reports. If the February report is excluded as a duplicate:
+The November 2025 and January 2026 reports concern closures effective December 2025 and February 2026, respectively. They have identical major category totals but different detailed reason codes. The discrepancy remains unresolved. Excluding the February effective month solely as a sensitivity check:
 
 the closure total falls from 322,048 to 294,405
-the procedural share changes from 75.3 percent to approximately 74.8 percent
+the procedural total becomes 220,112 and the share changes from 75.3 percent to approximately 74.8 percent
 
 This does not materially change the conclusion that procedural closures constitute the large majority of reported closures, but it does affect the absolute closure count.
 
-The dashboard therefore treats the reported total transparently rather than silently removing a potentially duplicated report.
+The dashboard retains the published rows. This sensitivity check does not establish that either report is a duplicate.
 
 A Note on Causation
 
@@ -170,7 +184,15 @@ The child loss figure is therefore an author calculation from two published endp
 
 Total Participation
 
-The statewide participation comparison uses the monthly LDH SNAP participation series. The statewide participant-loss figure is calculated from the applicable beginning and ending reporting-period values.
+The statewide participation comparison uses the monthly LDH SNAP participation series. Three comparisons are labeled separately:
+
+July 2025 to June 2026: 170,227 fewer recipients, or a 21.1 percent decline from the fixed baseline.
+
+June 2025 to June 2026: 166,484 fewer recipients, or a 20.8 percent year over year decline.
+
+May to June 2026: 2,677 more recipients, or a 0.4 percent monthly increase.
+
+These are differences between monthly administrative counts, not a longitudinal count of unique people who left SNAP.
 
 Because the statewide participation series, child series, closure series, and district dataset cover different reporting periods, they should not be interpreted as a single matched administrative cohort.
 
@@ -180,7 +202,7 @@ Closure totals are calculated from monthly LDH closure reports covering the dash
 
 Closure categories are reported as provided by the agency. The dashboard does not reinterpret procedural closures as affirmative findings of eligibility or ineligibility.
 
-A potential duplicate between the December 2025 and February 2026 closure reports is disclosed in the dashboard and methodology.
+The unresolved matching major category totals for closures effective December 2025 and February 2026 are disclosed beside the closure chart and in the methodology. Report month and effective month are recorded separately.
 
 District Data
 
@@ -206,7 +228,7 @@ Actual costs may vary based on future SNAP issuance, payment error rates, admini
 
 Running Locally
 
-No build step, no dependencies, no server required.
+No build step or backend is required. Internet access is needed for the existing external chart, map, style, and font dependencies.
 
 git clone https://github.com/Tia-Fields/la-snap-policy-accountability-dashboard.git
 cd la-snap-policy-accountability-dashboard
@@ -224,7 +246,9 @@ http://localhost:8000
 
 Deploying with GitHub Pages
 
-Push to the main branch.
+Publish changes to the existing main branch in Tia-Fields/la-snap-policy-accountability-dashboard.
+
+The November 2 inspection found no AGENTS.md, package manifest, custom Actions workflow, or data pipeline in the tracked tree. GitHub reports a successful managed "pages build and deployment" workflow from main. The live HTML matched commit 533461a405d1f4e3ab71926122a9f2b253ce16ad before this update. Preserve this deployment process.
 
 In the repository, go to:
 
@@ -242,7 +266,7 @@ No backend
 Tailwind CSS via CDN
 Chart.js via CDN
 Inter typeface
-All analytical data embedded inline in the page
+All analytical data embedded inline in the page; monthly recipient inputs generate the poverty coverage series and monthly closure categories generate the closure chart totals
 No database or external API required for dashboard operation
 
 The self-contained architecture allows the dashboard to be independently inspected, hosted, audited, and forked.
