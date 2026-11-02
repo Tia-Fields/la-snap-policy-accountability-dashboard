@@ -1,0 +1,172 @@
+{
+  "reviewed_on": "2026-11-02",
+  "rows": [
+    {
+      "federal_fiscal_year": 2023,
+      "observation_start": "2022-10-01",
+      "observation_end": "2023-09-30",
+      "louisiana_caper_pct": 23.88,
+      "us_caper_pct": 44.52,
+      "caper_source": "caper_fy2023"
+    },
+    {
+      "federal_fiscal_year": 2024,
+      "observation_start": "2023-10-01",
+      "observation_end": "2024-09-30",
+      "louisiana_caper_pct": 28.1,
+      "us_caper_pct": 43.81,
+      "louisiana_per_pct": 6.62,
+      "louisiana_overpayment_pct": 5.14,
+      "louisiana_underpayment_pct": 1.48,
+      "us_per_pct": 10.93,
+      "caper_source": "caper_fy2024",
+      "per_source": "per_fy2024"
+    },
+    {
+      "federal_fiscal_year": 2025,
+      "observation_start": "2024-10-01",
+      "observation_end": "2025-09-30",
+      "louisiana_caper_pct": 30.51,
+      "us_caper_pct": 38.34,
+      "louisiana_per_pct": 8.14,
+      "louisiana_overpayment_pct": 6.84,
+      "louisiana_underpayment_pct": 1.3,
+      "us_per_pct": 10.62,
+      "caper_source": "caper_fy2025",
+      "per_source": "per_fy2025"
+    }
+  ],
+  "changes_fy2024_to_fy2025_percentage_points": {
+    "louisiana_caper": 2.41,
+    "us_caper": -5.47,
+    "louisiana_per": 1.52,
+    "louisiana_overpayment": 1.7,
+    "louisiana_underpayment": -0.18
+  },
+  "definitions": {
+    "CAPER": "Official annual quality control estimate for negative actions: denied applications and terminated or suspended benefits. It covers whether the action was accurate and whether required procedures, notices, and timing were correct.",
+    "CAPER_error_example": "A missing, inaccurate, incomplete, or late required notice can create a case and procedural error even when the eligibility decision is correct.",
+    "CAPER_not": "It is not the share of closures coded procedural, not the share of all SNAP households denied benefits, and not a direct estimate of the proportion of eligible households wrongfully denied. Not every CAPER error means the household should have received benefits.",
+    "PER": "Official annual payment accuracy measure for active cases, combining overpayments and underpayments. It does not include negative action errors and is not a fraud rate.",
+    "procedural_closure_share": "Author aggregation of administrative reason codes: procedural closure events divided by all recorded closure events over the identified effective months. A procedural reason is not itself a verified agency error or proof that the household remained eligible.",
+    "unit_note": "CAPER is a sample based annual rate for negative actions. Closure shares use recorded monthly events with a narrower administrative population. Even when periods align, the universes and denominators remain different."
+  },
+  "closure_period_comparability": {
+    "observation_start": "2025-08",
+    "observation_end": "2026-07",
+    "federal_fiscal_year_months_available": {
+      "2025": [
+        "2025-08",
+        "2025-09"
+      ],
+      "2026": [
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07"
+      ]
+    },
+    "complete_matching_annual_pairs_available": 0,
+    "explanation": "The closure series contains two months of federal FY2025 and ten months of federal FY2026. It supplies no complete fiscal year that can be paired with the two latest official annual PER and CAPER observations.",
+    "FY2025_timing": "FY2025 ends September 30, 2025, before the October 1, 2025 LDH transfer and November 2025 work rule implementation. Its period includes July through September 2025 following H.R.1 enactment, but timing alone does not establish effects.",
+    "closure_uncertainty": "Keep the detailed December 2025 versus February 2026 concern in source documentation. Matching aggregates do not establish identical full reports; some detailed other eligibility codes differ."
+  },
+  "future_monitoring_design": [
+    "Publish each annual PER and CAPER with its federal fiscal year and publication date. Retain monthly procedural event counts and their share of all closure events separately.",
+    "For annual comparisons, group closures by effective date from October through September. Calculate an annual procedural share as the sum of procedural events divided by the sum of all closure events, rather than the unweighted mean of monthly percentages.",
+    "Acquire full historical closure years and additional annual quality control observations before estimating any relationship. Report definitions, sample uncertainty, changes to reason coding, and known data concerns.",
+    "If public agency data permit a closer analysis, obtain monthly negative action quality control sample counts, weights, findings by decision versus notice or timing error, and reinstatement measures. Keep cases, events, households, and people distinct.",
+    "Describe any association as descriptive. A causal claim requires an explicit comparison design that addresses policy timing, case composition, administrative changes, and other confounding factors."
+  ],
+  "sources": {
+    "caper_index": {
+      "url": "https://fns-prod.azureedge.us/snap/qc/caper",
+      "canonical_agency_url": "https://www.fns.usda.gov/snap/qc/caper",
+      "page_updated": "2026-06-24"
+    },
+    "caper_fy2025": {
+      "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-caper.pdf",
+      "title": "Supplemental Nutrition Assistance Program: Case and Procedural Error Rates (CAPER), Fiscal Year 2025",
+      "publication_date": "2026-06-24",
+      "pdf_page": 1
+    },
+    "caper_fy2024": {
+      "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-fy24QC-CAPER.pdf",
+      "title": "Supplemental Nutrition Assistance Program: Case and Procedural Error Rates (CAPER), Fiscal Year 2024",
+      "publication_date": "2025-06-30",
+      "pdf_page": 1
+    },
+    "caper_fy2023": {
+      "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qc-caper-fy23.pdf",
+      "title": "Supplemental Nutrition Assistance Program: Case and Procedural Error Rates (CAPER), Fiscal Year 2023",
+      "publication_date": "2024-06-28",
+      "pdf_page": 1
+    },
+    "per_fy2025": {
+      "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-per.pdf",
+      "title": "Supplemental Nutrition Assistance Program: Payment Error Rates, Fiscal Year 2025",
+      "publication_date": "2026-06-24",
+      "pdf_page": 1
+    },
+    "per_fy2024": {
+      "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-fy24QC-PER.pdf",
+      "title": "Supplemental Nutrition Assistance Program: Payment Error Rates, Fiscal Year 2024",
+      "publication_date": "2025-06-30",
+      "pdf_page": 1
+    },
+    "qc_method": {
+      "url": "https://fns-prod.azureedge.us/snap/qc/annual-reports",
+      "claim": "States conduct monthly statistical sample reviews of active and negative cases. Federal subsamples validate official annual PER and CAPER. Annual reports distinguish active benefit accuracy and negative action accuracy."
+    },
+    "qc_definitions": {
+      "url": "https://fns-prod.azureedge.us/snap/qc/efficiency-effectiveness-measures",
+      "claim": "PER concerns eligibility and benefit amounts for participants. CAPER concerns denied, terminated, or suspended cases, plus compliance with procedural and notice requirements."
+    }
+  },
+  "next_annual_checkpoint": {
+    "federal_fiscal_year": 2026,
+    "normal_publication_deadline": "2027-06-30",
+    "status": "No certified FY2026 value verified as of November 2, 2026.",
+    "qualification": "7 CFR 275.23(c) provides an exception for late state data.",
+    "source_url": "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-II/subchapter-C/part-275/section-275.23"
+  },
+  "benefit_cost_share": {
+    "general_start_date": "2027-10-01",
+    "general_start_fiscal_year": 2028,
+    "first_year_rate_election": [
+      2025,
+      2026
+    ],
+    "later_year_reference": "Third preceding federal fiscal year",
+    "bands": [
+      {
+        "minimum_per": 0,
+        "maximum_per_exclusive": 6,
+        "state_share_pct": 0
+      },
+      {
+        "minimum_per": 6,
+        "maximum_per_exclusive": 8,
+        "state_share_pct": 5
+      },
+      {
+        "minimum_per": 8,
+        "maximum_per_exclusive": 10,
+        "state_share_pct": 10
+      },
+      {
+        "minimum_per": 10,
+        "maximum_per_exclusive": null,
+        "state_share_pct": 15
+      }
+    ],
+    "source_url": "https://www.govinfo.gov/app/details/PLAW-119publ21",
+    "qualification": "Section 10105 provides specific high error rate delayed starts. The FY2025 based Louisiana 10% scenario is not a final FY2028 assessment."
+  }
+}

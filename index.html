@@ -73,6 +73,12 @@
     .timeline-icon { position: relative; display: flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; border: 1px solid #b3d3cc; border-radius: 50%; color: #005236; background: #f0f7f6; }
     .timeline-icon svg { width: 1.35rem; height: 1.35rem; }
     .timeline-card { min-width: 0; }
+    .comparison-wheel { position: relative; width: 170px; height: 170px; }
+    .wheel-label { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; pointer-events: none; color: #005236; }
+    .wheel-label strong { font-size: 1.8rem; font-weight: 900; }
+    .wheel-label span { font-size: 0.75rem; font-weight: 700; }
+    details > summary { min-height: 28px; }
+    details:focus-within { scroll-margin-top: var(--header-offset, 14rem); }
     .timeline-card a { overflow-wrap: anywhere; }
     @media (max-width: 768px) { .metric-value { font-size: 2rem; } .chart-container { height: 300px; } }
     @media (prefers-reduced-motion: reduce) {
@@ -101,13 +107,13 @@
         </div>
       </div>
 
-      <nav class="flex flex-wrap gap-3 text-[11px] font-black uppercase tracking-widest text-slate-600">
-        <a href="#latest-data" class="hover:text-brand-700">Latest Data</a>
+      <nav class="flex flex-wrap gap-3 text-[11px] font-black uppercase tracking-widest text-slate-600" aria-label="Dashboard sections">
         <a href="#children" class="hover:text-brand-700">Child Impact</a>
-        <a href="#renewals" class="hover:text-brand-700">Renewals</a>
+        <a href="#poverty" class="hover:text-brand-700">Poverty Context</a>
+        <a href="#latest-data" class="hover:text-brand-700">Latest Child Data</a>
+        <a href="#error-rate" class="hover:text-brand-700">Payment Accuracy</a>
         <a href="#drivers" class="hover:text-brand-700">Closure Records</a>
         <a href="#districts" class="hover:text-brand-700">District Data</a>
-        <a href="#error-rate" class="hover:text-brand-700">Fiscal Context</a>
         <a href="#action" class="hover:text-brand-700">Policy Options</a>
         <a href="#timeline" class="hover:text-brand-700">Timeline</a>
         <a href="#methodology" class="hover:text-brand-700">Methodology</a>
@@ -117,287 +123,136 @@
 
   <main id="main-content" class="max-w-7xl mx-auto px-4 py-6 md:px-8 flex-grow">
 
-    <!-- Current published snapshots retain their own sources and reporting periods. -->
-    <section id="latest-data" class="glass-card rounded-3xl p-6 md:p-10 mb-8" aria-labelledby="latest-data-title">
-      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-3 mb-6">
-        <div>
-          <p class="text-[10px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">Louisiana SNAP monitoring</p>
-          <h2 id="latest-data-title" class="text-3xl font-black text-brand-900 tracking-tight">Latest Published Data</h2>
-        </div>
-        <p class="text-xs font-bold text-slate-500">Reviewed <time datetime="2026-11-02">November 2, 2026</time></p>
-      </div>
-
-      <div aria-labelledby="cbpp-snapshot-title">
-        <h3 id="cbpp-snapshot-title" class="text-lg md:text-xl font-black text-brand-900 mb-2">September 2026 &middot; CBPP published comparison</h3>
-        <p class="text-sm text-slate-600 leading-relaxed font-medium mb-5">Comparison with the July 2025 baseline. These changes are published by the Center on Budget and Policy Priorities using Louisiana participation data.</p>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div class="glass-card rounded-2xl p-5 border-t-4 border-accent-orange">
-            <p class="text-[10px] font-black uppercase tracking-widest text-accent-burnt mb-2">Fewer children receiving SNAP</p>
-            <div class="metric-value text-accent-burnt">67,391</div>
-            <p class="text-sm font-bold text-brand-900 mt-3">19% decline</p>
-            <p class="text-[11px] text-slate-600 mt-1 font-medium">July 2025 to September 2026</p>
-          </div>
-          <div class="glass-card rounded-2xl p-5 border-t-4 border-brand-500">
-            <p class="text-[10px] font-black uppercase tracking-widest text-brand-600 mb-2">Fewer total participants</p>
-            <div class="metric-value text-brand-700">154,090</div>
-            <p class="text-sm font-bold text-brand-900 mt-3">19% decline</p>
-            <p class="text-[11px] text-slate-600 mt-1 font-medium">July 2025 to September 2026</p>
-          </div>
-          <div class="glass-card rounded-2xl p-5 border-t-4 border-slate-400">
-            <p class="text-[10px] font-black uppercase tracking-widest text-slate-500 mb-2">Children's share of the decline</p>
-            <div class="metric-value text-slate-800">44%</div>
-            <p class="text-sm font-bold text-brand-900 mt-3">Of the total participation decline</p>
-            <p class="text-[11px] text-slate-600 mt-1 font-medium">July 2025 to September 2026</p>
-          </div>
-        </div>
-        <p class="text-xs text-slate-600 leading-relaxed font-medium mt-4">CBPP rounds these percentages to whole numbers. <a href="https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-harmful-2025" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Source: CBPP SNAP Tracker</a>, updated <time datetime="2026-10-23">October 23, 2026</time>, with state child participation data as of <time datetime="2026-10-22">October 22</time>.</p>
-        <p class="text-xs text-slate-600 leading-relaxed font-medium mt-2">The original FY2027 LDH tables could not be independently retrieved. These are attributed secondary published changes. They do not reconstruct monthly counts or estimate a September endpoint. The original LDH analysis below retains its verified reporting periods.</p>
-      </div>
-
-      <div class="border-t border-slate-200 pt-6 mt-6" aria-labelledby="usda-snapshot-title">
-        <h3 id="usda-snapshot-title" class="text-lg md:text-xl font-black text-brand-900 mb-2">July 2026 &middot; Original USDA tables</h3>
-        <p class="text-sm text-slate-600 leading-relaxed font-medium mb-5">Latest month in the federal tables checked for this review. July figures are initial; June figures are preliminary. Both months are subject to significant revision, and federal data may include disaster assistance. The tables show data as of <time datetime="2026-10-09">October 9, 2026</time>.</p>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div class="glass-card rounded-2xl p-5 border-t-4 border-brand-500">
-            <p class="text-[10px] font-black uppercase tracking-widest text-brand-600 mb-2">Persons receiving SNAP</p>
-            <div class="metric-value text-brand-700">613,661</div>
-            <p class="text-[11px] text-slate-600 mt-3 font-medium">June to July 2026: 12,914 fewer, a 2.1% decline</p>
-            <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-10.pdf" class="inline-block text-xs font-bold text-brand-700 underline decoration-brand-300 mt-3" target="_blank" rel="noopener">USDA persons table</a>
-          </div>
-          <div class="glass-card rounded-2xl p-5 border-t-4 border-brand-300">
-            <p class="text-[10px] font-black uppercase tracking-widest text-brand-600 mb-2">Households receiving SNAP</p>
-            <div class="metric-value text-brand-700">309,714</div>
-            <p class="text-[11px] text-slate-600 mt-3 font-medium">June to July 2026: 6,989 fewer, a 2.2% decline</p>
-            <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-10.pdf" class="inline-block text-xs font-bold text-brand-700 underline decoration-brand-300 mt-3" target="_blank" rel="noopener">USDA households table</a>
-          </div>
-          <div class="glass-card rounded-2xl p-5 border-t-4 border-accent-orange">
-            <p class="text-[10px] font-black uppercase tracking-widest text-accent-burnt mb-2">Monthly SNAP benefits</p>
-            <div class="metric-value text-accent-burnt">$115.6M</div>
-            <p class="text-[11px] text-slate-600 mt-2 font-medium">Exact July total: $115,648,323</p>
-            <p class="text-[11px] text-slate-600 mt-2 font-medium">June to July 2026: $2,741,989 less, a 2.3% decline</p>
-            <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-10.pdf" class="inline-block text-xs font-bold text-brand-700 underline decoration-brand-300 mt-3" target="_blank" rel="noopener">USDA benefits table</a>
-          </div>
-        </div>
-        <div class="rounded-2xl border border-brand-100 bg-brand-50 px-5 py-4 mt-4">
-          <p class="text-xs text-brand-900 leading-relaxed font-semibold"><strong>Federal year over year comparison:</strong> Within the USDA series, Louisiana had 186,385 fewer participants in July 2026 than July 2025, a 23.3 percent decline. Both observations come from the same federal table.</p>
-          <p class="text-xs text-brand-900 leading-relaxed font-medium mt-2">USDA counts differ from LDH counts. These federal observations remain separate from the historical LDH series and its July 2025 baseline. The monthly changes above compare USDA June and July observations only.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Hero Header: CHILD CENTERED -->
+    <!-- Children lead the narrative. Each source retains its own reporting period. -->
     <section class="relative overflow-hidden rounded-3xl bg-brand-700 text-white mb-5" aria-labelledby="hero-title">
       <div class="absolute inset-0 bg-gradient-to-br from-brand-900 via-brand-700 to-brand-600 opacity-95"></div>
       <div class="absolute inset-0 header-pattern"></div>
       <div class="relative px-6 py-9 md:px-12 md:py-11">
         <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
           <div class="max-w-3xl">
-            <div class="mb-4 inline-flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full bg-accent-orange animate-pulse" aria-hidden="true"></span>
-              <span class="text-[11px] font-black uppercase tracking-widest text-accent-mint">Original LDH Analysis &middot; Through June 2026</span>
-            </div>
-            <h2 id="hero-title" class="text-3xl font-black md:text-5xl tracking-tight mb-3 leading-tight uppercase">82,064 Fewer Louisiana Children Receiving SNAP</h2>
-            <p class="text-sm font-black uppercase tracking-widest text-accent-mint mb-3">Historical comparison &middot; July 2025 to June 2026</p>
-            <p class="text-base md:text-lg text-white/90 leading-snug font-medium mb-4">
-              Between July 2025 and June 2026, child SNAP participation fell 22.6 percent, compared with 19.9 percent for adults. Children were 45.1 percent of the July 2025 caseload and 48.2 percent of the statewide participation decline. Participation rose slightly from May to June, but remained far below July 2025 levels. Average benefits per participant were essentially flat, rising about 0.9 percent from $184.57 to $186.32.
-            </p>
+            <div class="mb-4 inline-flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-accent-orange animate-pulse" aria-hidden="true"></span><span class="text-[11px] font-black uppercase tracking-widest text-accent-mint">Child Nutrition Accountability Monitor</span></div>
+            <h2 id="hero-title" class="text-3xl font-black md:text-5xl tracking-tight mb-3 leading-tight uppercase">Fewer Louisiana Children Are Receiving SNAP</h2>
+            <p class="text-base md:text-lg text-white/90 leading-snug font-medium mb-4">Louisiana's original monthly records show 82,064 fewer children receiving SNAP in June 2026 than in July 2025. The decline reached every parish. This dashboard follows children's participation, the conditions facing their families, and whether the state is improving payment accuracy while protecting access.</p>
+            <p class="text-sm text-white/80 font-medium mb-4">The latest published child comparison, through September 2026, appears below with its source and reporting period.</p>
             <div class="h-px w-24 bg-accent-mint/50 mb-4"></div>
-            <p class="text-sm text-accent-mint font-bold uppercase tracking-widest">
-              Policy Analysis &amp; Research: <strong>Tia Fields</strong>, Safety Net Policy Analyst | Invest in Louisiana
-            </p>
+            <p class="text-sm text-accent-mint font-bold uppercase tracking-widest">Policy Analysis &amp; Research: <strong>Tia Fields</strong>, Safety Net Policy Analyst | Invest in Louisiana</p>
           </div>
-
-          <div class="bg-white/10 border border-white/20 backdrop-blur-md rounded-2xl p-6 min-w-[280px]">
-            <div class="text-[11px] uppercase tracking-widest font-bold text-accent-mint mb-3 text-center">Change in Child SNAP Participation</div>
-            <div class="flex justify-center px-3 py-1 rounded-full text-[11px] font-bold bg-white/15 text-white mb-4 uppercase">July 2025 &rarr; June 2026</div>
-            <div class="flex flex-col items-center">
-              <span class="text-5xl font-black">82,064</span>
-              <p class="text-[11px] uppercase font-black tracking-widest text-white/75 mt-2">Fewer Children &middot; 22.6% Decline</p>
-            </div>
+          <div class="bg-white/10 border border-white/20 backdrop-blur-md rounded-2xl p-6 w-full lg:w-auto lg:min-w-[280px]">
+            <div class="text-[11px] uppercase tracking-widest font-bold text-accent-mint mb-3 text-center">Original LDH Child Participation</div>
+            <div class="flex justify-center px-3 py-1 rounded-full text-[11px] font-bold bg-white/15 text-white mb-4 uppercase">July 2025 to June 2026</div>
+            <div class="flex flex-col items-center"><span class="text-5xl font-black">82,064</span><p class="text-[11px] uppercase font-black tracking-widest text-white/75 mt-2">Fewer Children &middot; 22.6% Decline</p></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Data freshness / period strip -->
-    <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-8" aria-label="Data reporting periods by source">
-      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">CBPP Published Comparison</p><p class="text-sm font-black text-brand-900 mt-1">September 2026</p></div>
-      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">USDA Monthly Snapshot</p><p class="text-sm font-black text-brand-900 mt-1">July 2026</p></div>
-      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Original LDH Participation</p><p class="text-sm font-black text-brand-900 mt-1">Through June 2026</p></div>
-      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Renewals</p><p class="text-sm font-black text-brand-900 mt-1">Through June 2026</p></div>
-      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Closures</p><p class="text-sm font-black text-brand-900 mt-1">Through July 2026</p></div>
-      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">District SNAP Data</p><p class="text-sm font-black text-brand-900 mt-1">December 2025</p></div>
-      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Payment Error Rate</p><p class="text-sm font-black text-brand-900 mt-1">FY2025 Certified</p></div>
-      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Content Review</p><p class="text-sm font-black text-brand-900 mt-1"><time datetime="2026-11-02">November 2, 2026</time></p></div>
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6" aria-label="Principal reporting periods">
+      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Original LDH Child Series</p><p class="text-sm font-black text-brand-900 mt-1">Through June 2026</p></div>
+      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">CBPP Child Comparison</p><p class="text-sm font-black text-brand-900 mt-1">September 2026</p></div>
+      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">USDA Accuracy Rates</p><p class="text-sm font-black text-brand-900 mt-1">FY2025 Certified</p></div>
+      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Website Review</p><p class="text-sm font-black text-brand-900 mt-1"><time datetime="2026-11-02">November 2, 2026</time></p></div>
+    </section>
+    <p class="text-xs text-slate-600 leading-relaxed font-medium mb-8">July 2025 remains the baseline. H.R. 1 was enacted July 4, 2025; its provisions have different implementation dates. Reporting cutoffs describe the observations available here. The website review date does not add a new month of data, and timing alone does not establish causation.</p>
+    <p id="chartLoadNotice" hidden role="status" class="rounded-xl border border-amber-200 bg-amber-50 p-4 mb-6 text-sm">Charts could not load. The findings, accessible data tables, and source links remain available.</p>
+
+    <section id="children" class="glass-card rounded-3xl p-6 md:p-10 mb-8" aria-labelledby="children-title">
+      <p class="text-[10px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">Children's participation &middot; Original LDH records</p>
+      <h2 id="children-title" class="text-3xl font-black text-brand-900 tracking-tight mb-3">A Large Decline Across All 64 Parishes</h2>
+      <p class="text-sm text-slate-600 leading-relaxed font-medium mb-6 max-w-4xl">Children's participation fell 22.6 percent from July 2025 to June 2026, compared with 19.9 percent for adults. Children accounted for 48.2 percent of the statewide decline, although they were 45.1 percent of the July caseload. Every parish reported fewer children receiving SNAP at the June endpoint.</p>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+        <div class="bg-slate-50 rounded-xl p-4 border border-slate-100"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">July 2025 Children</p><p class="text-3xl font-black text-brand-900 mt-2">363,165</p><p class="text-xs text-slate-600 mt-1">Fixed comparison month</p></div>
+        <div class="bg-slate-50 rounded-xl p-4 border border-slate-100"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">June 2026 Children</p><p class="text-3xl font-black text-accent-burnt mt-2">281,101</p><p class="text-xs text-slate-600 mt-1">Latest original LDH child observation verified here</p></div>
+        <div class="bg-slate-50 rounded-xl p-4 border border-slate-100"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Parishes With a Decline</p><p class="text-3xl font-black text-brand-900 mt-2">64 of 64</p><p class="text-xs text-slate-600 mt-1">July 2025 compared with June 2026</p></div>
+      </div>
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5">
+        <h3 class="text-sm font-black text-brand-900 uppercase tracking-widest mb-1">Children Receiving SNAP Each Month</h3>
+        <p class="text-xs text-slate-500 font-medium mb-4">Twelve original observations, July 2025 through June 2026. Children are recipients under age 18.</p>
+        <div class="chart-container"><canvas id="childDeclineChart" role="img" aria-label="Monthly child SNAP participation from July 2025 through June 2026. July: 363,165. November: 321,093. December: 341,652. May: 280,069. June: 281,101. Complete values are in the table below."></canvas></div>
+        <p class="text-xs text-slate-600 leading-relaxed mt-4"><strong>Monthly movement:</strong> Participation increased by 1,032 children from May to June, or 0.4 percent. The November decline and December rebound also show that the July baseline decline was not uninterrupted.</p>
+        <details class="mt-4 text-xs text-slate-600"><summary class="cursor-pointer font-bold text-brand-700">View monthly child and adult counts</summary><div class="overflow-x-auto mt-3"><table class="w-full text-right"><caption class="text-left font-semibold mb-2">LDH recipients by age, with original PDF page references</caption><thead><tr><th class="p-2 text-left" scope="col">Month</th><th class="p-2" scope="col">Children</th><th class="p-2" scope="col">Adults</th><th class="p-2" scope="col">Total</th><th class="p-2" scope="col">PDF page</th></tr></thead><tbody><tr class="border-t border-slate-200"><th scope="row" class="p-2 text-left font-medium">July 2025</th><td class="p-2">363,165</td><td class="p-2">442,468</td><td class="p-2">805,633</td><td class="p-2">24</td></tr>
+<tr class="border-t border-slate-200"><th scope="row" class="p-2 text-left font-medium">August 2025</th><td class="p-2">359,702</td><td class="p-2">439,006</td><td class="p-2">798,708</td><td class="p-2">22</td></tr>
+<tr class="border-t border-slate-200"><th scope="row" class="p-2 text-left font-medium">September 2025</th><td class="p-2">356,825</td><td class="p-2">435,944</td><td class="p-2">792,769</td><td class="p-2">20</td></tr>
+<tr class="border-t border-slate-200"><th scope="row" class="p-2 text-left font-medium">October 2025</th><td class="p-2">354,464</td><td class="p-2">431,528</td><td class="p-2">785,992</td><td class="p-2">18</td></tr>
+<tr class="border-t border-slate-200"><th scope="row" class="p-2 text-left font-medium">November 2025</th><td class="p-2">321,093</td><td class="p-2">400,201</td><td class="p-2">721,294</td><td class="p-2">16</td></tr>
+<tr class="border-t border-slate-200"><th scope="row" class="p-2 text-left font-medium">December 2025</th><td class="p-2">341,652</td><td class="p-2">414,420</td><td class="p-2">756,072</td><td class="p-2">14</td></tr>
+<tr class="border-t border-slate-200"><th scope="row" class="p-2 text-left font-medium">January 2026</th><td class="p-2">324,945</td><td class="p-2">396,715</td><td class="p-2">721,660</td><td class="p-2">12</td></tr>
+<tr class="border-t border-slate-200"><th scope="row" class="p-2 text-left font-medium">February 2026</th><td class="p-2">305,538</td><td class="p-2">380,699</td><td class="p-2">686,237</td><td class="p-2">10</td></tr>
+<tr class="border-t border-slate-200"><th scope="row" class="p-2 text-left font-medium">March 2026</th><td class="p-2">289,499</td><td class="p-2">353,793</td><td class="p-2">643,292</td><td class="p-2">8</td></tr>
+<tr class="border-t border-slate-200"><th scope="row" class="p-2 text-left font-medium">April 2026</th><td class="p-2">284,017</td><td class="p-2">353,557</td><td class="p-2">637,574</td><td class="p-2">6</td></tr>
+<tr class="border-t border-slate-200"><th scope="row" class="p-2 text-left font-medium">May 2026</th><td class="p-2">280,069</td><td class="p-2">352,660</td><td class="p-2">632,729</td><td class="p-2">4</td></tr>
+<tr class="border-t border-slate-200"><th scope="row" class="p-2 text-left font-medium">June 2026</th><td class="p-2">281,101</td><td class="p-2">354,305</td><td class="p-2">635,406</td><td class="p-2">2</td></tr></tbody></table></div></details>
+      </div>
+      <p class="text-xs text-slate-500 leading-relaxed mt-4"><a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Age.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Source: LDH recipients by children and adults</a>. Differences and percentages are author calculations. <a href="data/child-participation-monthly.csv" class="text-brand-700 underline decoration-brand-300" download>Download monthly counts</a>.</p>
     </section>
 
-    <aside class="rounded-2xl border border-brand-100 bg-brand-50 px-5 py-4 mb-8" aria-labelledby="availability-title">
-      <h2 id="availability-title" class="text-xs font-black uppercase tracking-widest text-brand-900 mb-2">July baseline and reporting cutoffs</h2>
-      <p class="text-xs text-slate-700 leading-relaxed font-medium">H.R. 1 was enacted July 4, 2025. July 2025 remains the fixed baseline; individual provisions have different implementation dates. The latest published snapshots above cover September 2026 in CBPP's comparison and July 2026 in USDA's original tables. The historical LDH participation and renewal series remain through June 2026. November 2 is the review date, not a reporting month.</p>
-      <p class="text-xs text-slate-700 leading-relaxed font-medium mt-2">Newer original LDH tables were inaccessible during this review. The dashboard therefore attributes the September comparison to <a href="https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-harmful-2025" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">CBPP's public tracker</a> and keeps the USDA snapshot separate. It does not create missing LDH monthly observations or treat inaccessible reports as unpublished. <a href="#verification-gaps" class="text-brand-700 underline decoration-brand-300">See the original reports still needed.</a></p>
-      <p id="chartLoadNotice" class="text-xs font-bold text-accent-burnt mt-2" role="status" hidden>Chart graphics could not load. The reported figures, source notes, and district lookup remain available.</p>
-    </aside>
-
-    <!-- KPI Section: CHILD CENTERED -->
-    <h2 id="historical-kpi-title" class="text-xs font-black uppercase tracking-widest text-brand-900 mb-3">Historical LDH comparison &middot; July 2025 to June 2026</h2>
-    <section class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8" aria-labelledby="historical-kpi-title">
-      <div class="glass-card rounded-2xl p-5 border-t-4 border-red-600">
-        <p class="text-[10px] font-black uppercase text-red-600 mb-1">Fewer Children Receiving SNAP</p>
-        <div class="metric-value text-red-700">82,064</div>
-        <p class="text-[11px] text-slate-600 mt-1 font-medium">July 2025 to June 2026</p>
+    <section id="poverty" class="glass-card rounded-3xl p-6 md:p-10 mb-8" aria-labelledby="poverty-title">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
+        <div><p class="text-[10px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">The conditions facing children</p><h2 id="poverty-title" class="text-2xl md:text-3xl font-black text-brand-900 tracking-tight mb-3">About One in Four Louisiana Children Lives Below the Poverty Line</h2><p class="text-sm text-slate-600 leading-relaxed font-medium">The 2025 American Community Survey estimates that 259,925 Louisiana children lived below the poverty threshold. The calculated child poverty rate is 25.2 percent, compared with 14.8 percent nationally. These annual estimates provide context for the monthly SNAP participation trend.</p><p class="text-xs text-slate-500 leading-relaxed mt-3">2025 ACS one year estimates, released October 29, 2026. Children under 18 for whom poverty status is determined. Rates are author calculations from Census counts.</p></div>
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5"><h3 class="text-sm font-black text-brand-900 uppercase tracking-widest mb-3">Child Poverty &middot; 2025 ACS</h3><div class="chart-container" style="height:220px"><canvas id="childPovertyChart" role="img" aria-label="2025 estimated child poverty: Louisiana 25.2 percent; United States 14.8 percent."></canvas></div><p class="text-xs font-semibold text-slate-600 mt-2">Louisiana: 25.2% &nbsp; | &nbsp; United States: 14.8%</p></div>
       </div>
-      <div class="glass-card rounded-2xl p-5 border-t-4 border-accent-orange">
-        <p class="text-[10px] font-black uppercase text-accent-burnt mb-1">Child Decline Rate</p>
-        <div class="metric-value text-accent-burnt">22.6%</div>
-        <p class="text-[11px] text-slate-600 mt-1 font-medium">Drop in child participation</p>
-      </div>
-      <div class="glass-card rounded-2xl p-5 border-t-4 border-brand-500">
-        <p class="text-[10px] font-black uppercase text-brand-600 mb-1">Children's Share of Decline</p>
-        <div class="metric-value text-brand-700">48.2%</div>
-        <p class="text-[11px] text-slate-600 mt-1 font-medium">48.2% of the decline vs. 45.1% of the July caseload</p>
-      </div>
-      <div class="glass-card rounded-2xl p-5 border-t-4 border-slate-400">
-        <p class="text-[10px] font-black uppercase text-slate-500 mb-1">Fewer Total Participants</p>
-        <div class="metric-value text-slate-800">170,227</div>
-        <p class="text-[11px] text-slate-600 mt-1 font-medium">21.1% statewide decline</p>
-      </div>
+      <details class="mt-5 rounded-xl border border-brand-100 bg-brand-50 p-4"><summary class="cursor-pointer text-sm font-bold text-brand-900">How this compares with LDH's poverty benchmark</summary><div class="mt-3 text-xs text-slate-700 leading-relaxed space-y-3"><p>The LDH population report uses a fixed count of <strong>1,079,536 residents below 125 percent of poverty</strong>. It does not identify the year of that poverty estimate. For the same income threshold, the 2025 ACS estimates <strong>1,019,410 Louisiana residents</strong>.</p><p>Both counts cover all ages. They are separate source benchmarks, not evidence of a measured change in poverty. The child poverty chart above uses the Census poverty line, or 100 percent of the threshold. Annual poverty estimates and monthly SNAP counts do not identify the same people, so dividing one by the other would not measure the share of eligible children receiving SNAP.</p><p><a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Rec_Pov.pdf" class="text-brand-700 underline" target="_blank" rel="noopener">LDH population and poverty report</a> &middot; <a href="https://data.census.gov/table/ACSDT1Y2025.B17002?g=040XX00US22" class="text-brand-700 underline" target="_blank" rel="noopener">Census B17002, income relative to poverty</a></p></div></details>
+      <p class="text-xs text-slate-500 leading-relaxed mt-4"><a href="https://data.census.gov/table/ACSDT1Y2025.B17020?g=010XX00US_040XX00US22" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Source: Census 2025 ACS table B17020</a>, checked against B17001. Survey estimates have sampling uncertainty. Poverty income excludes noncash SNAP benefits; this chart does not measure SNAP's effect on poverty. <a href="data/child-poverty-context.json" class="text-brand-700 underline decoration-brand-300">Counts, definitions, and source files</a>.</p>
     </section>
 
-    <!-- CHILD IMPACT LEAD SECTION -->
-    <section id="children" class="glass-card rounded-3xl p-6 md:p-10 mb-8">
-      <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8 mb-8">
-        <div class="max-w-3xl">
-          <p class="text-[10px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">Historical LDH finding &middot; July 2025 to June 2026</p>
-          <h2 class="text-3xl font-black text-brand-900 tracking-tight mb-3">Children Account for a Disproportionate Share of the Decline</h2>
-          <p class="text-sm text-slate-600 leading-relaxed font-medium">
-            Children represented 45.1 percent of Louisiana's SNAP caseload in July 2025 but 48.2 percent of the participation decline through June 2026. Child participation fell 22.6 percent, compared with 19.9 percent for adults. Average benefits per participant rose from $184.57 to $186.32, about 0.9 percent, while total issuance fell 20.4 percent. The aggregate pattern is therefore primarily associated with fewer participants rather than a lower statewide average benefit per person. It does not mean every household's benefit was unchanged, and this descriptive dashboard does not assign a single cause to the participation decline.
-          </p>
-        </div>
-        <div class="bg-brand-900 text-white rounded-2xl p-5 min-w-[260px]">
-          <p class="text-[10px] font-black uppercase tracking-widest text-accent-mint mb-2">Composition of the Participation Decline</p>
-          <div class="space-y-3 pt-1">
-            <div>
-              <div class="flex justify-between text-[11px] font-bold mb-1"><span class="text-white/70">Children</span><span class="text-accent-mint">82,064</span></div>
-              <div class="h-2 rounded-full bg-white/10 overflow-hidden"><div class="h-full bg-accent-orange" style="width:48.2%"></div></div>
-            </div>
-            <div>
-              <div class="flex justify-between text-[11px] font-bold mb-1"><span class="text-white/70">Adults</span><span class="text-white">88,163</span></div>
-              <div class="h-2 rounded-full bg-white/10 overflow-hidden"><div class="h-full bg-brand-300" style="width:51.8%"></div></div>
-            </div>
-          </div>
-          <p class="text-[9px] uppercase tracking-widest text-white/40 font-bold mt-3">Of 170,227 total lost, July 2025 to June 2026</p>
-        </div>
+    <section id="latest-data" class="glass-card rounded-3xl p-6 md:p-10 mb-8" aria-labelledby="latest-data-title">
+      <p class="text-[10px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">The latest published child comparison</p>
+      <h2 id="latest-data-title" class="text-2xl md:text-3xl font-black text-brand-900 tracking-tight mb-3">September Still Shows Fewer Children Receiving SNAP</h2>
+      <p class="text-sm text-slate-600 leading-relaxed font-medium max-w-4xl mb-6">CBPP reports <strong>67,391 fewer Louisiana children</strong> receiving SNAP in September 2026 than in July 2025, a <strong>19 percent decline</strong> as published. This is a smaller reported decline than the June comparison, while participation remained below the July baseline.</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-center"><h3 class="text-sm font-black text-brand-900">June 2026 &middot; Original LDH</h3><div class="comparison-wheel mx-auto my-3"><canvas id="juneChildComparisonChart" role="img" aria-label="Child participation was 22.6 percent below the July 2025 baseline in June 2026."></canvas><div class="wheel-label" aria-hidden="true"><strong>22.6%</strong><span>decline</span></div></div><p class="font-black text-brand-900">82,064 fewer children</p><p class="text-xs text-slate-500 mt-1">Calculated from original monthly counts</p></div>
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-center"><h3 class="text-sm font-black text-brand-900">September 2026 &middot; CBPP</h3><div class="comparison-wheel mx-auto my-3"><canvas id="septemberChildComparisonChart" role="img" aria-label="CBPP reports child participation was 19 percent below July 2025 in September 2026, rounded to a whole percent."></canvas><div class="wheel-label" aria-hidden="true"><strong>19%</strong><span>decline</span></div></div><p class="font-black text-brand-900">67,391 fewer children</p><p class="text-xs text-slate-500 mt-1">Published comparison; percentage rounded by CBPP</p></div>
       </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5">
-          <h3 class="text-sm font-black text-brand-900 uppercase tracking-widest mb-1">Child SNAP Participation: July 2025 to June 2026</h3>
-          <p class="text-[11px] text-slate-500 font-medium mb-4">Statewide published endpoints. Change: <strong>−82,064 children (−22.6%)</strong>.</p>
-          <div class="chart-container"><canvas id="childDeclineChart" role="img" aria-label="Child SNAP participation: 363,165 in July 2025 and 281,101 in June 2026, a decline of 82,064 or 22.6 percent."></canvas></div>
-        </div>
-        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5">
-          <h3 class="text-sm font-black text-brand-900 uppercase tracking-widest mb-1">SNAP Coverage of Poverty, Statewide</h3>
-          <p class="text-[11px] text-slate-500 font-medium mb-4">Share of the fixed OFS 125% of poverty benchmark receiving SNAP, monthly.</p>
-          <div class="chart-container"><canvas id="povertyCoverageChart" role="img" aria-label="Monthly SNAP coverage of a fixed poverty benchmark from July 2025 through June 2026, falling from 74.6 to 58.9 percent."></canvas></div>
-          <p class="text-[10px] text-slate-400 font-medium mt-3 leading-relaxed">The poverty benchmark (1,079,536 residents) is a fixed OFS estimate, unchanged month to month, so this series moves only with the SNAP recipient count. Coverage fell from 74.6 percent in July 2025 to 58.9 percent in June 2026. The chart uses a 50 to 80 percent y-axis to make monthly movement legible; it should be read as a coverage measure, not an independent poverty trend.</p>
-        </div>
-      </div>
-
-      <div class="mt-5 rounded-2xl border border-brand-100 bg-brand-50 px-5 py-4">
-        <p class="text-xs text-brand-900 font-semibold leading-relaxed"><strong>Change from the July baseline:</strong> June 2026 participation was 170,227 recipients lower than July 2025, a 21.1 percent decline. Child participation was 82,064 lower, a 22.6 percent decline. This is an eleven month endpoint comparison.</p>
-        <p class="text-xs text-brand-900 font-semibold leading-relaxed mt-2"><strong>Month over month:</strong> From May to June 2026, total recipients increased from 632,729 to 635,406, up 2,677 or 0.4 percent. Children increased from 280,069 to 281,101, up 1,032 or 0.4 percent. The baseline decline was not uninterrupted.</p>
-        <p class="text-xs text-brand-900 font-semibold leading-relaxed mt-2"><strong>Year over year:</strong> June 2026 had 166,484 fewer total recipients than June 2025, when 801,890 participated, a 20.8 percent decline. This uses the same calendar month in each year and is separate from the July baseline. <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Cases_Rec.pdf#page=2" class="underline decoration-brand-300" target="_blank" rel="noopener">LDH recipient table, page 2.</a></p>
-      </div>
+      <p class="text-xs text-slate-600 leading-relaxed mt-4">Both wheels compare with July 2025. The colored arc shows the percentage decline, not the share of eligible children without SNAP. The September comparison remains separately attributed to CBPP; it is not added as an independently verified LDH monthly observation.</p>
+      <p class="text-xs text-slate-500 leading-relaxed mt-3"><a href="https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-harmful-2025" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Source: CBPP SNAP Tracker</a>, updated October 23, 2026, using child participation data as of October 22. No September endpoint is reconstructed from the published change.</p>
     </section>
 
-    <!-- RENEWAL OUTCOMES SECTION -->
-    <section id="renewals" class="glass-card rounded-3xl p-6 md:p-10 mb-8">
-      <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8 mb-7">
-        <div class="max-w-3xl">
-          <p class="text-[11px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">What Happens at Renewal</p>
-          <h2 class="text-2xl md:text-3xl font-black text-brand-900 tracking-tight mb-3">A Smaller Share of Recorded Redeterminations End in Recertification</h2>
-          <p class="text-sm text-slate-600 leading-relaxed font-medium">
-            In July 2025, 55.67 percent of statewide recorded SNAP redetermination outcomes were recertified and 44.33 percent were closed. By June 2026, 35.54 percent were recertified and 64.46 percent were closed. The June closure share was also similar across all nine LDH regions, generally ranging from about 63 to 66 percent. A redetermination closure does not establish that the household would have remained eligible; it shows that substantially fewer recorded renewal outcomes ended in continued certification.
-          </p>
-        </div>
-        <div class="bg-brand-900 text-white rounded-2xl p-5 min-w-[260px]">
-          <p class="text-[11px] font-black uppercase tracking-widest text-accent-mint mb-2">Renewal Outcome Shift</p>
-          <div class="grid grid-cols-2 gap-4">
-            <div><p class="text-[10px] uppercase tracking-widest text-white/60 font-bold">July 2025 Closed</p><p class="text-3xl font-black mt-1">44.3%</p></div>
-            <div><p class="text-[10px] uppercase tracking-widest text-white/60 font-bold">June 2026 Closed</p><p class="text-3xl font-black text-accent-mint mt-1">64.5%</p></div>
-          </div>
-          <p class="text-[10px] uppercase tracking-widest text-white/50 font-bold mt-4">+20.1 percentage points</p>
-        </div>
+    <!-- Payment accuracy is the second major monitoring focus. -->
+    <section id="error-rate" class="glass-card rounded-3xl p-6 md:p-10 mb-8" aria-labelledby="accuracy-title">
+      <p class="text-[11px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">Payment accuracy and the FY2028 cost shift</p>
+      <h2 id="accuracy-title" class="text-2xl md:text-3xl font-black text-brand-900 tracking-tight mb-3">Improve Accuracy While Protecting Children's Access</h2>
+      <p class="text-sm text-slate-600 font-medium leading-relaxed max-w-4xl mb-6">The state benefit cost share is scheduled to begin <strong>October 1, 2027, the start of federal fiscal year 2028</strong>, subject to statutory exceptions. Louisiana's latest certified payment error rate is 8.14 percent for FY2025. The first cost share can use FY2025 or FY2026 at the state's election, so Louisiana's final FY2028 percentage is not yet established here.</p>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">FY2025 Payment Error Rate</p><p class="text-3xl font-black text-brand-900 mt-2">8.14%</p><p class="text-xs text-slate-600 mt-2">6.84 points overpayment + 1.30 points underpayment</p></div>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Change From FY2024</p><p class="text-3xl font-black text-accent-burnt mt-2">+1.52 points</p><p class="text-xs text-slate-600 mt-2">Payment errors increased from 6.62%</p></div>
+        <div class="bg-brand-50 border border-brand-100 rounded-xl p-4"><p class="text-[11px] font-black uppercase tracking-widest text-brand-700">Benefit Share at This Rate</p><p class="text-3xl font-black text-brand-900 mt-2">10%</p><p class="text-xs text-slate-600 mt-2">FY2025 based scenario; FY2026 election remains relevant</p></div>
+      </div>
+      <h3 class="text-sm font-black text-brand-900 uppercase tracking-widest mb-2">Certified Payment Error Rates</h3>
+      <p class="text-xs text-slate-500 mb-4">Annual federal fiscal years. PER measures erroneous benefit dollars, combining overpayments and underpayments. It is not a fraud rate or the percentage of households with an error.</p>
+      <div class="chart-container" style="height:390px"><canvas id="errorRateChart" role="img" aria-label="Louisiana and national payment error rates from FY2017 to FY2025, with no rates for FY2020 or FY2021. Louisiana increased from 6.62 percent in FY2024 to 8.14 percent in FY2025. Cost share thresholds are 6, 8, and 10 percent."></canvas></div>
+      <p class="text-xs text-slate-500 leading-relaxed mt-3">USDA did not establish rates for FY2020 or FY2021. Those years remain blank. The chart's threshold lines show the statutory bands, not retroactive state cost shares.</p>
+
+      <div class="mt-6 rounded-2xl border border-brand-100 bg-brand-50 p-5">
+        <h3 class="text-lg font-black text-brand-900 mb-2">Are Payment Accuracy and Closure Accuracy Improving Together?</h3>
+        <p class="text-sm text-slate-700 leading-relaxed mb-4">Track two separate USDA measures. The payment error rate reviews benefits issued. The <a href="https://fns-prod.azureedge.us/snap/qc/caper" class="text-brand-700 underline" target="_blank" rel="noopener">case and procedural error rate, or CAPER</a>, reviews denials, terminations, suspensions, and required procedures. A notice error can count in CAPER even when the eligibility decision was correct.</p>
+        <div class="overflow-x-auto"><table class="w-full text-sm text-right"><caption class="text-left text-xs text-slate-600 mb-3">Louisiana annual quality control results. All entries are percentages.</caption><thead><tr><th scope="col" class="p-3 text-left">Federal fiscal year</th><th scope="col" class="p-3">Overpayment</th><th scope="col" class="p-3">Underpayment</th><th scope="col" class="p-3">Payment error rate</th><th scope="col" class="p-3">CAPER</th></tr></thead><tbody><tr class="border-t border-brand-100"><th scope="row" class="p-3 text-left font-bold">FY2024</th><td class="p-3">5.14%</td><td class="p-3">1.48%</td><td class="p-3 font-bold">6.62%</td><td class="p-3 font-bold">28.10%</td></tr><tr class="border-t border-brand-100"><th scope="row" class="p-3 text-left font-bold">FY2025</th><td class="p-3">6.84%</td><td class="p-3">1.30%</td><td class="p-3 font-bold">8.14%</td><td class="p-3 font-bold">30.51%</td></tr></tbody></table></div>
+        <p class="text-xs text-slate-700 leading-relaxed mt-4"><strong>The timing limit:</strong> FY2025 covers October 2024 through September 2025. Most closure records below fall after that period. The available observations cannot establish whether those later procedural closures drove payment errors up or down. CAPER is also different from the share of closures coded procedural.</p>
+        <p class="text-xs text-slate-700 leading-relaxed mt-3"><strong>Next annual checkpoint:</strong> FY2026 certified PER and CAPER, normally due by June 30, 2027 under federal rules, subject to the late state data exception. Louisiana's CAPER rose 2.41 percentage points from FY2024 to FY2025. Future comparisons should align closure effective dates with the same federal fiscal year and examine reinstatements and children's continued participation alongside both accuracy measures. Fewer recipients alone would not demonstrate better payment accuracy.</p>
+      </div>
+      <p class="text-xs text-slate-500 leading-relaxed mt-4">Original USDA tables: <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-per.pdf" class="text-brand-700 underline" target="_blank" rel="noopener">FY2025 payment error rates</a> &middot; <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-caper.pdf" class="text-brand-700 underline" target="_blank" rel="noopener">FY2025 CAPER</a> &middot; <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-fy24QC-CAPER.pdf" class="text-brand-700 underline" target="_blank" rel="noopener">FY2024 CAPER</a>. <a href="data/payment-accuracy.json" class="text-brand-700 underline">Annual inputs and definitions</a>.</p>
+
+      <details class="mt-5 rounded-xl border border-slate-200 p-4"><summary class="cursor-pointer text-sm font-bold text-brand-900">State cost share thresholds and fiscal scenarios</summary><div class="mt-4">
+        <div class="overflow-x-auto"><table class="w-full text-sm"><caption class="text-left text-xs text-slate-600 mb-3">State share of SNAP benefit costs under H.R. 1</caption><thead><tr><th scope="col" class="text-left p-2">Certified payment error rate</th><th scope="col" class="text-right p-2">State benefit share</th></tr></thead><tbody><tr class="border-t border-slate-200"><td class="p-2">Below 6%</td><td class="p-2 text-right font-bold">0%</td></tr><tr class="border-t border-slate-200"><td class="p-2">6% to below 8%</td><td class="p-2 text-right font-bold">5%</td></tr><tr class="border-t border-slate-200"><td class="p-2">8% to below 10%</td><td class="p-2 text-right font-bold">10%</td></tr><tr class="border-t border-slate-200"><td class="p-2">10% or higher</td><td class="p-2 text-right font-bold">15%</td></tr></tbody></table></div>
+        <p class="text-xs text-slate-600 leading-relaxed mt-4">Louisiana's FY2025 rate is 0.14 percentage points above the 8 percent threshold. The FY2028 choice between FY2025 and FY2026 matters; later years generally use the third preceding fiscal year. High error rate exceptions can delay the start. <a href="https://www.govinfo.gov/app/details/PLAW-119publ21" class="text-brand-700 underline" target="_blank" rel="noopener">Public Law 119 21, section 10105</a>.</p>
+        <p class="text-xs text-slate-600 leading-relaxed mt-3"><strong>FRAC reference: $226.4 million</strong>, comprising a $184.1 million benefit share scenario and $42.3 million in additional administrative exposure. The state administrative share increased to 75 percent on October 1, 2026, a different start date from benefit cost sharing. These estimates are not appropriations or final assessments.</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-4">
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Federal FY2025 FRAC Reference</p><p class="text-xl font-black text-brand-900 mt-1">$184.1M</p><p class="text-xs text-slate-600 mt-1">10% of FRAC's $1.8408B federal FY2025 issuance reference; benefit component only.</p></div>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Louisiana SFY 2025 to 2026 Scenario</p><p class="text-xl font-black text-brand-900 mt-1">$162.2M</p><p class="text-xs text-slate-600 mt-1">Illustrative 10% benefit share using LDH's $1.6223B state fiscal year issuance total.</p></div>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">June 2026 Annualized Scenario</p><p class="text-xl font-black text-brand-900 mt-1">$142.1M</p><p class="text-xs text-slate-600 mt-1">Illustrative annualized 10% benefit share using June 2026 issuance of $118.4M per month.</p></div>
+      </div>
+      <div class="mt-4 rounded-xl border border-slate-200 bg-white p-4">
+        <p class="text-xs text-slate-700 font-medium leading-relaxed"><strong>Fiscal year definitions matter:</strong> LDH reports $1.8669 billion in SNAP benefits issued in Louisiana state fiscal year 2024 to 2025 and $1.6223 billion in state fiscal year 2025 to 2026, a decline of about $244.6 million or 13.1 percent. Those state fiscal year totals are analytically useful but are distinct from the federal FY2025 issuance base used in FRAC's cost-shift estimate.</p>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
-        <div class="lg:col-span-2 bg-slate-50 border border-slate-200 rounded-2xl p-5">
-          <h3 class="text-sm font-black text-brand-900 uppercase tracking-widest mb-1">Statewide Redetermination Outcomes</h3>
-          <p class="text-xs text-slate-500 font-medium mb-4">Share of recorded redetermination outcomes recertified versus closed, July 2025 through June 2026.</p>
-          <div class="chart-container" style="height: 360px;"><canvas id="renewalOutcomeChart" role="img" aria-label="Recorded redetermination outcomes from July 2025 through June 2026. The closure share rose from 44.33 to 64.46 percent; recertification fell from 55.67 to 35.54 percent."></canvas></div>
-          <p class="text-[11px] text-slate-500 font-medium mt-3 leading-relaxed">The series spans several overlapping events, including Louisiana's October 2025 SNAP administrative transfer and the November 2025 federal shutdown disruption. These annotations provide timing context only; the chart does not attribute the change to any single event.</p>
-        </div>
-
-        <div class="bg-white border border-slate-200 rounded-2xl p-5">
-          <p class="text-[11px] font-black uppercase tracking-[0.18em] text-accent-burnt mb-2">Working Household Context</p>
-          <h3 class="text-lg font-black text-brand-900 mb-3">SNAP Households Reporting Earned Income Also Fell Sharply</h3>
-          <div class="space-y-4">
-            <div class="bg-slate-50 rounded-xl p-4 border border-slate-100"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">July 2025</p><p class="text-2xl font-black text-brand-900 mt-1">116,054</p><p class="text-xs text-slate-600">29.24% of SNAP households</p></div>
-            <div class="bg-slate-50 rounded-xl p-4 border border-slate-100"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">June 2026</p><p class="text-2xl font-black text-brand-900 mt-1">82,475</p><p class="text-xs text-slate-600">25.72% of SNAP households</p></div>
-            <div class="rounded-xl border border-brand-100 bg-brand-50 p-4"><p class="text-[11px] font-black uppercase tracking-widest text-brand-700">Change</p><p class="text-2xl font-black text-brand-900 mt-1">−28.9%</p><p class="text-xs text-slate-700 leading-relaxed">33,579 fewer SNAP households reporting earned income, compared with a 19.2% decline in SNAP households overall. This endpoint comparison does not establish why individual working households left SNAP.</p></div>
-          </div>
-        </div>
-      </div>
+      </div></details>
     </section>
 
-    <!-- CLOSURE RECORDS SECTION -->
-    <section id="drivers" class="glass-card rounded-3xl p-6 md:p-10 mb-8">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-        <div>
-          <p class="text-[11px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">What Closure Records Show</p>
-          <h2 class="text-2xl font-black text-brand-900 tracking-tight mb-3">Procedural Reasons Dominate Recorded SNAP Closures</h2>
-          <p class="text-sm text-slate-600 leading-relaxed font-medium mb-6">
-            Across twelve monthly LDH reports for July 2025 through June 2026, covering closures effective August 2025 through July 2026, the dashboard identifies 322,048 recorded closure events. These events are not counts of unique households or people across months. Of those, 242,560, or 75.3 percent, fall in procedural categories, while 16,017, or 5.0 percent, are income based. That is about 15 procedural events for every income based event. A procedural closure records a process outcome such as a missing form, incomplete recertification, or missed interview; it is not itself a finding that a household was financially ineligible. These records do not establish how many households remained eligible or prove that procedural closures caused the statewide participation decline.
-          </p>
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <div class="bg-slate-50 rounded-xl p-4 border border-slate-100">
-              <p class="text-[11px] font-black uppercase tracking-widest text-slate-500 mb-1">Procedural Closures</p>
-              <div class="text-2xl font-black text-brand-900">242,560</div>
-              <p class="text-xs text-slate-600 mt-1 font-medium">75.3% of recorded closures</p>
-            </div>
-            <div class="bg-slate-50 rounded-xl p-4 border border-slate-100">
-              <p class="text-[11px] font-black uppercase tracking-widest text-slate-500 mb-1">Income Based</p>
-              <div class="text-2xl font-black text-brand-900">16,017</div>
-              <p class="text-xs text-slate-600 mt-1 font-medium">5.0% of recorded closures</p>
-            </div>
-            <div class="bg-slate-50 rounded-xl p-4 border border-slate-100">
-              <p class="text-[11px] font-black uppercase tracking-widest text-slate-500 mb-1">Ratio</p>
-              <div class="text-2xl font-black text-brand-900">15.1 : 1</div>
-              <p class="text-xs text-slate-600 mt-1 font-medium">Procedural to income based</p>
-            </div>
-          </div>
-        </div>
-        <div>
-          <h3 class="text-sm font-black text-brand-900 uppercase tracking-widest mb-1">Recorded Closure Reasons</h3>
-          <p class="text-xs text-slate-500 font-medium mb-4">Author aggregation of closure events, effective August 2025 through July 2026. Published totals retained with an unresolved data quality concern.</p>
-          <div class="chart-container" style="height: 350px;"><canvas id="closureDeepDiveChart" role="img" aria-label="322,048 recorded closure events: 242,560 procedural, 55,412 other eligibility, 16,017 income based, 7,963 client request, and 96 sanctions. The December and February effective months have unresolved matching totals."></canvas></div>
-        </div>
+    <section id="drivers" class="glass-card rounded-3xl p-6 md:p-10 mb-8" aria-labelledby="closure-title">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+        <div><p class="text-[11px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">Administrative outcomes and family access</p><h2 id="closure-title" class="text-2xl font-black text-brand-900 tracking-tight mb-3">Most Recorded Closures Involve Procedural Reasons</h2><p class="text-sm text-slate-600 leading-relaxed font-medium mb-5">Across twelve LDH reports, 242,560 of 322,048 recorded closure events fall in procedural categories, including missing forms, incomplete recertification, and missed interviews. These records raise questions about how families navigate the process. They do not identify how many children lost benefits or how many households remained eligible.</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-4"><div class="bg-slate-50 rounded-xl p-4 border border-slate-100"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Procedural Share</p><p class="text-3xl font-black text-accent-burnt mt-2">75.3%</p><p class="text-xs text-slate-600 mt-1">242,560 recorded events</p></div><div class="bg-slate-50 rounded-xl p-4 border border-slate-100"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Income Based Share</p><p class="text-3xl font-black text-brand-900 mt-2">5.0%</p><p class="text-xs text-slate-600 mt-1">16,017 recorded events</p></div></div></div>
+        <div><h3 class="text-sm font-black text-brand-900 uppercase tracking-widest mb-1">Recorded Closure Reasons</h3><p class="text-xs text-slate-500 font-medium mb-4">Effective August 2025 through July 2026. All case types and ages.</p><div class="chart-container" style="height:350px"><canvas id="closureDeepDiveChart" role="img" aria-label="322,048 recorded closure events: 242,560 procedural, 55,412 other eligibility, 16,017 income based, 7,963 client request, and 96 sanctions."></canvas></div></div>
       </div>
-
-      <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div class="rounded-2xl border border-amber-200 bg-amber-50 p-5">
-          <p class="text-[11px] font-black uppercase tracking-widest text-amber-800 mb-2">Latest verified month coding caution</p>
-          <p class="text-sm text-amber-950 leading-relaxed font-medium">For closures effective July 2026, LDH reports 28,802 total closures. Procedural reasons account for 18,466, or 64.1 percent. Another 8,471 are grouped under “Other Eligibility,” including 7,557 closures, or 26.2 percent of all closures that month, coded only as “Other.” The published report does not provide a more specific explanation, so this dashboard does not reclassify those records.</p>
-        </div>
-        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
-          <p class="text-[11px] font-black uppercase tracking-widest text-slate-600 mb-2">How to Read the 75.3% Figure</p>
-          <p class="text-sm text-slate-700 leading-relaxed font-medium">The 75.3 percent figure aggregates twelve reports. Monthly procedural shares vary, including 83.5 percent for closures effective June 2026 and 64.1 percent for closures effective July 2026. Renewal closure shares use a different denominator and should not be combined with these percentages.</p>
-        </div>
-      </div>
-      <div class="mt-4 rounded-2xl border border-amber-200 bg-amber-50 p-5">
-        <h3 class="text-[11px] font-black uppercase tracking-widest text-amber-800 mb-2">Unresolved matching closure totals</h3>
-        <p class="text-sm text-amber-950 leading-relaxed font-medium">The reports for closures effective December 2025 and February 2026 have identical major category totals, including 27,643 total and 22,448 procedural events, but two detailed reason codes differ. The dashboard retains the published totals. Excluding the February effective month as a sensitivity check produces 294,405 total events and 220,112 procedural events, or 74.8 percent. This check does not establish that either report is a duplicate. <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Closures.pdf" class="underline" target="_blank" rel="noopener">Original LDH report, pages 6 and 8.</a></p>
-      </div>
+      <p class="text-xs text-slate-600 leading-relaxed mt-5">These are events, not unique people or households. The 75.3 percent figure is the share across twelve reports, not an error rate or a share of children. Monthly shares vary. Published totals are retained; the <a href="https://github.com/Tia-Fields/la-snap-policy-accountability-dashboard/blob/main/SOURCES.md#closure-records-and-quality-control" class="text-brand-700 underline" target="_blank" rel="noopener">source ledger documents coding uncertainty and the sensitivity check</a>.</p>
+      <p class="text-xs text-slate-500 leading-relaxed mt-3"><a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Closures.pdf" class="text-brand-700 underline" target="_blank" rel="noopener">Source: LDH closure reports</a>, report months July 2025 through June 2026. Author aggregation by effective closure month.</p>
     </section>
 
     <!-- District Data Explorer (supporting infrastructure) -->
@@ -410,7 +265,7 @@
             Geocoded SNAP cases, recipients, and benefit activity are shown for all 105 House and 39 Senate districts using LDH benefit month December 2025. These are total participant figures, not child counts. The state does not separately publish child SNAP participation by legislative district in this dataset, so no district level child estimates are created. Legislator labels are display metadata and should not be read as the date of the SNAP observations.
           </p>
         </div>
-        <div class="bg-brand-900 text-white rounded-2xl p-5 min-w-[260px]">
+        <div class="bg-brand-900 text-white rounded-2xl p-5 w-full lg:w-auto lg:min-w-[260px]">
           <p class="text-[11px] font-black uppercase tracking-widest text-accent-mint mb-2">District Selection</p>
           <div id="selectedDistrictPanel" class="space-y-2">
             <p class="text-sm text-white/70 italic">Select a district record to view matched data.</p>
@@ -484,34 +339,6 @@
       </div>
     </section>
 
-    <!-- Federal policy and fiscal context -->
-    <section id="error-rate" class="glass-card rounded-3xl p-6 md:p-10 mb-8">
-      <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-6 mb-6">
-        <div>
-          <p class="text-[11px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">Federal Policy and Fiscal Context</p>
-          <h2 class="text-2xl font-black text-brand-900 tracking-tight">The SNAP Cost Shift and Louisiana's Payment Error Rate</h2>
-          <p class="text-sm text-slate-600 font-medium mt-2 leading-relaxed max-w-3xl">
-            H.R. 1 schedules a state share of SNAP food benefit costs beginning in federal fiscal year 2028, on October 1, 2027, subject to statutory delay exceptions. The statutory bands are 0 percent below a 6 percent payment error rate, 5 percent from 6 to below 8 percent, 10 percent from 8 to below 10 percent, and 15 percent at 10 percent or higher. USDA certified Louisiana's FY2025 rate at 8.14 percent, 0.14 percentage points above the 8 percent threshold. States may elect FY2025 or FY2026 for the FY2028 calculation, so the 10 percent figures below are scenarios using FY2025, not a settled assessment. The rate is not a fraud measure: 1.30 percentage points reflect underpayments. Separately, federal fiscal year 2027 began October 1, 2026, when the federal administrative reimbursement fell from 50 percent to 25 percent, increasing the state share to 75 percent. Errors in denying, terminating, or suspending benefits are assessed separately through USDA's case and procedural error measure. At a given match rate, lower benefit issuance reduces the state's dollar exposure; improving the payment error rate can reduce the applicable match rate. This dashboard does not infer motive from that structure.
-          </p>
-        </div>
-        <div class="bg-red-50 border border-red-200 rounded-2xl p-5 min-w-[240px] md:max-w-[300px]">
-          <p class="text-[11px] font-black uppercase tracking-widest text-red-700 mb-1">FRAC Reference Estimate</p>
-          <div class="text-4xl font-black text-red-800">$226.4M</div>
-          <p class="text-xs text-slate-700 mt-2 font-medium leading-relaxed"><strong>$184.1M</strong> benefit cost share plus <strong>$42.3M</strong> in additional administrative exposure. The benefit component uses FRAC's federal FY2025 issuance reference of about $1.84 billion. These components have different statutory start years. The administrative amount is the added cost, not the state's total administrative share. Louisiana's state fiscal year issuance series uses a different reporting period.</p>
-        </div>
-      </div>
-      <div class="chart-container" style="height: 390px;"><canvas id="errorRateChart" role="img" aria-label="Louisiana and national certified payment error rates for fiscal years 2017 through 2025, with no data for 2020 or 2021. Louisiana: 6.62 percent in 2024 and 8.14 percent in 2025. The chart also marks the 6, 8, and 10 percent cost share thresholds."></canvas></div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-4">
-        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Federal FY2025 FRAC Reference</p><p class="text-xl font-black text-brand-900 mt-1">$184.1M</p><p class="text-xs text-slate-600 mt-1">10% of FRAC's $1.8408B federal FY2025 issuance reference; benefit component only.</p></div>
-        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Louisiana SFY 2025–26 Scenario</p><p class="text-xl font-black text-brand-900 mt-1">$162.2M</p><p class="text-xs text-slate-600 mt-1">Illustrative 10% benefit share using LDH's $1.6223B state-fiscal-year issuance total.</p></div>
-        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">June 2026 Run-Rate Scenario</p><p class="text-xl font-black text-brand-900 mt-1">$142.1M</p><p class="text-xs text-slate-600 mt-1">Illustrative annualized 10% benefit share using June 2026 issuance of $118.4M per month.</p></div>
-      </div>
-      <div class="mt-4 rounded-xl border border-slate-200 bg-white p-4">
-        <p class="text-xs text-slate-700 font-medium leading-relaxed"><strong>Fiscal-year definitions matter:</strong> LDH reports $1.8669 billion in SNAP benefits issued in Louisiana state fiscal year 2024–25 and $1.6223 billion in state fiscal year 2025–26, a decline of about $244.6 million or 13.1 percent. Those state-fiscal-year totals are analytically useful but are distinct from the federal FY2025 issuance base used in FRAC's cost-shift estimate.</p>
-      </div>
-      <p class="text-[11px] text-slate-500 font-medium mt-4 leading-relaxed">USDA did not establish state or national payment error rates for FY2020 or FY2021 because pandemic Quality Control flexibilities left insufficient validated data. The chart shows those years as an explicit gap rather than drawing a trend line through them. Louisiana's FY2025 rate rose 1.52 points from FY2024; its underpayment component improved from 1.48 to 1.30 while the overpayment component increased from 5.14 to 6.84.</p>
-    </section>
-
     <!-- POLICY OPTIONS -->
     <section id="action" class="glass-card rounded-3xl p-6 md:p-10 mb-8">
       <p class="text-[11px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">Policy Options and Implementation Priorities</p>
@@ -525,12 +352,12 @@
         <div class="bg-brand-50 border border-brand-100 rounded-2xl p-5">
           <div class="text-[11px] font-black uppercase tracking-widest text-brand-700 mb-3">For the State</div>
           <h3 class="text-base font-black text-brand-900 mb-2">Audit Administrative Barriers and Reduce Churn</h3>
-          <p class="text-sm text-slate-600 leading-relaxed font-medium">Investigate reported login, document upload, notice, and recertification barriers; publish closure and reinstatement metrics; and measure whether administrative fixes reduce procedural closures while preserving payment accuracy. The closure data identify where process outcomes are concentrated but do not, by themselves, identify the technical cause.</p>
+          <p class="text-sm text-slate-600 leading-relaxed font-medium">Investigate reported login, document upload, notice, and recertification barriers; publish closure and reinstatement metrics for families with children; and measure whether administrative fixes improve both PER and CAPER while protecting continued access. The closure data identify where process outcomes are concentrated but do not, by themselves, identify the technical cause.</p>
         </div>
         <div class="bg-brand-50 border border-brand-100 rounded-2xl p-5">
           <div class="text-[11px] font-black uppercase tracking-widest text-brand-700 mb-3">For Partners</div>
           <h3 class="text-base font-black text-brand-900 mb-2">Keep the Child Impact Measurable</h3>
-          <p class="text-sm text-slate-600 leading-relaxed font-medium">Use the published child participation series, closure records, and district totals to ask specific implementation questions, track future updates, and distinguish observed outcomes from causal claims. The 82,064 child decline is an administrative-data finding that can be monitored as newer months become available.</p>
+          <p class="text-sm text-slate-600 leading-relaxed font-medium">Use the published child participation series, closure records, and district totals to ask specific implementation questions, track future updates, and distinguish observed outcomes from causal claims. Track the original monthly child series and the separately attributed September comparison. Pair access measures with both payment and closure accuracy.</p>
         </div>
       </div>
     </section>
@@ -591,8 +418,17 @@
           <article class="timeline-card rounded-2xl border border-brand-100 bg-brand-50 p-5">
             <p class="text-[11px] font-black uppercase tracking-widest text-brand-700"><time datetime="2026-06">June 2026</time> · Observed participation</p>
             <h3 class="text-lg font-black text-brand-900 mt-1 mb-2">Original LDH series cutoff</h3>
-            <p class="text-sm text-slate-700 leading-relaxed">The original LDH table reports 635,406 recipients, compared with 805,633 in July 2025: 170,227 fewer, or 21.1 percent. These are monthly administrative counts. The difference is not a count of unique people who left or a causal estimate of H.R. 1's effect.</p>
-            <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Cases_Rec.pdf#page=2" class="inline-block mt-3 text-xs font-bold text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">LDH recipient table, page 2</a>
+            <p class="text-sm text-slate-700 leading-relaxed">LDH reports 281,101 children receiving SNAP, compared with 363,165 in July 2025: 82,064 fewer, or 22.6 percent. These are monthly caseload counts. Their difference does not identify unique children who exited or establish the effect of H.R. 1.</p>
+            <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Age.pdf#page=2" class="inline-block mt-3 text-xs font-bold text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">LDH recipients by age, page 2</a>
+          </article>
+        </li>
+        <li class="timeline-event">
+          <span class="timeline-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v17h17M8 7v9M13 10v6M18 12v4"/></svg></span>
+          <article class="timeline-card rounded-2xl border border-brand-100 bg-brand-50 p-5">
+            <p class="text-[11px] font-black uppercase tracking-widest text-brand-700"><time datetime="2026-09">September 2026</time> · Published child comparison</p>
+            <h3 class="text-lg font-black text-brand-900 mt-1 mb-2">Children remain below the July baseline</h3>
+            <p class="text-sm text-slate-700 leading-relaxed">CBPP reports 67,391 fewer Louisiana children receiving SNAP than in July 2025, a rounded 19 percent decline. The September comparison is separately attributed; the original LDH monthly child series verified here ends in June.</p>
+            <a href="https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-harmful-2025" class="inline-block mt-3 text-xs font-bold text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">CBPP tracker, updated October 23, 2026</a>
           </article>
         </li>
         <li class="timeline-event">
@@ -604,20 +440,17 @@
             <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm" class="inline-block mt-3 text-xs font-bold text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Public Law 119 21, section 10106</a>
           </article>
         </li>
-        <li class="timeline-event">
-          <span class="timeline-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16m-12 5 3 3 5-5"/></svg></span>
-          <article class="timeline-card rounded-2xl border border-brand-100 bg-brand-50 p-5">
-            <p class="text-[11px] font-black uppercase tracking-widest text-brand-700"><time datetime="2026-11-02">November 2, 2026</time> · Content review</p>
-            <h3 class="text-lg font-black text-brand-900 mt-1 mb-2">Published snapshots added · original LDH tables still needed</h3>
-            <p class="text-sm text-slate-700 leading-relaxed">The review adds a September 2026 comparison attributed to CBPP and a separate July 2026 snapshot from original USDA tables. The historical LDH participation and renewal series remain through June 2026; closures through July 2026 effective dates; district data are December 2025; payment error rates are FY2025. The newer original LDH tables remain inaccessible. Review dates and observation dates stay separate.</p>
-            <a href="#verification-gaps" class="inline-block mt-3 text-xs font-bold text-brand-700 underline decoration-brand-300">Data lineage and reports still needed</a>
-          </article>
-        </li>
+
       </ol>
+      <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 mt-4">
+        <h3 class="text-sm font-black text-brand-900 mb-2">Next accuracy checkpoint · June 30, 2027</h3>
+        <p class="text-sm text-slate-700 leading-relaxed">Federal rules normally require FY2026 payment and negative case error rates by this date, subject to an exception for late state data. These annual results will cover October 2025 through September 2026. <a href="https://www.ecfr.gov/current/title-7/subtitle-B/chapter-II/subchapter-C/part-275/section-275.23" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">7 CFR 275.23(c).</a></p>
+      </div>
       <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 mt-2">
         <h3 class="text-sm font-black text-brand-900 mb-2">Scheduled future requirement · October 1, 2027</h3>
         <p class="text-sm text-slate-700 leading-relaxed">Under enacted law, the general start of benefit cost sharing is federal fiscal year 2028, subject to statutory exceptions. This is a scheduled policy date, not an observed outcome. <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Public Law 119 21, section 10105.</a></p>
       </div>
+      <p class="text-xs text-slate-500 leading-relaxed mt-4">Website reviewed November 2, 2026. Original child observations end June 2026; the separate CBPP comparison covers September 2026. These reporting dates remain distinct from the review date and scheduled future milestones.</p>
     </section>
 
     <!-- Methodology Section -->
@@ -633,37 +466,19 @@
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-xs leading-relaxed text-slate-600 font-medium">
           <div class="space-y-4">
-            <p><strong class="text-slate-800">Latest Published CBPP Comparison:</strong> CBPP's October 23, 2026 tracker, using state child participation data as of October 22, reports Louisiana changes from July 2025 through September 2026 of 67,391 fewer children and 154,090 fewer total participants. Its published percentages are 19 percent for each decline and 44 percent for children's share of the total decline. These whole percentages retain CBPP's rounding. This is an attributed secondary comparison. The original FY2027 LDH tables could not be independently retrieved, so no September child, adult, or total endpoint is reconstructed and no monthly observation is inserted into the historical LDH charts.</p>
-            <p><strong class="text-slate-800">Original USDA July Snapshot:</strong> The federal persons, households, and benefits tables show data as of October 9, 2026. July is initial and June is preliminary. Louisiana's July figures are 613,661 persons, 309,714 households, and $115,648,323 in benefits. June to July changes calculated within those federal tables are 12,914 fewer persons (2.1 percent), 6,989 fewer households (2.2 percent), and $2,741,989 less in benefits (2.3 percent). The federal July 2025 to July 2026 comparison is 186,385 fewer persons, or 23.3 percent. USDA and LDH counts differ; their observations and denominators are kept separate. The July 2025 baseline of the historical LDH analysis is unchanged.</p>
-            <p><strong class="text-slate-800">Historical LDH Child Participation Decline:</strong> Children fell from 363,165 in July 2025 to 281,101 in June 2026, a loss of 82,064 or 22.6 percent. Adults fell 88,163 or 19.9 percent. Total participation fell from 805,633 to 635,406, a loss of 170,227 or 21.1 percent. Children were 45.1 percent of the July 2025 caseload and 48.2 percent of the decline. Participation rose modestly from May to June 2026: total recipients increased by 2,677 and children by 1,032. The endpoints and monthly counts are published Office of Family Support figures; differences and percentages are author calculations.</p>
-            <p><strong class="text-slate-800">Benefit Levels:</strong> Average benefits per participant were $184.57 in July 2025 and $186.32 in June 2026, an increase of about 0.9 percent. Total issuance fell 20.4 percent over the same span. The aggregate pattern indicates that the issuance decline was driven primarily by fewer participants rather than a lower statewide average benefit per person. It does not mean each household's allotment was unchanged.</p>
-            <p><strong class="text-slate-800">SNAP Coverage of Poverty:</strong> The statewide share of the fixed OFS population benchmark below 125 percent of poverty receiving SNAP fell from 74.6 percent in July 2025 to 58.9 percent in June 2026. The denominator, 1,079,536 residents, is held constant across the series. The chart therefore shows program reach against a fixed benchmark, not an independent monthly poverty estimate.</p>
-            <p><strong class="text-slate-800">Redetermination Outcomes:</strong> In July 2025, statewide recorded redetermination outcomes were 55.67 percent recertified and 44.33 percent closed. By June 2026, they were 35.54 percent recertified and 64.46 percent closed. These percentages describe the outcomes reported in LDH's monthly “Redeterminations Certified and Rejected” series. A closure at redetermination does not establish that the household would have remained eligible, and the series does not identify a single cause for the change.</p>
-            <p><strong class="text-slate-800">Households Reporting Earned Income:</strong> SNAP households reporting earned income fell from 116,054 in July 2025 to 82,475 in June 2026, a decline of 33,579 or 28.9 percent. Total SNAP households fell 19.2 percent over the same endpoints. The share of SNAP households reporting earned income fell from 29.24 to 25.72 percent. Average reported earned income among the remaining households rose from $1,585.85 to $1,662.06. These aggregate data do not identify why individual households left SNAP.</p>
-            <p><strong class="text-slate-800">Recorded Closure Reasons:</strong> Reports for July 2025 through June 2026 cover closure effective dates August 2025 through July 2026. Their sum is 322,048 events: 242,560 procedural (75.3 percent), 55,412 other eligibility (17.2 percent), 16,017 income based (5.0 percent), 7,963 client request (2.5 percent), and 96 sanctions. Income based combines the agency's earned and unearned income categories. These are events, not unique households or people. Effective December 2025 and February 2026 have matching major category totals, but different detailed codes: program requirement is 2 versus 2,336, while Other is 2,397 versus 63. Their report months are November 2025 and January 2026, respectively. No official correction was verified. Excluding the February effective month only as a sensitivity check gives 294,405 events, including 220,112 procedural events, or 74.8 percent. Across all reports, 34,305 events are labeled only Other. In the June report, for closures effective July 2026, 7,557 of 28,802 events (26.2 percent) are coded only Other. No more specific reason is inferred.</p>
-            <p><strong class="text-slate-800">District Records:</strong> District cases, recipients, and benefit activity come from LDH TINA-BI geocoded SNAP cases by legislative district, benefit month December 2025, report dated February 2, 2026. Figures are total participants, not children. District level child counts are not separately published in this dataset and are not estimated. Legislator names are display labels separate from the December 2025 SNAP observation date; previously blank House seats 37, 60, 69, 97, and 100 were refreshed against Louisiana House pages on September 3, 2026.</p>
+            <p><strong class="text-slate-800">Child participation:</strong> Twelve statewide monthly counts and all 64 parish rows come from LDH's original recipients by age report. Children are under 18. July 2025 to June 2026 is an eleven month baseline comparison, not a year over year change. The 82,064 decline is the difference between two caseload counts, not a count of unique children who exited during the period. The statewide series includes the agency's Other category, with 176 children in July and 128 in June.</p>
+            <p><strong class="text-slate-800">September comparison:</strong> CBPP publishes 67,391 fewer children, a rounded 19 percent decline, from July 2025 to September 2026. Its tracker was updated October 23 using child data as of October 22. This attributed comparison remains separate from the independently checked LDH monthly series. Original later child tables have not been verified here; no September endpoint is inferred.</p>
+            <p><strong class="text-slate-800">Poverty context:</strong> Census 2025 ACS tables B17020 and B17001 agree on 259,925 Louisiana children below poverty out of a poverty universe of 1,033,089, and 10,484,141 out of 70,656,634 nationally. Rates are calculated from these estimates. The LDH fixed all age benchmark below 125 percent of poverty is 1,079,536; its poverty estimate year is unspecified. Census B17002 gives 1,019,410 for 2025 at that threshold. These benchmarks do not form a poverty trend or measure SNAP takeup. An aggregate child margin of error has not been independently verified.</p>
+            <p><strong class="text-slate-800">Closure records:</strong> Report months July 2025 through June 2026 correspond to effective months August 2025 through July 2026. Counts are events across all ages, not unique households or child counts. Category definitions, unmatched detail, and the sensitivity check for matching monthly totals remain in the <a href="https://github.com/Tia-Fields/la-snap-policy-accountability-dashboard/blob/main/SOURCES.md#closure-records-and-quality-control" class="text-brand-700 underline" target="_blank" rel="noopener">source ledger</a>. No duplicate report or eligibility finding is assumed.</p>
           </div>
           <div class="space-y-4">
-            <p><strong class="text-slate-800">What the Payment Error Rate Measures:</strong> USDA's SNAP payment error rate combines overpayment and underpayment errors; the components are added rather than netted. It measures payment accuracy in reviewed cases and is not a fraud rate. Improper denials are not part of the payment error rate and are evaluated through separate quality-control measures.</p>
-            <p><strong class="text-slate-800">Louisiana's Certified Rates:</strong> FY2024 was 6.62 percent, including 5.14 overpayment and 1.48 underpayment. FY2025 was 8.14 percent, including 6.84 overpayment and 1.30 underpayment. National rates were 10.93 percent and 10.62 percent, respectively. USDA did not establish FY2020 or FY2021 state or national rates, so the chart leaves those years blank rather than interpolating values.</p>
-            <p><strong class="text-slate-800">Cost Share Bands:</strong> Public Law 119 21, section 10105, sets the benefit cost share at 0 percent below a 6 percent payment error rate, 5 percent from 6 to below 8 percent, 10 percent from 8 to below 10 percent, and 15 percent at 10 percent or higher. The general start is FY2028, on October 1, 2027. A state may elect FY2025 or FY2026 for that first year; later years generally use the third preceding fiscal year. Statutory delayed starts depend on the specified FY2025 or FY2026 rate multiplied by 1.5 reaching at least 20 percent. Section 10106 increased the state administrative share from 50 percent to 75 percent on October 1, 2026, the start of FY2027.</p>
-            <p><strong class="text-slate-800">Fiscal Exposure and Fiscal Year Definitions:</strong> FRAC's August 2026 table reports $42,300,000 in additional administrative exposure plus $184,075,448 in benefit cost share, or $226,375,448 combined. The benefit estimate applies 10 percent to federal FY2025 issuance of $1,840,754,476, rounded to the nearest dollar. These components have different statutory start years. Separately, the retained LDH series reports $1.866896 billion issued in Louisiana state fiscal year 2024 to 2025 and $1.622294 billion in state fiscal year 2025 to 2026. The dashboard shows $162.2 million as an illustrative 10 percent benefit share using the latter total, plus $142.1 million using the June 2026 annualized issuance level. These are scenarios, not appropriations or guaranteed future expenditures. Historical benefit observations retain their earlier source provenance; current retrieval limits are recorded below.</p>
-            <p><strong class="text-slate-800">What This Dashboard Does Not Claim:</strong> Participation fell during a period of substantial federal and state policy and administrative change. The dashboard documents timing, magnitude, administrative closure patterns, and policy incentives. It does not establish that H.R. 1, any single state administrative action, or any specific technology failure caused the full participation decline. Causal attribution would require an explicit research design and counterfactual.</p>
-            <p><strong class="text-slate-800">Public Agency Explanations:</strong> Dated agency statements in the timeline are public sources linked beside the event. They remain separate from measured outcomes and independent causal findings. Restricted advocate correspondence is not used as a public source. Renewal closure percentages and reason coded closure percentages have different denominators.</p>
+            <p><strong class="text-slate-800">Payment and closure accuracy:</strong> USDA certified PER measures payment errors in participating cases; overpayment and underpayment components are added. CAPER measures errors in negative actions and required procedures. It is not the share of closures coded procedural and does not show the percentage of eligible households wrongly denied. FY2025 covers October 2024 through September 2025. Current closure observations cannot establish a causal relationship with that annual rate. No correlation coefficient is calculated from these mismatched periods.</p>
+            <p><strong class="text-slate-800">FY2028 financing:</strong> The general benefit share start is October 1, 2027. The first year allows an election between FY2025 and FY2026 PER; later years generally use the third preceding fiscal year. Section 10105 of Public Law 119 21 defines the bands and delay exceptions. Section 10106 increased the state administrative share to 75 percent on October 1, 2026. Fiscal scenarios retain their own federal or state fiscal year issuance bases and are not final assessments.</p>
+            <p><strong class="text-slate-800">District data:</strong> All 105 House and 39 Senate districts use total participation and benefits for December 2025, from the LDH TINA BI report dated February 2, 2026. District child counts are unavailable in that dataset and are not estimated. Legislator display labels retain the September 3, 2026 roster check.</p>
+            <p><strong class="text-slate-800">Interpretation:</strong> This dashboard describes observed outcomes during federal and state implementation. It does not estimate the causal effect of H.R. 1, an administrative transfer, or a technology problem. Agency explanations use public linked sources. The detailed source ledger preserves verification limits and earlier observations without treating a review date as a new reporting month.</p>
           </div>
         </div>
-
-        <div id="verification-gaps" class="mt-6 rounded-2xl border border-amber-200 bg-amber-50 p-5">
-          <h4 class="text-sm font-black text-amber-950 mb-2">November 2 source review and reports still needed</h4>
-          <p class="text-xs text-amber-950 leading-relaxed">This review independently checked original USDA July 2026 persons, households, and benefits tables, as well as original LDH total recipient and case tables through June 2026, June earned income household figures, the closure report through July 2026 effective dates, and USDA certified rates. It also adds CBPP's published September comparison with explicit attribution. The historical LDH child, renewal, and benefit observations retain their earlier verification provenance. Cloudflare blocked automated access to the FY2027 LDH index and attempted newer report retrieval. Current copies of some other LDH tables were also inaccessible. Older cached copies are not treated as revisions of later observations.</p>
-          <ul class="list-disc pl-5 mt-3 space-y-2 text-xs text-amber-950 leading-relaxed">
-            <li>Original LDH child and adult participation tables for July, August, and September 2026, plus the current FY2026 child table to reproduce the June endpoint check.</li>
-            <li>Original total recipient, case, benefit issuance, renewal, and earned income household tables for July 2026 onward.</li>
-            <li>Closure reports after the June 2026 report, with each report month and effective closure month checked separately.</li>
-            <li>A current FY2027 statistics index check to establish whether October 2026 observations have been released.</li>
-          </ul>
-          <p class="text-xs text-amber-950 leading-relaxed mt-3">The September changes shown above are taken directly from CBPP's public comparison, while the July federal counts come from original USDA tables. The access gap does not establish that the newer LDH reports are unpublished. No LDH endpoint is inferred from the tracker, chart images, rounded percentages, or working spreadsheets.</p>
-        </div>
+        <details class="mt-6 rounded-xl border border-slate-200 bg-white p-4"><summary class="cursor-pointer text-sm font-bold text-brand-900">Supporting federal snapshot: July 2026, all ages</summary><div class="text-xs text-slate-600 leading-relaxed space-y-3 mt-3"><p>Original USDA tables report <strong>613,661 persons</strong>, <strong>309,714 households</strong>, and <strong>$115,648,323 in benefits</strong> in July 2026. Data are as of October 9; July is initial and June preliminary, subject to revision. Federal figures may include disaster assistance.</p><p>Within the federal series, June to July changes were 12,914 fewer persons (2.1 percent), 6,989 fewer households (2.2 percent), and $2,741,989 less in benefits (2.3 percent). July 2026 was 186,385 persons below July 2025, a 23.3 percent year over year decline. USDA and LDH counts differ; federal observations are not appended to the LDH series or used to estimate children.</p><p>Original USDA tables: <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-10.pdf" class="text-brand-700 underline" target="_blank" rel="noopener">persons</a>, <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-10.pdf" class="text-brand-700 underline" target="_blank" rel="noopener">households</a>, and <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-10.pdf" class="text-brand-700 underline" target="_blank" rel="noopener">benefits</a>.</p></div></details>
 
         <div class="mt-8 pt-6 border-t border-slate-300">
           <h4 class="text-sm font-black text-brand-900 mb-4">Source Hierarchy</h4>
@@ -672,11 +487,14 @@
               <p class="font-black text-brand-900 uppercase tracking-wider mb-2">Primary Administrative</p>
               <ul class="space-y-2 text-slate-600">
                 <li><a href="https://ldh.la.gov/page/program-statistics-2025-2026" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Louisiana Department of Health / Office of Family Support: SNAP Program Statistics 2025–2026</a></li>
-                <li><a href="https://ldh.la.gov/page/program-statistics-2026-2027" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">LDH statistics 2026 to 2027: newer original reports pending verification</a></li>
+                <li><a href="https://ldh.la.gov/page/program-statistics-2026-2027" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">LDH statistics 2026 to 2027</a></li>
                 <li><a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Cases_Rec.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">LDH cases and recipients: cases on page 1, recipients on page 2</a></li>
                 <li><a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Closures.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">LDH closure reasons: twelve reports and effective dates</a></li>
                 <li><a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_HH_Earned_Income.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">LDH households with earned income</a></li>
-                <li>OFS report series used here: SNAP Recipients by Children and Adults; SNAP Cases by Parish &amp; Region; Redeterminations Certified and Rejected; SNAP Cases Closed by Reason; SNAP Households with Earned Income; SNAP Benefits Issued by Fiscal Year; and SNAP Percent of Population that Receive SNAP.</li>
+                <li>OFS reports include recipients by age, cases and recipients, closure reasons, benefits issued, and the population and poverty benchmark. Observation periods are labeled separately.</li>
+                <li><a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Age.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">LDH monthly recipients by age, July 2025 through June 2026</a></li>
+                <li><a href="https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b17020.dat" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Original Census 2025 B17020 child poverty data</a> and <a href="https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b17002.dat" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">B17002 income threshold data</a></li>
+                <li><a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-caper.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Original USDA FY2025 case and procedural error rates</a></li>
                 <li><a href="https://ldh.la.gov/page/snap-quality-control" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Louisiana Department of Health: SNAP Quality Control</a></li>
                 <li><a href="https://www.fns.usda.gov/snap/qc/per" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">USDA Food and Nutrition Service: SNAP Quality Control Payment Error Rates</a></li>
                 <li><a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-per.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Original USDA FY2025 certified rate table</a></li>
@@ -925,27 +743,96 @@
       { month: 'Jun 2026', cases: 320603, recipients: 635406 }
     ];
 
-    // Child participation, published monthly by the Office of Family Support. Both endpoints
-    // are agency figures retained from the September 3 review. Current source retrieval
-    // limits are disclosed in SOURCES.md; nothing here is back calculated.
-    const CHILD_PRE = 363165;   // July 2025
-    const CHILD_POST = 281101;  // June 2026
-
-    // OFS, SNAP percent of population that receive SNAP, fiscal year 2026 series.
-    // Statewide share of the fixed 125% poverty population (1,079,536, per the 2020
-    // Census based estimate) that received SNAP each month.
-    const POVERTY_COVERAGE_DATA = {
-      labels: PARTICIPATION_MONTHLY.map(row => row.month),
-      values: PARTICIPATION_MONTHLY.map(row => Number((row.recipients / 1079536 * 100).toFixed(1)))
-    };
-
-    // OFS, SNAP Redeterminations Certified and Rejected. Percent of recorded
-    // statewide redetermination outcomes each month that were recertified versus closed.
-    const RENEWAL_OUTCOME_DATA = {
-      labels: ['Jul 2025', 'Aug 2025', 'Sep 2025', 'Oct 2025', 'Nov 2025', 'Dec 2025', 'Jan 2026', 'Feb 2026', 'Mar 2026', 'Apr 2026', 'May 2026', 'Jun 2026'],
-      recertified: [55.67, 56.08, 56.14, 43.85, 74.70, 45.17, 30.62, 30.14, 32.44, 35.77, 35.98, 35.54],
-      closed: [44.33, 43.92, 43.86, 56.15, 25.30, 54.83, 69.38, 69.86, 67.56, 64.23, 64.02, 64.46]
-    };
+    // Original LDH age report, checked against the supplied original PDF on November 2, 2026.
+    const CHILD_MONTHLY = [
+  {
+    "month": "Jul 2025",
+    "children": 363165,
+    "adults": 442468,
+    "recipients": 805633,
+    "sourcePage": 24
+  },
+  {
+    "month": "Aug 2025",
+    "children": 359702,
+    "adults": 439006,
+    "recipients": 798708,
+    "sourcePage": 22
+  },
+  {
+    "month": "Sep 2025",
+    "children": 356825,
+    "adults": 435944,
+    "recipients": 792769,
+    "sourcePage": 20
+  },
+  {
+    "month": "Oct 2025",
+    "children": 354464,
+    "adults": 431528,
+    "recipients": 785992,
+    "sourcePage": 18
+  },
+  {
+    "month": "Nov 2025",
+    "children": 321093,
+    "adults": 400201,
+    "recipients": 721294,
+    "sourcePage": 16
+  },
+  {
+    "month": "Dec 2025",
+    "children": 341652,
+    "adults": 414420,
+    "recipients": 756072,
+    "sourcePage": 14
+  },
+  {
+    "month": "Jan 2026",
+    "children": 324945,
+    "adults": 396715,
+    "recipients": 721660,
+    "sourcePage": 12
+  },
+  {
+    "month": "Feb 2026",
+    "children": 305538,
+    "adults": 380699,
+    "recipients": 686237,
+    "sourcePage": 10
+  },
+  {
+    "month": "Mar 2026",
+    "children": 289499,
+    "adults": 353793,
+    "recipients": 643292,
+    "sourcePage": 8
+  },
+  {
+    "month": "Apr 2026",
+    "children": 284017,
+    "adults": 353557,
+    "recipients": 637574,
+    "sourcePage": 6
+  },
+  {
+    "month": "May 2026",
+    "children": 280069,
+    "adults": 352660,
+    "recipients": 632729,
+    "sourcePage": 4
+  },
+  {
+    "month": "Jun 2026",
+    "children": 281101,
+    "adults": 354305,
+    "recipients": 635406,
+    "sourcePage": 2
+  }
+];
+    const CHILD_PRE = CHILD_MONTHLY[0].children;
+    const CHILD_POST = CHILD_MONTHLY[CHILD_MONTHLY.length - 1].children;
+    const CHILD_POVERTY = { labels: ['Louisiana', 'United States'], values: [25.2, 14.8], year: 2025 };
 
     const ACCURACY_DATA = {
       labels: ['2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025'],
@@ -1243,113 +1130,37 @@
         return;
       }
       const childCtx = document.getElementById('childDeclineChart').getContext('2d');
-      const childValueLabels = {
-        id: 'childValueLabels',
-        afterDatasetsDraw(chart) {
-          const { ctx } = chart;
-          ctx.save();
-          ctx.fillStyle = '#1e293b';
-          ctx.font = '700 12px Inter, sans-serif';
-          ctx.textAlign = 'center';
-          chart.getDatasetMeta(0).data.forEach((bar, i) => {
-            ctx.fillText(Number(chart.data.datasets[0].data[i]).toLocaleString(), bar.x, bar.y - 10);
-          });
-          ctx.restore();
-        }
-      };
       new Chart(childCtx, {
-        type: 'bar',
-        plugins: [childValueLabels],
-        data: {
-          labels: ['July 2025', 'June 2026'],
-          datasets: [{
-            label: 'Children Receiving SNAP',
-            data: [CHILD_PRE, CHILD_POST],
-            backgroundColor: ['#005236', '#bb4f07'],
-            borderRadius: 6, barPercentage: 0.58
-          }]
-        },
-        options: {
-          responsive: true, maintainAspectRatio: false,
-          layout: { padding: { top: 22 } },
-          plugins: {
-            legend: { display: false },
-            tooltip: { callbacks: { label: c => Number(c.raw).toLocaleString() + ' children receiving SNAP' } }
-          },
-          scales: {
-            y: { beginAtZero: true, ticks: { callback: v => (v/1000) + 'K' }, title: { display: true, text: 'Children receiving SNAP' } },
-            x: { grid: { display: false } }
-          }
-        }
-      });
-
-      const povertyCtx = document.getElementById('povertyCoverageChart').getContext('2d');
-      new Chart(povertyCtx, {
         type: 'line',
         data: {
-          labels: POVERTY_COVERAGE_DATA.labels,
-          datasets: [{
-            label: 'Share of fixed poverty benchmark receiving SNAP',
-            data: POVERTY_COVERAGE_DATA.values,
-            borderColor: '#005236', backgroundColor: 'rgba(0, 82, 54, 0.08)',
-            fill: true, borderWidth: 3, tension: 0.25, pointRadius: 4, pointBackgroundColor: '#005236'
-          }]
+          labels: CHILD_MONTHLY.map(row => row.month),
+          datasets: [{ label: 'Children receiving SNAP', data: CHILD_MONTHLY.map(row => row.children), borderColor: '#005236', backgroundColor: 'rgba(0, 82, 54, 0.08)', fill: true, borderWidth: 3, tension: 0, pointRadius: 4, pointBackgroundColor: '#005236' }]
         },
         options: {
           responsive: true, maintainAspectRatio: false,
-          plugins: {
-            legend: { display: false },
-            tooltip: { callbacks: { label: c => c.raw + '% of the fixed 125% poverty benchmark' } }
-          },
-          scales: {
-            y: { min: 50, max: 80, ticks: { callback: v => v + '%' }, title: { display: true, text: 'Coverage percent' } },
-            x: { grid: { display: false } }
-          }
+          plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => Number(c.raw).toLocaleString() + ' children receiving SNAP' } } },
+          scales: { y: { beginAtZero: true, suggestedMax: 400000, ticks: { callback: v => (v / 1000) + 'K' }, title: { display: true, text: 'Children receiving SNAP' } }, x: { grid: { display: false }, ticks: { maxRotation: 45, autoSkip: true } } }
         }
       });
-
-      const renewalCtx = document.getElementById('renewalOutcomeChart');
-      if (renewalCtx) {
-        new Chart(renewalCtx.getContext('2d'), {
-          type: 'line',
-          data: {
-            labels: RENEWAL_OUTCOME_DATA.labels,
-            datasets: [
-              {
-                label: 'Recertified',
-                data: RENEWAL_OUTCOME_DATA.recertified,
-                borderColor: '#005236',
-                backgroundColor: 'rgba(0, 82, 54, 0.08)',
-                borderWidth: 3,
-                pointRadius: 4,
-                tension: 0.22,
-                fill: false
-              },
-              {
-                label: 'Closed',
-                data: RENEWAL_OUTCOME_DATA.closed,
-                borderColor: '#bb4f07',
-                backgroundColor: 'rgba(187, 79, 7, 0.08)',
-                borderWidth: 3,
-                pointRadius: 4,
-                tension: 0.22,
-                fill: false
-              }
-            ]
-          },
-          options: {
-            responsive: true, maintainAspectRatio: false,
-            plugins: {
-              legend: { position: 'bottom', labels: { boxWidth: 18, usePointStyle: true } },
-              tooltip: { callbacks: { label: c => `${c.dataset.label}: ${Number(c.raw).toFixed(2)}%` } }
-            },
-            scales: {
-              y: { min: 20, max: 80, ticks: { callback: v => v + '%' }, title: { display: true, text: 'Share of recorded outcomes' } },
-              x: { grid: { display: false } }
-            }
-          }
+      new Chart(document.getElementById('childPovertyChart').getContext('2d'), {
+        type: 'bar',
+        data: { labels: CHILD_POVERTY.labels, datasets: [{ label: 'Children below the poverty line', data: CHILD_POVERTY.values, backgroundColor: ['#bb4f07', '#005236'], borderRadius: 5 }] },
+        options: {
+          indexAxis: 'y', responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => Number(c.raw).toFixed(1) + '% of children, 2025 ACS estimate' } } },
+          scales: { x: { beginAtZero: true, max: 30, ticks: { callback: v => v + '%' }, title: { display: true, text: 'Estimated child poverty rate' } }, y: { grid: { display: false } } }
+        }
+      });
+      [
+        { id: 'juneChildComparisonChart', value: 22.6, label: 'June 2026: 22.6% decline from July 2025' },
+        { id: 'septemberChildComparisonChart', value: 19, label: 'September 2026: 19% decline as published by CBPP' }
+      ].forEach(item => {
+        new Chart(document.getElementById(item.id).getContext('2d'), {
+          type: 'doughnut',
+          data: { labels: ['Percentage decline from July 2025', 'Remainder of the baseline'], datasets: [{ data: [item.value, 100 - item.value], backgroundColor: ['#bb4f07', '#d9e9e6'], borderWidth: 0 }] },
+          options: { responsive: true, maintainAspectRatio: false, cutout: '78%', events: [], plugins: { legend: { display: false }, tooltip: { enabled: false } } }
         });
-      }
+      });
 
       const closureCtx = document.getElementById('closureDeepDiveChart').getContext('2d');
       const closureTotal = CLOSURE_DATA.reduce((sum, v) => sum + v, 0);

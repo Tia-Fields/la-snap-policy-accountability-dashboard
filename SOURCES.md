@@ -6,9 +6,11 @@ This document identifies the source, calculation method, and limitations of the 
 
 The fixed baseline remains July 2025, the month in which H.R. 1 was enacted on July 4. Implementation dates differ by provision. The content review date is separate from every observation cutoff.
 
-### New published snapshots added in the second November 2 refresh
+### Dashboard focus and observation cutoffs
 
-The top of the dashboard now displays two newer published snapshots. Their source identities and reporting months stay separate from the historical LDH series. No September endpoint has been reconstructed, and the original LDH monthly charts have not been extended using secondary calculations.
+Children are the dashboard's primary focus, followed by payment accuracy and the separate quality control measure for denials and closures. The original LDH child series now includes all twelve verified months from July 2025 through June 2026 and all 64 parishes. Annual 2025 Census child poverty estimates provide context. They are not a SNAP eligibility denominator or a monthly poverty series.
+
+Newer published snapshots remain separately attributed. Their source identities and reporting months stay separate from the original LDH series. No September endpoint has been reconstructed, and the original LDH monthly charts have not been extended using secondary calculations.
 
 **September 2026, CBPP published comparison.** The [public tracker](https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-harmful-2025), updated October 23 with state agency data as of October 22, directly reports Louisiana's change since July 2025: 67,391 fewer children and 154,090 fewer total participants. It publishes both declines as 19 percent and children's share of the decline as 44 percent. Those percentages are displayed with CBPP's original whole number precision. These are attributed secondary findings, not independently retrieved September LDH observations. No new total, child, or adult endpoint is inferred from them.
 
@@ -24,36 +26,38 @@ The top of the dashboard now displays two newer published snapshots. Their sourc
 | June 2026, preliminary | 626,575 | 316,703 | $118,390,312 |
 | July 2026, initial | 613,661 | 309,714 | $115,648,323 |
 
-The federal monthly comparisons use June and July from these same tables. Persons fell by 12,914, or 2.1 percent; households fell by 6,989, or 2.2 percent; benefits fell by $2,741,989, or 2.3 percent. The separate July 2025 to July 2026 federal recipient decline is 186,385, or 23.3 percent. Percent changes divide the difference by the earlier observation and round to one decimal place. July benefits display as $115.6 million, with the exact amount beside the card.
+The federal monthly comparisons use June and July from these same tables. Persons fell by 12,914, or 2.1 percent; households fell by 6,989, or 2.2 percent; benefits fell by $2,741,989, or 2.3 percent. The separate July 2025 to July 2026 federal recipient decline is 186,385, or 23.3 percent. Percent changes divide the difference by the earlier observation and round to one decimal place. July benefits round to $115.6 million; the exact federal input is retained in the table and audit file.
 
 USDA warns that June and July observations are preliminary, subject to significant revision, and may include disaster assistance. Its Louisiana recipient counts differ from LDH's original table: July 2025 is 800,046 federally versus 805,633 in LDH, and June 2026 is 626,575 federally versus 635,406 in LDH. No retrieved official explanation reconciles the Louisiana differences. The dashboard therefore retains both source identities, uses each source's own comparison values, and does not connect the federal July point to the LDH June point. Federal totals provide no child breakdown.
 
 The exact inputs, source URLs, cutoff dates, status labels, and missing endpoint fields are recorded in [data/current-snapshot.json](data/current-snapshot.json). This file is a provenance record for the embedded display, not an automated pipeline.
 
-| Series | Displayed cutoff | Verification in this review |
+| Series | Observation cutoff | Verification in this review |
 | :--- | :--- | :--- |
 | CBPP published participation changes | September 2026 | Public Louisiana row checked; secondary source clearly attributed; no original monthly endpoint inferred |
 | USDA persons, households, and benefits | July 2026 | Three original federal tables retrieved; preliminary status and separate comparison basis disclosed |
 | Total recipients and cases | June 2026 | Original two page LDH table retrieved; twelve monthly observations reconciled |
-| Children and adults | June 2026 | Historical inputs retained from the earlier dashboard review; current June original age table not retrieved |
-| Renewal outcomes | June 2026 | Historical monthly series retained; current original table not retrieved |
+| Children and adults | June 2026 | Original LDH age PDF supplied for this review; all twelve monthly statewide rows and all 64 parish rows reconciled |
+| Renewal outcomes, archived | June 2026 | Historical inputs retained in this ledger; the dashboard section has been removed; current original table not retrieved |
 | Earned income households | June 2026 | Original June statewide row rechecked; July baseline retained from the historical series and matched by the available older official summary |
 | Benefits | June 2026 | Historical observations and fiscal totals retained; accessible cached summary stopped at April |
 | Closure events | Effective July 2026 | Original twelve report series rechecked; report months July 2025 through June 2026 |
 | District observations | December 2025 benefit month | Existing 144 records preserved and map attributes reconciled; no new district observation claimed |
 | Certified payment error rates | Federal FY2025 | All displayed Louisiana and national certified rates rechecked against original USDA tables |
+| Case and Procedural Error Rates | Federal FY2025 | Original USDA annual CAPER tables checked; distinct from monthly closure reason shares |
+| Census poverty context | 2025 ACS annual estimates | Original B17020, B17001, and B17002 summary files retrieved; release date October 29, 2026 |
 | FRAC fiscal reference | August 2026 publication using federal FY2025 issuance | Original FRAC table rechecked |
 
 CBPP's downloadable workbook links to the [LDH FY2027 statistics index](https://ldh.la.gov/page/program-statistics-2026-2027). The renewed retrieval returned HTTP 403 with Cloudflare error code 1010, establishing an automated access restriction. Retrieval stopped without bypassing that restriction. This is an access gap, not evidence that later reports are unpublished. CBPP's directly published changes are shown in the new attributed snapshot, while the original LDH monthly series retains its earlier cutoff.
 
 Reports needed before extending the original LDH monthly series:
 
-1. Original children and adults tables for July, August, and September 2026, plus a current FY2026 age table to repeat the June endpoint check.
+1. Original children and adults tables for July, August, and September 2026. The June 2026 age table and all earlier months in that fiscal year have now been verified from the supplied original PDF.
 2. Original total recipient, case, benefit issuance, renewal, and earned income household tables for July 2026 onward.
 3. Closure reports after the June 2026 report, with report dates and effective dates checked separately.
 4. A current FY2027 index check to establish whether October 2026 has been released.
 
-Some official URLs returned HTTP 403 intermittently. A successful indexed official table was usable as evidence; a later failed retrieval did not establish that the source had changed. Older cached versions of the age and fiscal summary files were not used to invalidate later historical observations. Links are retained when access is restricted, with the limitation recorded here.
+Some official URLs returned HTTP 403 intermittently. A successful indexed official table was usable as evidence; a later failed retrieval did not establish that the source had changed. The original supplied age PDF resolved the earlier June child source gap. The older cached fiscal summary was not used to invalidate later historical benefit observations. Links are retained when access is restricted, with the limitation recorded here.
 
 ### Exact original tables checked
 
@@ -61,26 +65,32 @@ Some official URLs returned HTTP 403 intermittently. A successful indexed offici
 * [LDH cases by parish and region](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Cases.pdf): twelve monthly case columns through June 2026.
 * [LDH households with earned income](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_HH_Earned_Income.pdf): June statewide row on page 2, May row on page 4.
 * [LDH closure reasons](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Closures.pdf): twelve pages in reverse report order. Page 1 is the June 2026 report for closures effective July 2026; page 12 is the July 2025 report for closures effective August 2025.
-* [LDH child and adult table](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Age.pdf) and [fiscal summary](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_SFY_Totals.pdf): only older cached versions were retrieved. June child, renewal, and benefit observations retain their earlier provenance.
+* [LDH child and adult table](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Age.pdf): the original 24 page PDF supplied for this review contains July 2025 through June 2026, with two pages per month in reverse order. State totals appear on pages 24, 22, 20, 18, 16, 14, 12, 10, 8, 6, 4, and 2. SHA256: `bf9f5977bfe878007f1f997dab96b0e79e2256541302797996396d657ec87e41`. PDF metadata dated July 13, 2026 is not treated as a public release date.
+* [LDH population and poverty comparison](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Rec_Pov.pdf): supplied original twelve month report, SHA256 `d2ba590b6f5a0bd4b06e33ca9dd9e0ea032b0a4bf03f175ddee2e907f8fdbee3`. The fixed population and poverty columns require the interpretation below.
+* [LDH fiscal summary](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_SFY_Totals.pdf): the accessible cached version stopped at April. June benefits, annual fiscal totals, and renewal inputs retain their earlier dashboard provenance; this review does not present them as newly retrieved observations.
 
-### Verified monthly recipients and cases
+### Verified monthly children, adults, recipients, and cases
 
-These are original agency observations, not reconstructed values. The July baseline is unchanged. The poverty coverage chart is calculated from these recipient counts divided by the retained fixed benchmark of 1,079,536, rounded to one decimal place.
+These are original agency observations, not reconstructed values. The July baseline is unchanged. Children means recipients under 18 in the LDH age report. The statewide age totals reconcile to the separate recipient table in every month.
 
-| Month | Cases | Recipients |
-| :--- | ---: | ---: |
-| July 2025 | 396,857 | 805,633 |
-| August 2025 | 393,967 | 798,708 |
-| September 2025 | 391,469 | 792,769 |
-| October 2025 | 387,703 | 785,992 |
-| November 2025 | 361,823 | 721,294 |
-| December 2025 | 371,568 | 756,072 |
-| January 2026 | 356,665 | 721,660 |
-| February 2026 | 343,264 | 686,237 |
-| March 2026 | 322,751 | 643,292 |
-| April 2026 | 321,021 | 637,574 |
-| May 2026 | 319,677 | 632,729 |
-| June 2026 | 320,603 | 635,406 |
+| Month | Children under 18 | Adults | Total recipients | Cases | Age PDF page |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| July 2025 | 363,165 | 442,468 | 805,633 | 396,857 | 24 |
+| August 2025 | 359,702 | 439,006 | 798,708 | 393,967 | 22 |
+| September 2025 | 356,825 | 435,944 | 792,769 | 391,469 | 20 |
+| October 2025 | 354,464 | 431,528 | 785,992 | 387,703 | 18 |
+| November 2025 | 321,093 | 400,201 | 721,294 | 361,823 | 16 |
+| December 2025 | 341,652 | 414,420 | 756,072 | 371,568 | 14 |
+| January 2026 | 324,945 | 396,715 | 721,660 | 356,665 | 12 |
+| February 2026 | 305,538 | 380,699 | 686,237 | 343,264 | 10 |
+| March 2026 | 289,499 | 353,793 | 643,292 | 322,751 | 8 |
+| April 2026 | 284,017 | 353,557 | 637,574 | 321,021 | 6 |
+| May 2026 | 280,069 | 352,660 | 632,729 | 319,677 | 4 |
+| June 2026 | 281,101 | 354,305 | 635,406 | 320,603 | 2 |
+
+The audit file [data/child-participation-monthly.csv](data/child-participation-monthly.csv) preserves the monthly inputs and source pages. All 64 parishes had fewer child recipients in June 2026 than in July 2025. State totals also include the agency's Other or Virtual records; these are not assigned to a parish. June's 64 parish child counts sum to 280,973, plus 128 in Other, giving the published 281,101 statewide count. Parish labels normalize only La Salle, De Soto, and St. John the Baptist; no counts are redistributed.
+
+Children declined by 82,064, or 22.6 percent, over the July baseline comparison; adults declined by 88,163, or 19.9 percent. Children were 45.1 percent of the July caseload and 48.2 percent of the total decline. May to June child participation increased by 1,032, or 0.4 percent. These are net differences between monthly counts, not a count of unique children followed as they left SNAP. The November decline and December increase are preserved in the chart, so the series is not described as an uninterrupted monthly decline.
 
 The same original table reports June 2025 cases of 395,732 and recipients of 801,890. The distinct recipient comparisons are:
 
@@ -89,6 +99,33 @@ The same original table reports June 2025 cases of 395,732 and recipients of 801
 * Month over month: 635,406 minus 632,729 equals 2,677 more, or 0.4 percent of May 2026.
 
 June earned income households are 82,475 of 320,603 total households, or 25.72 percent. The original June report lists earned income of $137,078,547.42 and average earned income of $1,662.06 among those households. The historical July endpoint is 116,054 earned income households, so the decline is 33,579, or 28.9 percent. Total cases declined by 76,254, or 19.2 percent, over the same July to June endpoints.
+
+### Historical renewal and benefit inputs
+
+Historical redetermination inputs are retained here for provenance after removal of the dashboard section. The earlier series reports July 2025 outcomes of 55.67 percent recertified and 44.33 percent closed, compared with 35.54 percent recertified and 64.46 percent closed in June 2026. These are shares of recorded renewal outcomes. A closure does not establish continued eligibility or identify a cause. The current original renewal file could not be retrieved; these values retain the September 3 dashboard review provenance.
+
+The historical benefit comparison uses $184.57 per recipient in July 2025 and $186.32 in June 2026, an increase of about 0.9 percent, while issuance fell 20.4 percent. The aggregate comparison does not imply that each household's allotment was unchanged. Retained LDH state fiscal year totals are $1.866896 billion in 2024–25 and $1.622294 billion in 2025–26, a decline of about $244.6 million, or 13.1 percent. Ten percent of the latter is an illustrative $162.2 million benefit share. Annualizing June's approximately $118.4 million issuance produces an illustrative 10 percent share of $142.1 million. These historical LDH figures retain their earlier provenance because the newly accessible cached summary ended in April. They are distinct from the newly retrieved July USDA snapshot and FRAC's federal fiscal year denominator.
+
+### Census child poverty and the LDH poverty benchmark
+
+The [2025 ACS one year estimates](https://www.census.gov/newsroom/press-kits/2026/acs-1-year-estimates.html) were released October 29, 2026. The dashboard uses original Census summary files for [B17020, poverty status by age](https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b17020.dat), [B17001, poverty status by sex and age](https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b17001.dat), and [B17002, income to poverty ratio](https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b17002.dat). These are annual survey estimates, not November 2026 observations.
+
+| Geography | Children under 18 below 100 percent of poverty | Children for whom poverty status is determined | Calculated rate |
+| :--- | ---: | ---: | ---: |
+| Louisiana | 259,925 | 1,033,089 | 25.2% |
+| United States | 10,484,141 | 70,656,634 | 14.8% |
+
+For B17020, the child numerator is E003 + E004 + E005; the denominator adds E011 + E012 + E013. The Louisiana numerator is 88,550 + 92,152 + 79,223. The denominator adds 234,440 + 253,421 + 285,303. Both geographies reconcile exactly to independently summed child rows in B17001. Percentages divide the estimated count by its own estimated child universe and round to one decimal place. The published aggregate child margin of error was not independently retrieved; component margins are not presented as an aggregate margin, and no significance claim is made.
+
+For the same nominal below 125 percent threshold used in the LDH benchmark, 2025 B17002 has four relevant bins. Louisiana's 400,739 below 0.50, 199,909 from 0.50 to 0.74, 212,033 from 0.75 to 0.99, and 206,729 from 1.00 to 1.24 sum to **1,019,410 people**. This is 22.7 percent of the 4,495,160 people for whom poverty status is determined. The calculation uses E002 + E003 + E004 + E005; the 0.50 to 0.99 range is split into two cells in this table. No aggregate margin of error is invented.
+
+LDH's monthly report repeats a fixed **1,079,536** residents below 125 percent of poverty and a population column of 4,532,187. The heading dates the population column to a July 1, 2020 Census estimate, but does not establish the source table or year of the poverty estimate. The dashboard therefore compares the LDH benchmark with the clearly dated 2025 Census estimate without calling their difference a measured poverty decline. Neither number is a count of people eligible for SNAP.
+
+The former ratio of monthly SNAP recipients to LDH's fixed poverty benchmark was 74.6 percent in July 2025 and 58.9 percent in June 2026. It moved only with recipient counts. It is not actual SNAP takeup, does not track a changing monthly poverty population, and is no longer the main poverty chart. Monthly SNAP recipients and annual poverty populations are not matched people or identical periods. The current chart compares Louisiana and United States child poverty using the same Census definition and year; no correlation with SNAP enrollment is calculated.
+
+Census poverty uses money income before taxes and excludes noncash benefits such as SNAP. Its universe excludes unrelated children under 15, people in institutional group quarters, college dormitory residents, and people in military barracks. The income questions concern the preceding twelve months. See [Census poverty brief ACSBR-029](https://www2.census.gov/library/publications/2026/demo/acsbr-029.pdf), page 6 for the universe and Appendix Table 1 for state estimates. Louisiana's all age poverty estimate is 812,681, or 18.1 percent, with a 90 percent margin of error of 37,572 people or 0.8 percentage points. The published change from 18.7 percent in 2024 to 18.1 percent in 2025 is not statistically significant. Census also cautions that 2024 to 2025 count changes include population methodology updates; the dashboard does not interpret raw count differences as a clean temporal change.
+
+The supplied comparative social characteristics table is ACS CP02, with separate annual columns. Its 1,043,090 children refer to the civilian noninstitutionalized disability universe, and its 28.2 percent refers to households with children. Neither is a child poverty measure. The dashboard's poverty counts come from the verified poverty tables above. Exact inputs, formulas, source hashes, and limitations are in [data/child-poverty-context.json](data/child-poverty-context.json).
 
 ### Verified monthly closure events
 
@@ -114,23 +151,50 @@ The two rows for effective December 2025 and February 2026 match at the major ca
 
 The primary procedural share is 242,560 divided by 322,048, or 75.3 percent. The ratio to income based events is 242,560 divided by 16,017, or 15.1 to 1. Monthly shares use their own monthly denominators: 83.5 percent for effective June and 64.1 percent for effective July. None is combined with the differently defined renewal closure share.
 
+## Closure records and quality control
+
+The dashboard tracks payment accuracy alongside errors in denials and closures because they describe different administrative outcomes. Their definitions and denominators remain separate.
+
+| Federal fiscal year | Louisiana overpayment | Louisiana underpayment | Louisiana payment error rate | United States payment error rate | Louisiana CAPER | United States CAPER |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| FY2024 | 5.14% | 1.48% | 6.62% | 10.93% | 28.10% | 43.81% |
+| FY2025 | 6.84% | 1.30% | 8.14% | 10.62% | 30.51% | 38.34% |
+
+Original USDA sources: [FY2024 payment errors](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-fy24QC-PER.pdf), [FY2025 payment errors](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-per.pdf), [FY2024 CAPER](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-fy24QC-CAPER.pdf), and [FY2025 CAPER](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-caper.pdf). FY2024 tables are dated June 30, 2025; FY2025 tables are dated June 24, 2026. Louisiana's payment error rate rose 1.52 percentage points, with overpayment up 1.70 points and underpayment down 0.18 points. Its CAPER rose 2.41 points. These differences are descriptive, with no causal or significance claim.
+
+**Payment error rate (PER)** estimates overpayment and underpayment dollars relative to benefits issued, using reviewed active cases and federal validation. The components are added rather than netted. It is not the share of recipients who committed fraud. The national rate weights state rates by their share of national benefit issuance. Certified totals are retained even when rounded components do not add exactly. [USDA's overview](https://fns-prod.azureedge.us/snap/qc) and [7 CFR 275.23](https://www.ecfr.gov/current/title-7/subtitle-B/chapter-II/subchapter-C/part-275/section-275.23) describe the calculation. The [individual error tolerance](https://fns-prod.azureedge.us/snap/qc/ett) excludes errors at or below $57 in FY2025, $58 in FY2026, and $59 in FY2027 from this calculation.
+
+**Case and Procedural Error Rate (CAPER)** is a separate annual quality control measure for denied applications and terminated or suspended benefits. It covers accuracy of the action and compliance with required procedures, notices, and timing. An incomplete or late notice may be an error even if the eligibility decision is correct. Louisiana's 30.51 percent is not the share of all closures, the procedural reason share, or an estimate that 30.51 percent of closed households remained eligible. See the [USDA CAPER definition](https://fns-prod.azureedge.us/snap/qc/caper).
+
+**Procedural closure share** is the number of recorded closure events assigned to procedural categories divided by all recorded closure events in the stated effective months. The 75.3 percent aggregate is not a verified error rate. The renewal closure share uses yet another denominator: recorded redetermination outcomes. These percentages cannot be combined or substituted for one another.
+
+The available closure series spans effective August 2025 through July 2026: two months of federal FY2025 and ten months of FY2026. FY2025 quality control covers October 1, 2024 through September 30, 2025, before the October 2025 transfer to LDH and November 2025 work rule changes. FY2026 quality control covers October 1, 2025 through September 30, 2026; its certified rate is not yet verified as published. There are **zero complete matched annual pairs** between the present monthly closure series and the annual quality control measures. No correlation is calculated, and repeating an annual rate over monthly closure observations would not create independent annual evidence.
+
+A closure does not itself lower the payment error rate. As an analytical possibility, changes in the composition of participating households could affect the measured rate, but a smaller caseload does not mechanically lower a ratio. A household's issued benefits may still be reviewed even if its case later closes. These aggregate data do not establish an effect of closures on payment accuracy or an agency motive. A future analysis would require complete fiscal years of closure events, additional annual quality control observations, consistent definitions and coding, and an explicit design addressing other changes.
+
+The next normal deadline is **June 30, 2027 for FY2026 rates** under 7 CFR 275.23(c). The regulation allows a delay where late state data prevent calculation; this is not a guaranteed publication date. Exact annual inputs, definitions, sources, and comparison limits are recorded in [data/payment-accuracy.json](data/payment-accuracy.json).
+
 ### Public timeline sources
 
-| Event | Date | Public official source |
+| Event | Date | Public source |
 | :--- | :--- | :--- |
 | H.R. 1 enactment; July baseline | July 4, 2025 | [GovInfo law record](https://www.govinfo.gov/app/details/PLAW-119publ21) |
 | SNAP transfer from DCFS to LDH | October 1, 2025 | [LDH transition announcement](https://ldh.la.gov/news/snap-to-ldh) |
 | Expanded ABAWD age range for applicable applications and redeterminations | November 1, 2025 | [LDH applicability chart](https://www.ldh.la.gov/page/abawd), also identified by [page 5514](https://ldh.la.gov/page/5514) |
 | Shutdown disruption; restoration announcement | November 2025; November 17, 2025 | [LDH notice](https://ldh.la.gov/news/shutdown-snap-benefits) and [governor announcement](https://www.gov.louisiana.gov/news/4989) |
 | New 36 month ABAWD time limit period | April 1, 2026 | [LDH time limit guidance](https://www.ldh.la.gov/page/abawd) identifies April 2026 through March 2029 |
-| Original LDH participation series cutoff | June 2026 | [Original LDH recipient table](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Cases_Rec.pdf), page 2 |
+| Original LDH child series cutoff | June 2026 | [Original LDH recipients by age](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Age.pdf), page 2 |
+| Separately attributed child comparison | September 2026 | [CBPP public tracker](https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-harmful-2025), updated October 23 |
 | State administrative share rises to 75 percent | October 1, 2026 | [Public Law 119 21](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm), section 10106 |
 | Content review; separate September CBPP and July USDA snapshots | November 2, 2026 | This review ledger; November is not a new observation month |
+| Normal FY2026 annual accuracy publication deadline | June 30, 2027 | [7 CFR 275.23(c)](https://www.ecfr.gov/current/title-7/subtitle-B/chapter-II/subchapter-C/part-275/section-275.23), subject to the late state data exception |
 | General benefit sharing start, scheduled future policy | October 1, 2027 | Same law, section 10105; statutory exceptions apply |
 
-Official indexed LDH statements were available where direct page retrieval returned 403. The governor's full louisiana.gov URL worked during this review; the shorter gov.la.gov URL did not. Only public statements are cited. Restricted advocate correspondence is not published, anonymously paraphrased as agency reporting, or used to resolve source ambiguities. A public agency explanation is not an independent causal finding. The timeline's proximity and sequence do not establish causation.
+Official indexed LDH statements were available where direct page retrieval returned 403. The governor's full louisiana.gov URL worked during this review; the shorter gov.la.gov URL did not. Only public agency statements with a dated source may be used for an agency explanation. Such an explanation is kept separate from measured outcomes and independent causal findings. The timeline's proximity and sequence do not establish causation.
 
-For FY2028, section 10105 permits a state to elect FY2025 or FY2026. Later years generally use the third preceding fiscal year. The FY2025 rate of 8.14 percent therefore supports a 10 percent scenario, not a settled assessment. A relevant FY2025 rate multiplied by 1.5 reaching at least 20 percent delays implementation to FY2029; the specified FY2026 condition delays it to FY2030. Louisiana's FY2025 rate does not qualify. No pending proposal is displayed as enacted law.
+Federal FY2028 begins **October 1, 2027**. Under section 10105, the state benefit share is 0 percent when the payment error rate is below 6 percent; 5 percent from 6 to below 8 percent; 10 percent from 8 to below 10 percent; and 15 percent at 10 percent or higher. For FY2028, states may elect their FY2025 or FY2026 rate. Later years use the third preceding fiscal year: FY2029 uses FY2026 and FY2030 uses FY2027.
+
+Louisiana's FY2025 rate of 8.14 percent supports a 10 percent scenario if that year is selected, not a settled FY2028 assessment. A FY2025 rate multiplied by 1.5 reaching at least 20 percent permits a delayed start in FY2029; the statutory FY2026 condition permits a delayed start in FY2030. Louisiana's FY2025 rate does not qualify, and no unpublished FY2026 result is assumed. The administrative share change is separate: section 10106 raises the state share to 75 percent beginning October 1, 2026, federal FY2027. No pending proposal is displayed as enacted law.
 
 ### Exact certified rate sources
 
@@ -151,7 +215,7 @@ The [August 2026 FRAC table](https://frac.org/wp-content/uploads/SNAP-Cost-Shift
 
 ### Implementation and audit boundary
 
-The current application embeds analytical data and geography in index.html. It uses Chart.js, Leaflet, Tailwind CSS, and Inter from external providers. No current Airtable pipeline, database, package manifest, repository agent instructions, or custom deployment workflow was present in the inspected tracked tree. The managed GitHub Pages workflow publishes main. Monthly source rows and calculations are documented here and embedded in the application; there is no automatic ingestion of newly published data.
+The current application embeds analytical data and geography in index.html. It uses Chart.js, Leaflet, Tailwind CSS, and Inter from external providers. No current Airtable pipeline, database, package manifest, repository agent instructions, or custom deployment workflow was present in the inspected tracked tree. The managed GitHub Pages workflow publishes main. Monthly source rows and calculations are documented here and embedded in the application; there is no automatic ingestion of newly published data. The audit files are [child participation](data/child-participation-monthly.csv), [poverty context](data/child-poverty-context.json), [payment accuracy](data/payment-accuracy.json), and [separate newer snapshots](data/current-snapshot.json). They make the inputs reviewable without implying an automated data pipeline.
 
 The November 2 changes preserve the existing district observations and display metadata. A matching map and table proves internal consistency, not a new verification of legislative membership. The older roster check date remains September 3, 2026.
 
@@ -159,9 +223,9 @@ The November 2 changes preserve the existing district observations and display m
 
 The dashboard uses three categories of evidence:
 
-**Primary administrative data** are figures published by Louisiana or federal agencies responsible for administering or overseeing SNAP.
+**Primary government data** include administrative figures published by Louisiana and federal agencies responsible for SNAP, and the separately identified Census survey estimates used for poverty context.
 
-**Author calculations** are calculations performed using published administrative data. These calculations do not create new underlying observations.
+**Author calculations** use published administrative observations or Census survey estimates. These calculations do not create new underlying observations, matched populations, or a causal relationship.
 
 **Secondary policy analysis** provides independent validation, interstate comparisons, economic context, and estimates of the fiscal consequences of federal policy changes.
 
@@ -182,7 +246,7 @@ The published monthly series provides the underlying data for:
 * Statewide SNAP participation
 * Child and adult SNAP participation
 * Monthly SNAP benefit issuance
-* SNAP participation relative to the state's estimated population below 125 percent of the federal poverty level
+* A fixed population benchmark below 125 percent of poverty, with its year not established in the supplied table; this is not a measure of SNAP takeup
 * SNAP case closures by reason
 * Monthly administrative trends used in the procedural churn analysis
 
@@ -199,7 +263,7 @@ LDH also reports total participation of 805,633 in July 2025 and 635,406 in June
 
 The resulting decline of **170,227 participants, or 21.1 percent**, is an author calculation from the published monthly endpoints.
 
-The dashboard therefore does **not** estimate the number of children who left SNAP. Both beginning and ending child participation counts are published agency figures.
+Both beginning and ending child counts are published agency figures. Their difference measures a net participation decline; it does not count unique children tracked leaving SNAP or identify why they left.
 
 ### Procedural Closure Analysis
 
@@ -222,7 +286,7 @@ These twelve month totals are author calculations. LDH publishes the underlying 
 
 The reports for closures effective December 2025 and February 2026 have matching major category totals but differing detailed reason codes. Their report months are November 2025 and January 2026. No duplication has been established. Excluding the February effective month only as a sensitivity check produces 294,405 events, including 220,112 procedural events, or 74.8 percent.
 
-The central finding therefore does not depend on inclusion of the potentially duplicated month.
+The procedural share remains a majority under this sensitivity check. Matching major totals do not establish that either published month is a duplicate.
 
 Additionally, 34,305 closures are classified by the agency only as “Other.” The dashboard does not assign those cases to a more specific reason without supporting administrative documentation.
 
@@ -236,7 +300,7 @@ https://ldh.la.gov/page/snap-quality-control
 
 Used for Louisiana specific SNAP quality control information and state administrative context.
 
-Where an LDH internal or preliminary quality-control figure differs from a subsequently certified USDA figure, the dashboard treats the **USDA certified rate as authoritative for federal cost-share purposes**.
+Where a publicly reported preliminary state figure differs from a subsequently certified USDA figure, the dashboard treats the **USDA certified rate as authoritative for federal cost share purposes**.
 
 ---
 
@@ -285,9 +349,7 @@ The payment error rate should not be interpreted as a measure of all administrat
 
 Payment error rates principally evaluate whether participating households received the correct benefit amount.
 
-Cases in which an eligible household is improperly denied, terminated, or suspended are tracked separately through USDA's **Case and Procedural Error Rate**, or CAPER.
-
-This distinction is material to the dashboard's analysis of incentives created by the new federal cost-sharing structure.
+USDA's **Case and Procedural Error Rate**, or CAPER, separately evaluates denial, termination, and suspension decisions and required procedures, notices, and timing. A procedural error does not necessarily mean the household was eligible. The annual table, definitions, and limits on comparison with monthly closure records appear in [Closure records and quality control](#closure-records-and-quality-control).
 
 ---
 
@@ -424,11 +486,13 @@ The dashboard intentionally avoids creating figures where the underlying adminis
 It does **not** estimate:
 
 * Child SNAP participation by legislative district
-* Payment error rates for FY2020 or FY2021
+* Payment error rates for FY2020, FY2021, or an unpublished FY2026 result
 * Unpublished monthly SNAP enrollment
 * The number of procedural closures attributable to any specific technology failure without supporting administrative evidence
 * The number of eligible people improperly removed from SNAP
 * A causal effect of H.R. 1 on Louisiana's participation decline
+* Actual SNAP takeup from a ratio of SNAP recipients to the Census poverty population
+* A correlation between annual quality control rates and the present closure period, which supplies no matched complete fiscal years
 
 ---
 
@@ -478,4 +542,10 @@ Where a newer government source supersedes a preliminary estimate or earlier rep
 
 **Current closure analysis period:** closures effective August 2025 through July 2026.
 
-**Current federally certified payment error rate:** FY2025.
+**Current federally certified payment error rate and CAPER:** FY2025. FY2026 rates are normally due June 30, 2027, subject to the regulatory exception for late state data.
+
+**Census poverty context:** 2025 ACS one year estimates, released October 29, 2026.
+
+**Separately attributed newer participation snapshots:** CBPP September 2026 changes and USDA July 2026 preliminary totals. Neither extends the verified LDH monthly child series.
+
+**Content review date:** November 2, 2026. A review date is not a new observation month.

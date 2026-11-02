@@ -30,9 +30,26 @@
       "benefits": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-10.pdf"
     },
     "records": [
-      {"month": "2025-07", "persons": 800046, "households": 393849, "benefits_usd": 147901883},
-      {"month": "2026-06", "status": "preliminary", "persons": 626575, "households": 316703, "benefits_usd": 118390312},
-      {"month": "2026-07", "status": "initial", "persons": 613661, "households": 309714, "benefits_usd": 115648323}
+      {
+        "month": "2025-07",
+        "persons": 800046,
+        "households": 393849,
+        "benefits_usd": 147901883
+      },
+      {
+        "month": "2026-06",
+        "status": "preliminary",
+        "persons": 626575,
+        "households": 316703,
+        "benefits_usd": 118390312
+      },
+      {
+        "month": "2026-07",
+        "status": "initial",
+        "persons": 613661,
+        "households": 309714,
+        "benefits_usd": 115648323
+      }
     ],
     "cautions": [
       "June and July 2026 data are preliminary and subject to significant revision.",
@@ -57,10 +74,34 @@
     "needed_original_reports": [
       "FY2027 SNAP Recipients by Children and Adults",
       "FY2027 SNAP Cases and Recipients",
-      "FY2027 SNAP Redeterminations Certified and Rejected",
       "FY2027 SNAP Cases Closed by Reason",
       "FY2027 SNAP Households with Earned Income",
       "FY2027 SNAP benefit issuance and state fiscal year totals"
     ]
-  }
+  },
+  "presentation": {
+    "main_focus": "Children's participation, poverty context, and payment and closure accuracy",
+    "child_comparison_position": "After original monthly child series and poverty context",
+    "usda_all_age_snapshot_position": "Collapsed supporting context in methodology",
+    "removed_sections": [
+      "redetermination outcomes",
+      "visible verification gap panel",
+      "visible latest closure coding caution panel",
+      "visible matching closure totals panel"
+    ],
+    "closure_uncertainty_location": "SOURCES.md#closure-records-and-quality-control"
+  },
+  "original_ldh_child_source": {
+    "source_url": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Age.pdf",
+    "verification": "All twelve months independently checked against the supplied original LDH PDF. Statewide totals reconcile with the separate cases and recipients report.",
+    "sha256": "bf9f5977bfe878007f1f997dab96b0e79e2256541302797996396d657ec87e41",
+    "data_file": "child-participation-monthly.csv",
+    "observation_start": "2025-07",
+    "observation_end": "2026-06",
+    "parishes_with_child_decline": 64,
+    "parishes_checked": 64,
+    "definition": "Children under 18. Counts are monthly participation observations, not longitudinal counts of unique exits."
+  },
+  "child_poverty_context_file": "child-poverty-context.json",
+  "payment_accuracy_file": "payment-accuracy.json"
 }

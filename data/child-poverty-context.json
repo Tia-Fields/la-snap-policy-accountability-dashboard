@@ -1,0 +1,130 @@
+{
+  "observations": [
+    {
+      "geography": "United States",
+      "geo_id": "0100000US",
+      "year": 2025,
+      "product": "ACS 1-Year Estimates Detailed Tables",
+      "child_poverty": {
+        "age": "Under 18 years",
+        "threshold": "Below 100% of poverty threshold",
+        "count": 10484141,
+        "universe_count": 70656634,
+        "percent_unrounded": 14.838155182993857,
+        "percent_one_decimal": 14.8,
+        "derivation": "B17020 E003+E004+E005; denominator adds E011+E012+E013; independently reconciled against the child age/sex rows of B17001.",
+        "published_aggregate_margin_of_error": null,
+        "moe_note": "Aggregate under18 margin of error not independently retrieved. Do not display component margins as the aggregate margin or invent precision."
+      },
+      "all_age_poverty": {
+        "threshold": "Below 100% of poverty threshold",
+        "count": 39264183,
+        "count_moe90": 277365,
+        "universe_count": 333843162,
+        "universe_count_moe90": 25873,
+        "percent_published": 11.8,
+        "percent_moe90_published": 0.1,
+        "published_percent_source": "ACSBR-029 Appendix Table 1, page11; also GCT1701.csv"
+      },
+      "all_age_below125": {
+        "count": 50801999,
+        "universe_count": 333843162,
+        "percent_unrounded": 15.217325014432975,
+        "percent_one_decimal": 15.2,
+        "derivation": "B17002 E002+E003+E004+E005; four cells in the2025 table because0.50\u20130.99 is split into0.50\u20130.74 and0.75\u20130.99.",
+        "component_counts": {
+          "under0.50": 19548080,
+          "0.50\u20130.74": 8842705,
+          "0.75\u20130.99": 10873398,
+          "1.00\u20131.24": 11537816
+        },
+        "published_aggregate_margin_of_error": null
+      }
+    },
+    {
+      "geography": "Louisiana",
+      "geo_id": "0400000US22",
+      "year": 2025,
+      "product": "ACS 1-Year Estimates Detailed Tables",
+      "child_poverty": {
+        "age": "Under 18 years",
+        "threshold": "Below 100% of poverty threshold",
+        "count": 259925,
+        "universe_count": 1033089,
+        "percent_unrounded": 25.159981376241543,
+        "percent_one_decimal": 25.2,
+        "derivation": "B17020 E003+E004+E005; denominator adds E011+E012+E013; independently reconciled against the child age/sex rows of B17001.",
+        "published_aggregate_margin_of_error": null,
+        "moe_note": "Aggregate under18 margin of error not independently retrieved. Do not display component margins as the aggregate margin or invent precision."
+      },
+      "all_age_poverty": {
+        "threshold": "Below 100% of poverty threshold",
+        "count": 812681,
+        "count_moe90": 37572,
+        "universe_count": 4495160,
+        "universe_count_moe90": 2628,
+        "percent_published": 18.1,
+        "percent_moe90_published": 0.8,
+        "published_percent_source": "ACSBR-029 Appendix Table 1, page11; also GCT1701.csv"
+      },
+      "all_age_below125": {
+        "count": 1019410,
+        "universe_count": 4495160,
+        "percent_unrounded": 22.677946947383408,
+        "percent_one_decimal": 22.7,
+        "derivation": "B17002 E002+E003+E004+E005; four cells in the2025 table because0.50\u20130.99 is split into0.50\u20130.74 and0.75\u20130.99.",
+        "component_counts": {
+          "under0.50": 400739,
+          "0.50\u20130.74": 199909,
+          "0.75\u20130.99": 212033,
+          "1.00\u20131.24": 206729
+        },
+        "published_aggregate_margin_of_error": null
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "ACS2025 B17020, Poverty Status in the Past12 Months by Age",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b17020.dat",
+      "sha256": "4d89909ea095229376bfa87a1c31e646fa7bb7797b5e501d65653655fb7cee8f",
+      "http_status": 200
+    },
+    {
+      "title": "ACS2025 B17001, Poverty Status in the Past12 Months by Sex by Age",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b17001.dat",
+      "sha256": "b7fa5700818ea97d979ca609f1a3a3ec16b05b45fc5235803e4abe7a0d9048b0",
+      "http_status": 200
+    },
+    {
+      "title": "ACS2025 B17002, Ratio of Income to Poverty Level in the Past12 Months",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b17002.dat",
+      "sha256": "65b52fbc824522f429500420a5ae427e2e5e25adc3b51dca2e3c82ceb8631224",
+      "http_status": 200
+    },
+    {
+      "title": "Poverty in States and Metropolitan Areas:2025, ACSBR-029",
+      "url": "https://www2.census.gov/library/publications/2026/demo/acsbr-029.pdf",
+      "sha256": "f22ec28c61c9970c2349a66c0eff485f5e5d52c367628b41171b50bd64777634",
+      "http_status": 200
+    }
+  ],
+  "poverty_universe": {
+    "definition": "People for whom poverty status is determined. Children are the under18 subset of that universe.",
+    "exclusions": "Unrelated children under15; people in institutional group quarters; college dormitory residents; people in military barracks.",
+    "source": "ACSBR-029 page6",
+    "income_basis": "Before-tax money income relative to family-specific thresholds; noncash benefits such as SNAP are excluded.",
+    "reference_period": "Annual ACS2025 interviews ask about income in the preceding12months; these are survey estimates, not monthly November2026 poverty counts."
+  },
+  "ldh_crossreference": {
+    "fixed_benchmark_below125": 1079536,
+    "poverty_estimate_year": "Not stated in supplied LDH table. July1,2020 header dates the population column and does not establish the poverty estimate vintage.",
+    "census2025_below125": 1019410,
+    "same_nominal_threshold": true,
+    "interpretation": "Separate benchmark comparison only. The two numbers are not a documented poverty time series. Do not interpret their difference as a measured poverty decline or as the number of eligible SNAP recipients.",
+    "do_not_compute_coverage_claim": "Monthly SNAP enrollment and ACS poverty population are not matched people or identical periods; a cross-source ratio is not a benefit takeup estimate."
+  },
+  "review_date": "2026-11-02",
+  "release_date": "2026-10-29",
+  "interpretation": "Annual survey estimates provide context. Monthly SNAP recipients and annual poverty populations are not matched individuals, so these data do not estimate SNAP takeup or a causal relationship."
+}

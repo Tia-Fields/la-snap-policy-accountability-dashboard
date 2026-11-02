@@ -1,299 +1,113 @@
-Louisiana SNAP Child Impact Dashboard
+# Louisiana SNAP Child Impact Dashboard
 
-An interactive accountability tool tracking the decline in child SNAP participation in Louisiana following H.R.1, with statewide participation data, procedural closure analysis, district-level participation data, and federal payment error rate context.
+An interactive policy research dashboard following children's SNAP participation and program accuracy in Louisiana during implementation of H.R. 1.
 
-Live dashboard: https://tia-fields.github.io/la-snap-policy-accountability-dashboard/
+**Policy Analysis & Research: Tia Fields, Safety Net Policy Analyst, Invest in Louisiana**
 
-Policy Analysis & Research: Tia Fields, Safety Net Policy Analyst, Invest in Louisiana
+[Live dashboard](https://tia-fields.github.io/la-snap-policy-accountability-dashboard/) · [Source and calculation ledger](SOURCES.md)
 
-What This Is
+## Narrative and reporting periods
 
-This dashboard documents a significant decline in Louisiana SNAP participation among children following the enactment of H.R.1 in July 2025.
+Children lead the page: original monthly participation, poverty context, and the latest published child comparison. Payment accuracy is the second major focus, followed by closure records, district data, policy options, and an illustrated timeline before methodology.
 
-Between July 2025 and June 2026, 82,064 Louisiana children were no longer receiving SNAP, a 22.6 percent decline in child participation. Children represented 45.1 percent of Louisiana's SNAP participants at the July 2025 baseline but accounted for 48.2 percent of the statewide decline.
+July 2025 remains the baseline. H.R. 1 was enacted July 4, 2025, and its provisions have different implementation dates. Timing alone does not establish causation. Content reviewed **November 2, 2026**; this date does not advance an observation month.
 
-The dashboard pairs that headline with the administrative machinery behind SNAP case closures: procedural closures, eligibility-related closures, and the federal payment error rate that determines Louisiana's exposure to the new federal cost-sharing framework.
+| Series | Reporting period |
+| :--- | :--- |
+| Original LDH child, adult, recipient and case series | Through June 2026 |
+| Published CBPP child comparison | September 2026 against July 2025 |
+| Original USDA all age monthly snapshot | July 2026, initial, subject to revision |
+| Census poverty context | 2025 ACS one year estimates |
+| LDH closures | Effective August 2025 through July 2026 |
+| Legislative districts | December 2025 benefit month |
+| Latest USDA certified PER and CAPER | Federal FY2025 |
 
-The dashboard does not claim that H.R.1 alone caused the observed decline. It documents the timing and scale of the change and presents administrative closure and payment-error data that provide important context for understanding the policy environment.
+## Children and poverty context
 
-It is a static HTML application with analytical inputs embedded in index.html and no backend or live data pipeline. Chart.js, Leaflet, Tailwind CSS, and Inter are loaded from external providers. The repository description's reference to an Airtable pipeline does not describe the current implementation.
+All twelve monthly child observations were checked against the supplied original LDH recipients by age report. Children are recipients under 18. Statewide, regional and parish counts reconcile; statewide totals agree with the separate total recipient report.
 
-Review of November 2, 2026
+| Finding | Value |
+| :--- | ---: |
+| July 2025 children | 363,165 |
+| June 2026 children | 281,101 |
+| Net decline from July to June | 82,064, or 22.6% |
+| Children's share of the total decline | 48.2% |
+| Children as a share of the July caseload | 45.1% |
+| Parishes with fewer children in June than July | 64 of 64 |
+| May to June child change | 1,032 more, or 0.4% |
 
-July 2025 remains the fixed baseline. H.R. 1 was enacted July 4, 2025; its provisions have different implementation dates. The content review date does not advance an observation cutoff.
+The monthly chart shows the November decline, December rebound, and modest June increase. These are differences between monthly counts, not counts of unique children who exited or returned.
 
-New Published Data
+[Exact monthly counts](data/child-participation-monthly.csv).
 
-The latest data section now appears before the historical LDH analysis, with two distinct published snapshots:
+The 2025 ACS estimates **259,925 Louisiana children below poverty**, out of 1,033,089 children for whom poverty status is determined. The calculated rate is **25.2%**, compared with **14.8%** nationally. The estimates were released October 29, 2026; counts reconcile across original Census tables B17020 and B17001.
 
-September 2026: CBPP's public tracker directly reports 67,391 fewer Louisiana children and 154,090 fewer total participants since July 2025. CBPP publishes each decline as 19 percent and children's share of the decline as 44 percent. Those are attributed secondary calculations, with the published whole percentage precision retained. They are not reconstructed September recipient counts or new original LDH chart observations. The tracker was updated October 23 using state data as of October 22.
+This replaces the former fixed denominator SNAP chart. An expandable note cross references the LDH all age benchmark below 125 percent of poverty, **1,079,536**, against the 2025 ACS estimate at that threshold, **1,019,410**. LDH's poverty estimate year is unspecified. The difference is not a measured poverty change. Annual poverty populations and monthly SNAP counts do not identify the same people, so no takeup percentage or causal correlation is calculated.
 
-July 2026: Original USDA tables report 613,661 Louisiana recipients, 309,714 households, and $115,648,323 in benefits. Relative to June in those same federal tables, recipients fell by 12,914, or 2.1 percent; households fell by 6,989, or 2.2 percent; benefits fell by $2,741,989, or 2.3 percent. The federal July 2025 to July 2026 recipient decline is 186,385, or 23.3 percent. The tables are dated October 9 and label the newest observations as preliminary or initial, subject to revision.
+[Poverty counts, definitions and original sources](data/child-poverty-context.json).
 
-The federal recipient series differs from LDH's published series. For example, USDA reports 800,046 recipients in July 2025 versus LDH's 805,633. The dashboard does not splice those sources or use federal totals to estimate children. Exact inputs and source labels are preserved in data/current-snapshot.json and SOURCES.md.
+## Latest published child comparison
 
-Original LDH Series
+CBPP reports **67,391 fewer Louisiana children receiving SNAP in September 2026 than in July 2025**, a **19% decline** at its published whole percentage precision. Its tracker was updated October 23 using child data as of October 22.
 
-Original LDH participation and renewal observations remain through June 2026. Closure observations remain through July 2026 effective dates, from reports dated July 2025 through June 2026. District data remain the December 2025 benefit month. USDA's latest listed certified payment error rate is FY2025.
+The paired comparison wheels follow the original child trend and poverty context. Both use July 2025. June is calculated from original LDH counts; September is explicitly attributed to CBPP. No September endpoint or original monthly LDH observation is reconstructed.
 
-The newer LDH statistics index returned HTTP 403 with Cloudflare error code 1010 in the renewed check. This automated access restriction prevented retrieval of the original newer tables; it does not establish that reports are unpublished. Original LDH reports for July 2026 onward are still needed before extending the monthly charts, and October publication availability remains undetermined. November 2 is the review date, not an observation month.
+Original USDA July 2026 all age data remain in an expandable methodology note: **613,661 persons**, **309,714 households**, and **$115,648,323 in benefits**. Federal observations differ from LDH and are kept separate. Exact comparisons and preliminary status remain in [current-snapshot.json](data/current-snapshot.json).
 
-The original total recipient and case series, June earned income household figures, closure categories, and USDA rates were independently rechecked. Child, renewal, and benefit observations retain their earlier source provenance where a current original report could not be retrieved. SOURCES.md records those distinctions and the reports still needed.
+## Payment accuracy and FY2028
 
-The update adds an illustrated timeline before Methodology, explicit comparison labels, a more precise closure caveat, direct source links, accessible chart descriptions, and a fallback that keeps district controls available if Chart.js fails to load. Existing colors, typography, logo, attribution, district observations, map geometry, navigation styling, and chart types are preserved.
+The general benefit cost share start is **October 1, 2027, the beginning of federal fiscal year 2028**, subject to statutory exceptions. States may elect FY2025 or FY2026 PER for that first year. Louisiana's FY2025 rate supports a 10 percent benefit share scenario, not a final FY2028 assessment.
 
-Historical LDH Findings Through June 2026
-Metric	Value	Meaning
-Net change in child participation	82,064 fewer	Decline from 363,165 children in July 2025 to 281,101 in June 2026
-Child participation decline	22.6%	Decline in child participation over the same period
-Children's share of total losses	48.2%	Children represented 45.1% of the baseline caseload
-Total participants lost	170,227	Statewide decline in SNAP participation over the analyzed period
-Procedural closure events	242,560	Recorded events in procedural categories, not unique households or people across months
-Procedural share of closures	75.3%	Share of reported closures classified as procedural
-Income-based closures	16,017	Closures classified under income-related eligibility reasons
-FY2025 payment error rate	8.14%	Louisiana's federally certified FY2025 SNAP payment error rate
-FY2024 payment error rate	6.62%	Louisiana's federally certified FY2024 rate
-FRAC reference exposure	$226.4M	Illustrative benefit share plus additional administrative costs; components have different statutory start years
+| Louisiana measure | FY2024 | FY2025 |
+| :--- | ---: | ---: |
+| Overpayment component | 5.14% | 6.84% |
+| Underpayment component | 1.48% | 1.30% |
+| Payment error rate, PER | 6.62% | 8.14% |
+| Case and procedural error rate, CAPER | 28.10% | 30.51% |
 
-Note: The statewide participant figures and closure totals are based on different reporting periods and should not be interpreted as a single matched cohort.
+PER measures erroneous benefit dollars in participating cases. Overpayments and underpayments are added. It is not a fraud rate or a percentage of households with an error.
 
-What the Dashboard Shows
-Child Impact
+CAPER reviews denials, terminations, suspensions, and required procedures. A notice error can count even when the eligibility decision was correct. It is not the share of closures coded procedural or the percentage of eligible households wrongly denied.
 
-The Child Impact section compares child SNAP participation at the July 2025 baseline with the June 2026 level.
+FY2025 covers October 2024 through September 2025. The closure series provides two months of FY2025 and ten months of FY2026, with no complete matched annual observations. The dashboard keeps these measures separate and does not calculate a correlation coefficient or repeat annual rates across months.
 
-The dashboard reports:
+FY2026 certified rates are the next checkpoint, normally due June 30, 2027 under federal rules, subject to the late state data exception. Future analysis should align closure effective months to federal fiscal years, use weighted annual shares, examine reinstatements, and track children's continued participation.
 
-363,165 children receiving SNAP in July 2025
-281,101 children receiving SNAP in June 2026
-82,064 fewer children
-22.6 percent decline
+[Annual accuracy inputs and monitoring definitions](data/payment-accuracy.json).
 
-Both participation endpoints are published agency figures. The loss and percentage decline are calculations from those endpoints; the baseline is not back-calculated from the percentage decline.
+## Supporting data and source limits
 
-Children represented approximately 45.1 percent of all SNAP participants at the July 2025 baseline and accounted for 48.2 percent of the total statewide participant decline through June 2026.
+Closure records retain **322,048 events**, including **242,560 procedural events, or 75.3%**. Events cover all ages and are not unique households or child counts. Detailed coding uncertainty, matching monthly category totals, and the sensitivity check remain in SOURCES.md. The three requested caution and review panels are removed from the presentation flow.
 
-The dashboard also presents economic context, including SNAP participation relative to a fixed 125-percent-of-poverty population benchmark and average monthly benefits per recipient.
+The standalone redetermination section is removed. Earlier observations remain in repository history and source documentation where relevant.
 
-What Closure Records Show
+The district explorer preserves all 105 House and 39 Senate districts, existing map geometry, search, sorting, filters, ranking and selection. December 2025 figures are total cases, participants and benefits. District child counts are not published in that dataset and are not estimated.
 
-The closure section separates procedural closures from eligibility-related closures.
+The newer original LDH index was inaccessible during this review. This does not establish that later reports are unpublished. The supplied age report resolves the prior historical child source gap through June; later original reports remain necessary before extending the monthly series. Full retrieval limits are documented in SOURCES.md.
 
-For the analyzed reporting period, the dashboard identifies:
+Published agency explanations use public linked statements. Private advocate correspondence is not a public source.
 
-322,048 reported closures
-242,560 procedural closures
-16,017 income-based closures
-55,412 other eligibility closures
-7,963 client-request closures
-96 sanction closures
+## Implementation and deployment
 
-Procedural closures account for 75.3 percent of the reported closure total.
+This is the existing static HTML application, with analytical inputs and geography embedded in index.html. The files in data/ provide downloadable inputs and source records, not an automatic feed. There is no current Airtable pipeline, backend, package manifest, custom deployment workflow, or repository agent instruction file in the inspected tree. The repository description's Airtable reference does not describe the implementation.
 
-The closure data should be interpreted carefully. A procedural closure indicates that a case closed under a procedural category; it does not establish that the household remained eligible at the moment of closure. The data therefore document the type of administrative closure rather than proving the eligibility status of every household that closed.
+The page preserves the brand palette, Inter typography, Invest in Louisiana logo, attribution, navigation style, cards and district explorer. Chart.js, Leaflet, Tailwind CSS and fonts use the existing external providers. The requested changes replace the endpoint child chart with the complete monthly trend and introduce the Census comparison and child comparison wheels.
 
-District Data
+For a local preview:
 
-The district section provides SNAP participation data for all 144 Louisiana legislative seats:
+    git clone https://github.com/Tia-Fields/la-snap-policy-accountability-dashboard.git
+    cd la-snap-policy-accountability-dashboard
+    python3 -m http.server 8000
 
-105 House districts
-39 Senate districts
+Open http://localhost:8000. Internet access is needed for the existing external libraries.
 
-The district dataset is a December 2025 snapshot and reports total SNAP participants, cases, and benefits by legislative district.
+Publish through the existing main branch of **Tia-Fields/la-snap-policy-accountability-dashboard**. Managed GitHub Pages deploys the root of main. Verify the successful Pages run and actual live files after pushing; a branch update alone does not prove publication.
 
-The state does not publish SNAP child participation at the legislative-district level. The dashboard therefore reports total participation only and does not fabricate district-level child counts.
+## Attribution and use
 
-Cost-Shift Pressure
+See [LICENSE](LICENSE) and [CITATION.cff](CITATION.cff). Reporting periods should accompany quoted findings. Original source links, calculations and limits are in [SOURCES.md](SOURCES.md).
 
-The dashboard tracks Louisiana's federally certified SNAP payment error rate over time.
-
-Louisiana's certified rate increased from:
-
-6.62 percent in FY2024
-to 8.14 percent in FY2025
-
-The FY2025 rate falls in the band associated with a 10 percent state share. For FY2028, states may elect FY2025 or FY2026. The FY2025 scenario does not settle Louisiana's final FY2028 assessment.
-
-The dashboard estimates potential state exposure using specified benefit-issuance and administrative-cost assumptions. These are scenario estimates, not forecasts of an exact future state payment.
-
-The FRAC reference estimate is approximately $226.4 million, consisting of:
-
-approximately $184.1 million in benefit cost exposure
-approximately $42.3 million in administrative cost exposure
-
-The administrative component is additional exposure, not the total state administrative share. Federal administrative reimbursement fell to 25 percent on October 1, 2026. The general benefit sharing start under enacted law is October 1, 2027, subject to statutory exceptions.
-
-The dashboard also provides sensitivity calculations using more recent issuance levels.
-
-Important Data-Quality Note on Closure Reports
-
-The closure analysis aggregates monthly LDH SNAP closure reports.
-
-The November 2025 and January 2026 reports concern closures effective December 2025 and February 2026, respectively. They have identical major category totals but different detailed reason codes. The discrepancy remains unresolved. Excluding the February effective month solely as a sensitivity check:
-
-the closure total falls from 322,048 to 294,405
-the procedural total becomes 220,112 and the share changes from 75.3 percent to approximately 74.8 percent
-
-This does not materially change the conclusion that procedural closures constitute the large majority of reported closures, but it does affect the absolute closure count.
-
-The dashboard retains the published rows. This sensitivity check does not establish that either report is a duplicate.
-
-A Note on Causation
-
-The dashboard documents an observed decline in SNAP participation following the enactment of H.R.1. It does not claim that the timing alone proves causation.
-
-The analysis does not use:
-
-a comparison state
-a counterfactual model
-a synthetic control
-a formal causal identification strategy
-a household-level causal analysis
-
-The purpose is instead to place the observed participation decline alongside administrative closure patterns, economic indicators, and the federal payment-error-rate framework so that policymakers and the public can evaluate the evidence together.
-
-Data Sources
-
-All figures are drawn from public records and are linked to their source in the dashboard's methodology section.
-
-Louisiana Department of Health
-
-Louisiana Department of Health SNAP Program Statistics, 2025–2026
-
-Source for statewide SNAP participation, caseload trends, closure reasons, benefit amounts, and Louisiana's payment error rate reporting.
-
-USDA Food and Nutrition Service
-
-USDA Food and Nutrition Service, SNAP Quality Control Payment Error Rates
-
-Source for the federally certified historical payment error rate series.
-
-The dashboard uses the federally certified Louisiana rates for FY2017–FY2025. FY2020 and FY2021 are not included in the historical series because national SNAP Quality Control measurement was suspended during the pandemic.
-
-Center on Budget and Policy Priorities
-
-Center on Budget and Policy Priorities
-
-Source for analysis of Louisiana's child SNAP participation, economic context, and the federal SNAP payment-error-rate cost-sharing framework.
-
-Methodology Notes
-Child Participation
-
-The July 2025 and June 2026 child participation endpoints are published agency figures:
-
-July 2025: 363,165
-June 2026: 281,101
-
-The dashboard calculates:
-
-363,165 − 281,101 = 82,064 children
-
-and:
-
-82,064 ÷ 363,165 = 22.6 percent
-
-The child loss figure is therefore an author calculation from two published endpoints, not a back-calculated baseline.
-
-Total Participation
-
-The statewide participation comparison uses the monthly LDH SNAP participation series. Three comparisons are labeled separately:
-
-July 2025 to June 2026: 170,227 fewer recipients, or a 21.1 percent decline from the fixed baseline.
-
-June 2025 to June 2026: 166,484 fewer recipients, or a 20.8 percent year over year decline.
-
-May to June 2026: 2,677 more recipients, or a 0.4 percent monthly increase.
-
-These are differences between monthly administrative counts, not a longitudinal count of unique people who left SNAP.
-
-Because the statewide participation series, child series, closure series, and district dataset cover different reporting periods, they should not be interpreted as a single matched administrative cohort.
-
-Closure Data
-
-Closure totals are calculated from monthly LDH closure reports covering the dashboard's analyzed reporting period.
-
-Closure categories are reported as provided by the agency. The dashboard does not reinterpret procedural closures as affirmative findings of eligibility or ineligibility.
-
-The unresolved matching major category totals for closures effective December 2025 and February 2026 are disclosed beside the closure chart and in the methodology. Report month and effective month are recorded separately.
-
-District Data
-
-District participation figures are not estimates. They are reported administrative participation data for December 2025.
-
-The state does not publish child participation by legislative district, so no district-level child figures are calculated or fabricated.
-
-Payment Error Rates
-
-Historical payment error rates are federally certified USDA figures.
-
-The FY2024 rate is 6.62 percent and the FY2025 rate is 8.14 percent.
-
-The dashboard distinguishes certified federal rates from any earlier state-reported or provisional rates.
-
-Cost Exposure
-
-The state-exposure figures are illustrative calculations based on the federal cost-sharing framework and stated benefit-issuance and administrative-cost assumptions.
-
-They should be understood as estimated exposure under specified assumptions, not as a prediction of Louisiana's exact future liability.
-
-Actual costs may vary based on future SNAP issuance, payment error rates, administrative expenditures, federal implementation rules, and changes in caseload or benefit levels.
-
-Running Locally
-
-No build step or backend is required. Internet access is needed for the existing external chart, map, style, and font dependencies.
-
-git clone https://github.com/Tia-Fields/la-snap-policy-accountability-dashboard.git
-cd la-snap-policy-accountability-dashboard
-open index.html
-
-
-Or serve it for a local preview that matches GitHub Pages behavior:
-
-python3 -m http.server 8000
-
-
-Then visit:
-
-http://localhost:8000
-
-Deploying with GitHub Pages
-
-Publish changes to the existing main branch in Tia-Fields/la-snap-policy-accountability-dashboard.
-
-The November 2 inspection found no AGENTS.md, package manifest, custom Actions workflow, or data pipeline in the tracked tree. GitHub reports a successful managed "pages build and deployment" workflow from main. The live HTML matched commit 533461a405d1f4e3ab71926122a9f2b253ce16ad before this update. Preserve this deployment process.
-
-In the repository, go to:
-
-Settings → Pages
-
-Under Source, select:
-
-Deploy from a branch → main → root folder
-
-Save. The site publishes at the GitHub Pages URL after deployment.
-
-Tech
-Single-file HTML
-No backend
-Tailwind CSS via CDN
-Chart.js via CDN
-Inter typeface
-All analytical data embedded inline in the page; monthly recipient inputs generate the poverty coverage series and monthly closure categories generate the closure chart totals
-No database or external API required for dashboard operation
-
-The self-contained architecture allows the dashboard to be independently inspected, hosted, audited, and forked.
-
-License and Use
-
-The data presented here are public-record data sourced from LDH, USDA FNS, and CBPP. This dashboard is a policy research and public accountability tool.
-
-See LICENSE for the code license and CITATION.cff for how to cite the analysis.
-
-If you reference or build on this work, attribution to Tia Fields, Safety Net Policy Analyst, Invest in Louisiana, is appreciated.
-
-Contact
-
-Tia Fields
+**Tia Fields**
 Safety Net Policy Analyst
 Invest in Louisiana
 Tia@investlouisiana.org
