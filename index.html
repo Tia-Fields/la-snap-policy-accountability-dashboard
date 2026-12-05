@@ -133,7 +133,7 @@
             <div class="mb-4 inline-flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-accent-orange animate-pulse" aria-hidden="true"></span><span class="text-[11px] font-black uppercase tracking-widest text-accent-mint">Child Nutrition Accountability Monitor</span></div>
             <h2 id="hero-title" class="text-3xl font-black md:text-5xl tracking-tight mb-3 leading-tight uppercase">Fewer Louisiana Children Are Receiving SNAP</h2>
             <p class="text-base md:text-lg text-white/90 leading-snug font-medium mb-4">Louisiana's original monthly records show 82,064 fewer children receiving SNAP in June 2026 than in July 2025. The decline reached every parish. This dashboard follows children's participation, the conditions facing their families, and whether the state is improving payment accuracy while protecting access.</p>
-            <p class="text-sm text-white/80 font-medium mb-4">The latest published child comparison, through September 2026, appears below with its source and reporting period.</p>
+            <p class="text-sm text-white/80 font-medium mb-4">CBPP’s October 2026 child comparison and Louisiana’s benefit totals through September 2026 are available below.</p>
             <div class="h-px w-24 bg-accent-mint/50 mb-4"></div>
             <p class="text-sm text-accent-mint font-bold uppercase tracking-widest">Policy Analysis &amp; Research: <strong>Tia Fields</strong>, Safety Net Policy Analyst | Invest in Louisiana</p>
           </div>
@@ -148,9 +148,9 @@
 
     <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6" aria-label="Principal reporting periods">
       <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Original LDH Child Series</p><p class="text-sm font-black text-brand-900 mt-1">Through June 2026</p></div>
-      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">CBPP Child Comparison</p><p class="text-sm font-black text-brand-900 mt-1">September 2026</p></div>
+      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">CBPP Child Comparison</p><p class="text-sm font-black text-brand-900 mt-1">October 2026</p></div>
       <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">USDA Accuracy Rates</p><p class="text-sm font-black text-brand-900 mt-1">FY2025 Certified</p></div>
-      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Website Review</p><p class="text-sm font-black text-brand-900 mt-1"><time datetime="2026-11-02">November 2, 2026</time></p></div>
+      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Website Review</p><p class="text-sm font-black text-brand-900 mt-1"><time datetime="2026-12-05">December 5, 2026</time></p></div>
     </section>
     <p class="text-xs text-slate-600 leading-relaxed font-medium mb-8">July 2025 remains the baseline. H.R. 1 was enacted July 4, 2025; its provisions have different implementation dates. Reporting cutoffs describe the observations available here. The website review date does not add a new month of data, and timing alone does not establish causation.</p>
     <p id="chartLoadNotice" hidden role="status" class="rounded-xl border border-amber-200 bg-amber-50 p-4 mb-6 text-sm">Charts could not load. The findings, accessible data tables, and source links remain available.</p>
@@ -196,14 +196,14 @@
 
     <section id="latest-data" class="glass-card rounded-3xl p-6 md:p-10 mb-8" aria-labelledby="latest-data-title">
       <p class="text-[10px] font-black uppercase tracking-[0.22em] text-accent-burnt mb-2">The latest published child comparison</p>
-      <h2 id="latest-data-title" class="text-2xl md:text-3xl font-black text-brand-900 tracking-tight mb-3">September Still Shows Fewer Children Receiving SNAP</h2>
-      <p class="text-sm text-slate-600 leading-relaxed font-medium max-w-4xl mb-6">CBPP reports <strong>67,391 fewer Louisiana children</strong> receiving SNAP in September 2026 than in July 2025, a <strong>19 percent decline</strong> as published. This is a smaller reported decline than the June comparison, while participation remained below the July baseline.</p>
+      <h2 id="latest-data-title" class="text-2xl md:text-3xl font-black text-brand-900 tracking-tight mb-3">Fewer Louisiana Children Received SNAP in October</h2>
+      <p class="text-sm text-slate-600 leading-relaxed font-medium max-w-4xl mb-6">CBPP reports that <strong>82,959 fewer Louisiana children</strong> received SNAP in October 2026 than in July 2025, a <strong>23 percent decline</strong>. Children accounted for 45 percent of the overall decline of 184,696 participants.</p>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-center"><h3 class="text-sm font-black text-brand-900">June 2026 &middot; Original LDH</h3><div class="comparison-wheel mx-auto my-3"><canvas id="juneChildComparisonChart" role="img" aria-label="Child participation was 22.6 percent below the July 2025 baseline in June 2026."></canvas><div class="wheel-label" aria-hidden="true"><strong>22.6%</strong><span>decline</span></div></div><p class="font-black text-brand-900">82,064 fewer children</p><p class="text-xs text-slate-500 mt-1">Calculated from original monthly counts</p></div>
-        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-center"><h3 class="text-sm font-black text-brand-900">September 2026 &middot; CBPP</h3><div class="comparison-wheel mx-auto my-3"><canvas id="septemberChildComparisonChart" role="img" aria-label="CBPP reports child participation was 19 percent below July 2025 in September 2026, rounded to a whole percent."></canvas><div class="wheel-label" aria-hidden="true"><strong>19%</strong><span>decline</span></div></div><p class="font-black text-brand-900">67,391 fewer children</p><p class="text-xs text-slate-500 mt-1">Published comparison; percentage rounded by CBPP</p></div>
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-center"><h3 class="text-sm font-black text-brand-900">October 2026 &middot; CBPP</h3><div class="comparison-wheel mx-auto my-3"><canvas id="latestChildComparisonChart" role="img" aria-label="CBPP reports that child participation in October 2026 was 23 percent below July 2025, rounded to a whole percent."></canvas><div class="wheel-label" aria-hidden="true"><strong>23%</strong><span>decline</span></div></div><p class="font-black text-brand-900">82,959 fewer children</p><p class="text-xs text-slate-500 mt-1">Published comparison; percentage rounded by CBPP</p></div>
       </div>
-      <p class="text-xs text-slate-600 leading-relaxed mt-4">Both wheels compare with July 2025. The colored arc shows the percentage decline, not the share of eligible children without SNAP. The September comparison remains separately attributed to CBPP; it is not added as an independently verified LDH monthly observation.</p>
-      <p class="text-xs text-slate-500 leading-relaxed mt-3"><a href="https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-harmful-2025" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Source: CBPP SNAP Tracker</a>, updated October 23, 2026, using child participation data as of October 22. No September endpoint is reconstructed from the published change.</p>
+      <p class="text-xs text-slate-600 leading-relaxed mt-4">Each colored arc shows how far child participation fell from July 2025. The June figure uses the original LDH counts. The October figure comes from CBPP’s published comparison, rounded to a whole percent.</p>
+      <p class="text-xs text-slate-500 leading-relaxed mt-3"><a href="https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-republican-megabill" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">CBPP SNAP Tracker</a>. CBPP published the October comparison on November 24, 2026.</p>
     </section>
 
     <!-- Payment accuracy is the second major monitoring focus. -->
@@ -237,10 +237,10 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-4">
         <div class="bg-slate-50 border border-slate-200 rounded-xl p-4"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Federal FY2025 FRAC Reference</p><p class="text-xl font-black text-brand-900 mt-1">$184.1M</p><p class="text-xs text-slate-600 mt-1">10% of FRAC's $1.8408B federal FY2025 issuance reference; benefit component only.</p></div>
         <div class="bg-slate-50 border border-slate-200 rounded-xl p-4"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Louisiana SFY 2025 to 2026 Scenario</p><p class="text-xl font-black text-brand-900 mt-1">$162.2M</p><p class="text-xs text-slate-600 mt-1">Illustrative 10% benefit share using LDH's $1.6223B state fiscal year issuance total.</p></div>
-        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">June 2026 Annualized Scenario</p><p class="text-xl font-black text-brand-900 mt-1">$142.1M</p><p class="text-xs text-slate-600 mt-1">Illustrative annualized 10% benefit share using June 2026 issuance of $118.4M per month.</p></div>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">First Quarter Annualized Scenario</p><p class="text-xl font-black text-brand-900 mt-1">$141.3M</p><p class="text-xs text-slate-600 mt-1">If each quarter matched July through September 2026, a 10% state benefit share would be $141.3 million for the year.</p></div>
       </div>
       <div class="mt-4 rounded-xl border border-slate-200 bg-white p-4">
-        <p class="text-xs text-slate-700 font-medium leading-relaxed"><strong>Fiscal year definitions matter:</strong> LDH reports $1.8669 billion in SNAP benefits issued in Louisiana state fiscal year 2024 to 2025 and $1.6223 billion in state fiscal year 2025 to 2026, a decline of about $244.6 million or 13.1 percent. Those state fiscal year totals are analytically useful but are distinct from the federal FY2025 issuance base used in FRAC's cost-shift estimate.</p>
+        <p class="text-xs text-slate-700 font-medium leading-relaxed"><strong>Louisiana issued $353,140,445 in the first quarter of state fiscal year 2027.</strong> LDH reports $115,072,304 in July, $116,670,847 in August, and $121,397,294 in September 2026. The same three months in 2025 totaled $441,754,340. Issuance fell $88,613,895, or 20.1 percent. LDH excludes reinstated and reissued benefits. <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Ben_FY.pdf#page=1" class="text-brand-700 underline" target="_blank" rel="noopener">LDH statewide benefits table, page 1</a>.</p>
       </div>
 
       </div></details>
@@ -357,7 +357,7 @@
         <div class="bg-brand-50 border border-brand-100 rounded-2xl p-5">
           <div class="text-[11px] font-black uppercase tracking-widest text-brand-700 mb-3">For Partners</div>
           <h3 class="text-base font-black text-brand-900 mb-2">Keep the Child Impact Measurable</h3>
-          <p class="text-sm text-slate-600 leading-relaxed font-medium">Use the published child participation series, closure records, and district totals to ask specific implementation questions, track future updates, and distinguish observed outcomes from causal claims. Track the original monthly child series and the separately attributed September comparison. Pair access measures with both payment and closure accuracy.</p>
+          <p class="text-sm text-slate-600 leading-relaxed font-medium">Use the published child participation series, closure records, and district totals to ask specific implementation questions, track future updates, and distinguish observed outcomes from causal claims. Track the original monthly child series and the October comparison published by CBPP. Pair access measures with both payment and closure accuracy.</p>
         </div>
       </div>
     </section>
@@ -425,10 +425,10 @@
         <li class="timeline-event">
           <span class="timeline-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v17h17M8 7v9M13 10v6M18 12v4"/></svg></span>
           <article class="timeline-card rounded-2xl border border-brand-100 bg-brand-50 p-5">
-            <p class="text-[11px] font-black uppercase tracking-widest text-brand-700"><time datetime="2026-09">September 2026</time> · Published child comparison</p>
-            <h3 class="text-lg font-black text-brand-900 mt-1 mb-2">Children remain below the July baseline</h3>
-            <p class="text-sm text-slate-700 leading-relaxed">CBPP reports 67,391 fewer Louisiana children receiving SNAP than in July 2025, a rounded 19 percent decline. The September comparison is separately attributed; the original LDH monthly child series verified here ends in June.</p>
-            <a href="https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-harmful-2025" class="inline-block mt-3 text-xs font-bold text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">CBPP tracker, updated October 23, 2026</a>
+            <p class="text-[11px] font-black uppercase tracking-widest text-brand-700"><time datetime="2026-09">September 2026</time> · State benefit issuance</p>
+            <h3 class="text-lg font-black text-brand-900 mt-1 mb-2">First quarter issuance falls 20.1 percent</h3>
+            <p class="text-sm text-slate-700 leading-relaxed">Louisiana issued $353.1 million in SNAP benefits from July through September 2026, compared with $441.8 million in the same months of 2025.</p>
+            <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Ben_FY.pdf#page=1" class="inline-block mt-3 text-xs font-bold text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">LDH statewide benefits table, page 1</a>
           </article>
         </li>
         <li class="timeline-event">
@@ -450,7 +450,7 @@
         <h3 class="text-sm font-black text-brand-900 mb-2">Scheduled future requirement · October 1, 2027</h3>
         <p class="text-sm text-slate-700 leading-relaxed">Under enacted law, the general start of benefit cost sharing is federal fiscal year 2028, subject to statutory exceptions. This is a scheduled policy date, not an observed outcome. <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Public Law 119 21, section 10105.</a></p>
       </div>
-      <p class="text-xs text-slate-500 leading-relaxed mt-4">Website reviewed November 2, 2026. Original child observations end June 2026; the separate CBPP comparison covers September 2026. These reporting dates remain distinct from the review date and scheduled future milestones.</p>
+      <p class="text-xs text-slate-500 leading-relaxed mt-4">Website reviewed December 5, 2026. LDH child counts run through June, LDH benefit issuance through September, and CBPP’s child comparison through October 2026.</p>
     </section>
 
     <!-- Methodology Section -->
@@ -461,13 +461,13 @@
             <p class="text-[11px] font-black text-slate-500 uppercase tracking-widest">Audit Trail</p>
             <h3 class="text-xl font-black text-brand-900 mt-1">Methodology, Limitations, and Data Lineage</h3>
           </div>
-          <p class="text-xs text-slate-500 font-semibold">Content reviewed <time datetime="2026-11-02">November 2, 2026</time></p>
+          <p class="text-xs text-slate-500 font-semibold">Content reviewed <time datetime="2026-12-05">December 5, 2026</time></p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-xs leading-relaxed text-slate-600 font-medium">
           <div class="space-y-4">
             <p><strong class="text-slate-800">Child participation:</strong> Twelve statewide monthly counts and all 64 parish rows come from LDH's original recipients by age report. Children are under 18. July 2025 to June 2026 is an eleven month baseline comparison, not a year over year change. The 82,064 decline is the difference between two caseload counts, not a count of unique children who exited during the period. The statewide series includes the agency's Other category, with 176 children in July and 128 in June.</p>
-            <p><strong class="text-slate-800">September comparison:</strong> CBPP publishes 67,391 fewer children, a rounded 19 percent decline, from July 2025 to September 2026. Its tracker was updated October 23 using child data as of October 22. This attributed comparison remains separate from the independently checked LDH monthly series. Original later child tables have not been verified here; no September endpoint is inferred.</p>
+            <p><strong class="text-slate-800">October child comparison.</strong> CBPP’s November 24 release reports a decline of 82,959 Louisiana children between July 2025 and October 2026. CBPP rounds the change to 23 percent. Original LDH monthly child counts have been verified through June 2026.</p>
             <p><strong class="text-slate-800">Poverty context:</strong> Census 2025 ACS tables B17020 and B17001 agree on 259,925 Louisiana children below poverty out of a poverty universe of 1,033,089, and 10,484,141 out of 70,656,634 nationally. Rates are calculated from these estimates. The LDH fixed all age benchmark below 125 percent of poverty is 1,079,536; its poverty estimate year is unspecified. Census B17002 gives 1,019,410 for 2025 at that threshold. These benchmarks do not form a poverty trend or measure SNAP takeup. An aggregate child margin of error has not been independently verified.</p>
             <p><strong class="text-slate-800">Closure records:</strong> Report months July 2025 through June 2026 correspond to effective months August 2025 through July 2026. Counts are events across all ages, not unique households or child counts. Category definitions, unmatched detail, and the sensitivity check for matching monthly totals remain in the <a href="https://github.com/Tia-Fields/la-snap-policy-accountability-dashboard/blob/main/SOURCES.md#closure-records-and-quality-control" class="text-brand-700 underline" target="_blank" rel="noopener">source ledger</a>. No duplicate report or eligibility finding is assumed.</p>
           </div>
@@ -478,7 +478,7 @@
             <p><strong class="text-slate-800">Interpretation:</strong> This dashboard describes observed outcomes during federal and state implementation. It does not estimate the causal effect of H.R. 1, an administrative transfer, or a technology problem. Agency explanations use public linked sources. The detailed source ledger preserves verification limits and earlier observations without treating a review date as a new reporting month.</p>
           </div>
         </div>
-        <details class="mt-6 rounded-xl border border-slate-200 bg-white p-4"><summary class="cursor-pointer text-sm font-bold text-brand-900">Supporting federal snapshot: July 2026, all ages</summary><div class="text-xs text-slate-600 leading-relaxed space-y-3 mt-3"><p>Original USDA tables report <strong>613,661 persons</strong>, <strong>309,714 households</strong>, and <strong>$115,648,323 in benefits</strong> in July 2026. Data are as of October 9; July is initial and June preliminary, subject to revision. Federal figures may include disaster assistance.</p><p>Within the federal series, June to July changes were 12,914 fewer persons (2.1 percent), 6,989 fewer households (2.2 percent), and $2,741,989 less in benefits (2.3 percent). July 2026 was 186,385 persons below July 2025, a 23.3 percent year over year decline. USDA and LDH counts differ; federal observations are not appended to the LDH series or used to estimate children.</p><p>Original USDA tables: <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-10.pdf" class="text-brand-700 underline" target="_blank" rel="noopener">persons</a>, <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-10.pdf" class="text-brand-700 underline" target="_blank" rel="noopener">households</a>, and <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-10.pdf" class="text-brand-700 underline" target="_blank" rel="noopener">benefits</a>.</p></div></details>
+        <details class="mt-6 rounded-xl border border-slate-200 bg-white p-4"><summary class="cursor-pointer text-sm font-bold text-brand-900">USDA participation and benefits, August 2026, all ages</summary><div class="text-xs text-slate-600 leading-relaxed space-y-3 mt-3"><p>USDA reports <strong>616,299 participants</strong>, <strong>309,488 households</strong>, and <strong>$119,414,859 in benefits</strong> for Louisiana in August 2026. Compared with July, participants rose by 2,638 (0.4%), households fell by 226 (0.1%), and benefits rose by $3,766,536 (3.3%).</p><p>USDA’s November 13 tables label July preliminary and August initial. Both can be revised. USDA issuance exceeds LDH issuance by $576,019 in July and $2,744,012 in August. LDH excludes reinstated and reissued benefits. USDA may include disaster assistance. The reason for the gaps remains unresolved.</p><p>Original USDA tables: <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-11.pdf" class="text-brand-700 underline" target="_blank" rel="noopener">persons</a>, <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-11.pdf" class="text-brand-700 underline" target="_blank" rel="noopener">households</a>, and <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-11.pdf" class="text-brand-700 underline" target="_blank" rel="noopener">benefits</a>.</p></div></details>
 
         <div class="mt-8 pt-6 border-t border-slate-300">
           <h4 class="text-sm font-black text-brand-900 mb-4">Source Hierarchy</h4>
@@ -498,7 +498,7 @@
                 <li><a href="https://ldh.la.gov/page/snap-quality-control" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Louisiana Department of Health: SNAP Quality Control</a></li>
                 <li><a href="https://www.fns.usda.gov/snap/qc/per" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">USDA Food and Nutrition Service: SNAP Quality Control Payment Error Rates</a></li>
                 <li><a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-per.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Original USDA FY2025 certified rate table</a></li>
-                <li>Original USDA July 2026 tables: <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-10.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">persons</a>, <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-10.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">households</a>, and <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-10.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">benefits</a>. Data as of October 9, 2026; July initial, June preliminary.</li>
+                <li>USDA August 2026 tables: <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-11.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">persons</a>, <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-11.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">households</a>, and <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-11.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">benefits</a>. Data as of November 13, 2026. August is initial and July is preliminary.</li>
               </ul>
             </div>
             <div class="bg-white border border-slate-200 rounded-xl p-4">
@@ -511,7 +511,7 @@
             <div class="bg-white border border-slate-200 rounded-xl p-4">
               <p class="font-black text-brand-900 uppercase tracking-wider mb-2">Secondary Analysis</p>
               <ul class="space-y-2 text-slate-600">
-                <li><a href="https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-harmful-2025" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Center on Budget and Policy Priorities: SNAP Tracker</a>. Published Louisiana comparison through September 2026; tracker updated October 23, with child data as of October 22. Changes and whole percentages are attributed to CBPP.</li>
+                <li><a href="https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-republican-megabill" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Center on Budget and Policy Priorities: SNAP Tracker</a>. Louisiana comparison through October 2026. CBPP published the child data and rounded percentages on November 24.</li>
                 <li><a href="https://frac.org/hr-1/state-cost-share" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Food Research &amp; Action Center: H.R. 1 State Cost Sharing</a></li>
                 <li><a href="https://frac.org/wp-content/uploads/SNAP-Cost-Shift-Table.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">FRAC: State SNAP Cost Shift Table</a></li>
               </ul>
@@ -541,7 +541,7 @@
         </div>
         <div>
           <h5 class="text-white font-black uppercase tracking-widest text-[10px] mb-2">Policy Research Support</h5>
-          <p class="text-slate-300 text-sm font-medium">Invest in Louisiana | 2026 SNAP Child Impact Monitor · Content reviewed November 2, 2026</p>
+          <p class="text-slate-300 text-sm font-medium">Invest in Louisiana | 2026 SNAP Child Impact Monitor · Content reviewed December 5, 2026</p>
         </div>
       </div>
       <div class="flex flex-col md:flex-row gap-6 md:gap-12 text-[10px] font-black uppercase tracking-widest text-slate-400">
@@ -1153,7 +1153,7 @@
       });
       [
         { id: 'juneChildComparisonChart', value: 22.6, label: 'June 2026: 22.6% decline from July 2025' },
-        { id: 'septemberChildComparisonChart', value: 19, label: 'September 2026: 19% decline as published by CBPP' }
+        { id: 'latestChildComparisonChart', value: 23, label: 'October 2026: 23% decline as published by CBPP' }
       ].forEach(item => {
         new Chart(document.getElementById(item.id).getContext('2d'), {
           type: 'doughnut',

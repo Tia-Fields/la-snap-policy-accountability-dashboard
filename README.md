@@ -10,13 +10,14 @@ An interactive policy research dashboard following children's SNAP participation
 
 Children lead the page: original monthly participation, poverty context, and the latest published child comparison. Payment accuracy is the second major focus, followed by closure records, district data, policy options, and an illustrated timeline before methodology.
 
-July 2025 remains the baseline. H.R. 1 was enacted July 4, 2025, and its provisions have different implementation dates. Timing alone does not establish causation. Content reviewed **November 2, 2026**; this date does not advance an observation month.
+July 2025 remains the baseline. H.R. 1 was enacted July 4, 2025, and its provisions have different implementation dates. Timing alone does not establish causation. The latest source review was **December 5, 2026**. Reporting periods vary by source.
 
 | Series | Reporting period |
 | :--- | :--- |
 | Original LDH child, adult, recipient and case series | Through June 2026 |
-| Published CBPP child comparison | September 2026 against July 2025 |
-| Original USDA all age monthly snapshot | July 2026, initial, subject to revision |
+| LDH statewide benefit issuance | Through September 2026, the first quarter of state FY2027 |
+| Published CBPP child comparison | October 2026 against July 2025 |
+| USDA all age monthly snapshot | August 2026, initial and subject to revision |
 | Census poverty context | 2025 ACS one year estimates |
 | LDH closures | Effective August 2025 through July 2026 |
 | Legislative districts | December 2025 benefit month |
@@ -48,11 +49,17 @@ This replaces the former fixed denominator SNAP chart. An expandable note cross 
 
 ## Latest published child comparison
 
-CBPP reports **67,391 fewer Louisiana children receiving SNAP in September 2026 than in July 2025**, a **19% decline** at its published whole percentage precision. Its tracker was updated October 23 using child data as of October 22.
+CBPP reports **82,959 fewer Louisiana children receiving SNAP in October 2026 than in July 2025**, a **23% decline**. It reports 184,696 fewer participants overall, also a 23% decline. Children accounted for 45% of the decrease. CBPP published these figures on November 24, 2026 and reports percentages rounded to whole numbers. [CBPP tracker, Louisiana row](https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-republican-megabill).
 
-The paired comparison wheels follow the original child trend and poverty context. Both use July 2025. June is calculated from original LDH counts; September is explicitly attributed to CBPP. No September endpoint or original monthly LDH observation is reconstructed.
+The two child comparisons use July 2025 as their baseline. The June 2026 comparison uses the original LDH monthly counts. The October 2026 comparison uses the change published by CBPP.
 
-Original USDA July 2026 all age data remain in an expandable methodology note: **613,661 persons**, **309,714 households**, and **$115,648,323 in benefits**. Federal observations differ from LDH and are kept separate. Exact comparisons and preliminary status remain in [current-snapshot.json](data/current-snapshot.json).
+The supporting USDA snapshot records **616,299 people**, **309,488 households** and **$119,414,859 in benefits** in August 2026. All three July figures are numerically unchanged in the November release. USDA labels July preliminary and August initial. [Release records and source links](data/current-snapshot.json).
+
+## Louisiana benefit issuance
+
+LDH reported $115,072,304 issued in July 2026, $116,670,847 in August and $121,397,294 in September. The three months total **$353,140,445**, or **$88,613,895 less** than July through September 2025, a **20.1% decline**. LDH excludes reinstated and reissued benefits. The December review used the indexed statewide table on page 1 of the agency report. [LDH monthly issuance by state fiscal year](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Ben_FY.pdf#page=1).
+
+At that quarterly pace, a 10% state share of one year's benefits would be approximately **$141.3 million**. The scenario assumes four quarters with the same issuance. [Calculation and source limits](SOURCES.md#review-of-december-5-2026).
 
 ## Payment accuracy and FY2028
 
@@ -83,7 +90,7 @@ The standalone redetermination section is removed. Earlier observations remain i
 
 The district explorer preserves all 105 House and 39 Senate districts, existing map geometry, search, sorting, filters, ranking and selection. December 2025 figures are total cases, participants and benefits. District child counts are not published in that dataset and are not estimated.
 
-The newer original LDH index was inaccessible during this review. This does not establish that later reports are unpublished. The supplied age report resolves the prior historical child source gap through June; later original reports remain necessary before extending the monthly series. Full retrieval limits are documented in SOURCES.md.
+The December review recovered LDH benefit issuance through September from the indexed statewide report. The last verified LDH age table covers June, and the last verified closure report covers closures effective in July. Current source coverage and access limits are documented in [SOURCES.md](SOURCES.md#review-of-december-5-2026).
 
 Published agency explanations use public linked statements. Private advocate correspondence is not a public source.
 

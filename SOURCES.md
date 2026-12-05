@@ -2,6 +2,43 @@
 
 This document identifies the source, calculation method, and limitations of the figures presented in the Louisiana SNAP Child Impact Dashboard. Its purpose is to make the analysis auditable. A reader, policymaker, researcher, or journalist should be able to distinguish between figures published directly by government agencies, figures calculated from published data, and estimates or contextual analysis produced by outside organizations.
 
+## Review of December 5, 2026
+
+### Louisiana statewide benefit issuance
+
+The Louisiana Department of Health (LDH) reports benefits issued by state fiscal year in dollars. Page 1 gives amounts for the two fiscal years side by side. July through September 2026 are the first three months of Louisiana state FY2027. The October row in the retrieved FY2027 column is blank. [LDH statewide issuance table, page 1](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Ben_FY.pdf#page=1).
+
+| Month | State FY2026, calendar 2025 | State FY2027, calendar 2026 | Change in issuance |
+| :--- | ---: | ---: | ---: |
+| July | $148,695,359 | $115,072,304 | $33,623,055 less |
+| August | $148,179,826 | $116,670,847 | $31,508,979 less |
+| September | $144,879,155 | $121,397,294 | $23,481,861 less |
+| First quarter, calculated | $441,754,340 | $353,140,445 | $88,613,895 less |
+
+The six monthly dollar amounts were verified in the indexed text of the original LDH table on December 5. A direct PDF download returned HTTP 403. The three comparison months were also checked against the indexed FY2026 edition. The agency publication date and revision status could not be established. The LDH series excludes reinstated and reissued benefits. [FY2027 report](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Ben_FY.pdf#page=1) · [FY2026 report](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Ben_FY.pdf#page=1).
+
+Summing the three months in each column gives a decline of $88,613,895 divided by $441,754,340, or 20.1%. The annualized 10% benefit share scenario multiplies $353,140,445 by four quarters and then by 0.10, yielding $141,256,178. This illustration assumes first quarter issuance repeats throughout the year. It covers benefits only. Actual future issuance and the applicable cost share determine any state obligation.
+
+### Louisiana observations in the USDA release
+
+USDA updated its state tables on November 19, 2026, using data as of November 13. July moved from initial to preliminary with the same Louisiana values as the October release. August is the new observation. Both months are subject to revision, and USDA says the figures may include disaster assistance. [USDA monthly release index](https://fns-prod.azureedge.us/pd/supplemental-nutrition-assistance-program-snap).
+
+| Louisiana measure | July 2026, preliminary | August 2026, initial | July to August change |
+| :--- | ---: | ---: | :--- |
+| People receiving SNAP, all ages | 613,661 | 616,299 | 2,638 more (0.4%) |
+| Participating households | 309,714 | 309,488 | 226 fewer (0.1%) |
+| Benefits issued | $115,648,323 | $119,414,859 | $3,766,536 more (3.3%) |
+
+Counts and dollars come from the Louisiana row of each original USDA table. Percentages use July as the denominator and are rounded to one decimal place. [USDA persons](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-11.pdf) · [USDA households](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-11.pdf) · [USDA benefits](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-11.pdf).
+
+USDA issuance exceeds LDH issuance by $576,019 for July and $2,744,012 for August. The two agencies describe different inclusions and revision practices. The portion of each difference attributable to those practices remains unknown.
+
+### October child participation comparison and original state reporting periods
+
+CBPP's November 24 tracker compares October 2026 with July 2025. Its Louisiana row reports 82,959 fewer children (23%) and 184,696 fewer participants overall (23%). Children represented 45% of the decrease. CBPP gives November 24 as the source data date and rounds percentages to whole numbers. The published comparison supplies changes from baseline. The October child endpoint has not been independently verified in an original LDH age table. [CBPP state agency comparison, Louisiana row](https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-republican-megabill).
+
+Original LDH child, adult, total recipient and case records in the dashboard run through June 2026. The latest verified LDH closure report covers closures effective July 2026. The December check did not recover later original age or closure tables. The earlier September CBPP comparison and July USDA release are documented in the November review below. [Current inputs and source status](data/current-snapshot.json) · [LDH FY2027 statistics index](https://ldh.la.gov/page/program-statistics-2026-2027).
+
 ## Review of November 2, 2026
 
 The fixed baseline remains July 2025, the month in which H.R. 1 was enacted on July 4. Implementation dates differ by provision. The content review date is separate from every observation cutoff.
@@ -404,7 +441,7 @@ The historical CBPP analysis of July 21, 2026 reported that, through June 2026, 
 
 CBPP identifies these figures as calculations using state agency child participation data.
 
-The dashboard calculates the Louisiana child decline more precisely as **22.6 percent** from the retained July 2025 and June 2026 endpoints. This historical comparison is not CBPP's current September 2026 snapshot; see the November 2 review ledger above.
+The dashboard calculates the Louisiana child decline more precisely as **22.6 percent** from the retained July 2025 and June 2026 endpoints. The December 5 review documents CBPP's updated comparison through October 2026. The November 2 review retains the previous comparison through September 2026.
 
 ### Historical Snapshot Note
 
@@ -538,7 +575,7 @@ For that reason, dashboard citations should identify the **reporting period or b
 
 Where a newer government source supersedes a preliminary estimate or earlier reporting period, the dashboard uses the newer figure and preserves earlier figures only when needed to document historical snapshots.
 
-**Current analytical period for statewide participation:** July 2025 through June 2026.
+**Original LDH participation records** cover July 2025 through June 2026.
 
 **Current closure analysis period:** closures effective August 2025 through July 2026.
 
@@ -546,6 +583,8 @@ Where a newer government source supersedes a preliminary estimate or earlier rep
 
 **Census poverty context:** 2025 ACS one year estimates, released October 29, 2026.
 
-**Separately attributed newer participation snapshots:** CBPP September 2026 changes and USDA July 2026 preliminary totals. Neither extends the verified LDH monthly child series.
+**Newer participation releases** include CBPP's comparison through October 2026 and USDA's initial statewide totals for August 2026.
 
-**Content review date:** November 2, 2026. A review date is not a new observation month.
+**LDH statewide benefit issuance** extends through September 2026, the end of the first quarter of Louisiana state FY2027.
+
+**Latest source review** was December 5, 2026. Each series has its own reporting period.
