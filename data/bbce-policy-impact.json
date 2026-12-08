@@ -1,0 +1,43 @@
+{
+  "dashboard_updated_at": "2026-12-08T15:45:03-06:00",
+  "policy_status": "proposed",
+  "proposal_published": "2026-11-10",
+  "comment_deadline": "2026-12-10",
+  "historical_estimate": {
+    "period": "Federal FY2023",
+    "geography": "Louisiana",
+    "population": "Individuals living in SNAP households helped by BBCE higher income thresholds",
+    "people": 39000,
+    "people_in_households_with_children": 25000,
+    "people_in_households_with_older_or_disabled_members": null,
+    "source": "https://www.cbpp.org/research/food-assistance/snaps-broad-based-categorical-eligibility-supports-working-families-and-0",
+    "analysis_updated": "2026-03-17",
+    "basis": "CBPP analysis of federal FY2023 SNAP Quality Control records",
+    "exclusions": [
+      "Asset rule impacts not included",
+      "Not a forecast of FY2026 or FY2029 losses",
+      "25,000 counts all ages in households with children, not children exclusively"
+    ]
+  },
+  "usda_national_projection": {
+    "people": 6300000,
+    "households": 3200000,
+    "percent_of_people": 17.6,
+    "percent_of_households": 16.9,
+    "full_effect_year": "Federal FY2029",
+    "source": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22936.htm"
+  },
+  "louisiana_current_rules": {
+    "bbce_gross_income_fpl_percent": 200,
+    "ordinary_gross_income_fpl_percent": 130,
+    "resources_other_households_usd": 3000,
+    "resources_households_with_elderly_or_disabled_usd": 4750,
+    "effective_date": "2026-10-01",
+    "sources": [
+      "https://public.powerdms.com/LADCFS/documents/399187",
+      "https://public.powerdms.com/LADCFS/documents/398860"
+    ]
+  },
+  "state_specific_2026_loss_projection": null,
+  "reason_not_estimated": "Requires current Louisiana household-level income, countable resources, categorical eligibility status, exclusions, and implementation timing. FY2023 income-only estimates and national rates cannot substitute."
+}
