@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-05",
+  "review_date": "2026-12-07",
   "baseline_month": "2025-07",
   "implementation": "Public snapshot inputs transcribed into index.html; this file is a provenance record, not an automatic data feed.",
   "cbpp_published_comparison": {
@@ -128,6 +128,17 @@
       "visible matching closure totals panel"
     ],
     "closure_uncertainty_location": "SOURCES.md#closure-records-and-quality-control"
+  },
+  "parish_child_release": {
+    "review_date": "2026-12-07",
+    "first_benefit_month": "2025-07",
+    "last_benefit_month": "2026-06",
+    "age_definition": "Recipients under age 18",
+    "geographies": "64 Louisiana parishes plus a separate unassigned Other category",
+    "parish_months": 768,
+    "monthly_csv": "data/parish-participation-monthly.csv",
+    "geojson": "data/parish-child-participation.geojson",
+    "archived_original": "data/ldh-snap-recipients-by-age-sfy2026.pdf"
   },
   "original_ldh_child_source": {
     "source_url": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Age.pdf",

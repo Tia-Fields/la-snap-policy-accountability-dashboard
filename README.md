@@ -10,7 +10,7 @@ An interactive policy research dashboard following children's SNAP participation
 
 Children lead the page: original monthly participation, poverty context, and the latest published child comparison. Payment accuracy is the second major focus, followed by closure records, district data, policy options, and an illustrated timeline before methodology.
 
-July 2025 remains the baseline. H.R. 1 was enacted July 4, 2025, and its provisions have different implementation dates. Timing alone does not establish causation. The latest source review was **December 5, 2026**. Reporting periods vary by source.
+July 2025 remains the baseline. H.R. 1 was enacted July 4, 2025, and its provisions have different implementation dates. Timing alone does not establish causation. The latest review of parish participation was **December 7, 2026**. Reporting periods vary by source.
 
 | Series | Reporting period |
 | :--- | :--- |
@@ -39,7 +39,15 @@ All twelve monthly child observations were checked against the supplied original
 
 The monthly chart shows the November decline, December rebound, and modest June increase. These are differences between monthly counts, not counts of unique children who exited or returned.
 
-[Exact monthly counts](data/child-participation-monthly.csv).
+[Statewide monthly counts](data/child-participation-monthly.csv).
+
+### Parish map and printable district briefs
+
+The [parish explorer](https://tia-fields.github.io/la-snap-policy-accountability-dashboard/#parish-explorer) displays the 64 parishes across twelve benefit months. Choose an endpoint to compare with July 2025, switch between number and percentage change, and select a parish for its monthly counts and exact LDH source pages. The [companion ArcGIS map](https://tia-fields.github.io/la-snap-policy-accountability-dashboard/parish-arcgis.html) shares the same reviewed geographic data. The application help link leads to the state directory with current provider listings.
+
+The district explorer provides a printable brief for each House and Senate district. December 2025 district figures cover all ages. Each overlapping parish has a separate row for its whole parish child count.
+
+[Parish monthly counts](data/parish-participation-monthly.csv) · [GIS data](data/parish-child-participation.geojson) · [Archived LDH age report](data/ldh-snap-recipients-by-age-sfy2026.pdf) · [Parish methods and boundaries](SOURCES.md#parish-participation-review-of-december-7-2026)
 
 The 2025 ACS estimates **259,925 Louisiana children below poverty**, out of 1,033,089 children for whom poverty status is determined. The calculated rate is **25.2%**, compared with **14.8%** nationally. The estimates were released October 29, 2026; counts reconcile across original Census tables B17020 and B17001.
 

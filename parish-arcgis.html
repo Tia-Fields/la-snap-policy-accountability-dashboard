@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ArcGIS parish map | Louisiana SNAP Child Impact Dashboard</title>
+  <link rel="stylesheet" href="https://js.arcgis.com/4.34/esri/themes/light/main.css">
+  <style>
+    :root { color-scheme:light; --ink:#18342b; --green:#005236; --line:#d9e5df; }
+    * { box-sizing:border-box }
+    body { margin:0; font:16px/1.5 system-ui,sans-serif; color:var(--ink); background:#f6f8f6 }
+    main { max-width:1180px; margin:auto; padding:1.25rem clamp(1rem,3vw,3rem) 2.5rem }
+    a { color:var(--green); text-decoration-thickness:1px; text-underline-offset:3px }
+    a:focus-visible, button:focus-visible, select:focus-visible { outline:3px solid #de7a25; outline-offset:2px }
+    header { margin:1.3rem 0 1.2rem }
+    h1 { color:var(--green); font-size:clamp(1.8rem,4vw,3rem); letter-spacing:-.04em; line-height:1.09; margin:.25rem 0 .65rem }
+    h2 { font-size:1.15rem; line-height:1.2; margin:0 0 .8rem }
+    p { margin:.35rem 0 }
+    .layout { display:grid; grid-template-columns:minmax(0,2.1fr) minmax(240px,1fr); border:1px solid var(--line); background:white; border-radius:14px; overflow:hidden }
+    .map-column { min-width:0; position:relative; background:#f1f5f3 }
+    #map { width:100%; height:clamp(410px,66vh,680px); }
+    #map.fallback { height:0 }
+    #status { font-size:.88rem; padding:.65rem .9rem; margin:0; background:#eff6f1; border-bottom:1px solid var(--line) }
+    #status:empty { display:none }
+    .esri-view .esri-view-surface:focus:after { outline:2px solid #13775a; outline-offset:-2px }
+    aside { padding:1.2rem; border-left:1px solid var(--line) }
+    label { display:block; font-weight:700 }
+    select,button { font:inherit; color:var(--ink); border:1px solid #aebeb4; background:white; padding:.45rem .6rem; border-radius:5px }
+    select { width:100%; margin:.4rem 0 .7rem }
+    button { cursor:pointer }
+    button:disabled { display:none }
+    dl { margin:.3rem 0 1.2rem }
+    dl div { display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid var(--line); padding:.45rem 0; gap:1rem }
+    dt { font-size:.9rem }
+    dd { margin:0; font-weight:650; font-variant-numeric:tabular-nums }
+    .legend { list-style:none; margin:.25rem 0 1rem; padding:0 }
+    .legend li { display:flex; align-items:center; gap:.5rem; font-size:.9rem; margin:.25rem 0 }
+    .swatch { width:1.4rem; height:.75rem; display:inline-block; border:1px solid #767e76 }
+    .links { display:flex; flex-wrap:wrap; gap:.35rem 1.2rem; margin:.8rem 0 .45rem }
+    footer { font-size:.88rem; color:#43594f }
+    @media (max-width:720px) {
+      .layout { grid-template-columns:1fr }
+      aside { border-left:0; border-top:1px solid var(--line) }
+      #map { height:52vh; min-height:320px }
+      #map.fallback { min-height:0 }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <nav><a href="./#parish-explorer">Back to the dashboard parish explorer</a></nav>
+  <header>
+    <img src="IIL-Logo-Secondary-FullColor-SM.png" width="132" style="height:auto;margin-bottom:.5rem" alt="Invest in Louisiana">
+    <h1>Change in child SNAP participation by parish</h1>
+    <p>July 2025 to June 2026 · ArcGIS map</p>
+  </header>
+  <div class="layout">
+    <div class="map-column">
+      <p id="status" role="status">Loading the parish map…</p>
+      <div id="map" aria-label="Map of Louisiana parishes colored by percentage decline in child SNAP participation"></div>
+    </div>
+    <aside>
+      <label for="parish">Find a parish</label>
+      <select id="parish" disabled><option value="">Choose a parish</option></select>
+      <div id="details" aria-live="polite"><p>Select a parish to see both monthly counts and the change.</p></div>
+      <h2>Decline in child participation</h2>
+      <ul class="legend" id="legend"></ul>
+      <button type="button" id="reset" disabled>View all parishes</button>
+    </aside>
+  </div>
+  <footer>
+    <div class="links">
+      <a href="data/parish-child-participation.geojson" download>Download the map data (GeoJSON)</a>
+      <a href="data/parish-participation-monthly.csv" download>Download monthly counts (CSV)</a>
+      <a href="data/ldh-snap-recipients-by-age-sfy2026.pdf">LDH recipients by age (PDF)</a>
+      <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html">Census parish boundaries</a>
+    </div>
+    <p>Counts are children under age 18 receiving SNAP in each month. The percent change uses each parish’s July 2025 count. LDH’s records without an assigned parish contribute to the statewide total.</p>
+  </footer>
+  <noscript><p>Enable JavaScript to use the map or download the GeoJSON for all 64 parishes.</p></noscript>
+</main>
+<script>
+  const dataUrl = new URL('data/parish-child-participation.geojson', document.baseURI).href;
+  const status = document.getElementById('status');
+  const select = document.getElementById('parish');
+  const reset = document.getElementById('reset');
+  const details = document.getElementById('details');
+  const bounds = [
+    {max:15,color:'#e3f1e9',label:'Under 15%'},
+    {max:20,color:'#b1d9c6',label:'15% to under 20%'},
+    {max:25,color:'#73b99c',label:'20% to under 25%'},
+    {max:30,color:'#348967',label:'25% to under 30%'},
+    {max:100,color:'#005236',label:'30% or more'}
+  ];
+  const records = new Map();
+  const fmt = new Intl.NumberFormat('en-US');
+  let mapActions;
+  const legend = document.getElementById('legend');
+  for (const {color,label} of bounds) {
+    const item = document.createElement('li');
+    const swatch = document.createElement('span');
+    swatch.className = 'swatch';
+    swatch.style.backgroundColor = color;
+    item.append(swatch,document.createTextNode(label));
+    legend.append(item);
+  }
+  function showParish(name) {
+    const p = records.get(name);
+    select.value = name || '';
+    details.replaceChildren();
+    if (!p) {
+      const prompt = document.createElement('p');
+      prompt.textContent = 'Select a parish to see both monthly counts and the change.';
+      details.append(prompt);
+      return;
+    }
+    const table = document.createElement('dl');
+    for (const [label,value] of [
+      ['July 2025',fmt.format(p.children_2025_07)],
+      ['June 2026',fmt.format(p.children_2026_06)],
+      ['Change in children',fmt.format(p.change_children)],
+      ['Percent change',p.change_percent.toFixed(1)+'%']
+    ]) {
+      const row = document.createElement('div');
+      const dt = document.createElement('dt'), dd = document.createElement('dd');
+      dt.textContent = label;
+      dd.textContent = value;
+      row.append(dt,dd); table.append(row);
+    }
+    details.append(table);
+  }
+  select.addEventListener('change', () => {
+    showParish(select.value);
+    if (mapActions) mapActions.focus(select.value);
+  });
+  reset.addEventListener('click', () => {
+    showParish('');
+    if (mapActions) mapActions.focus('');
+  });
+  const dataReady = fetch(dataUrl).then(async response => {
+    if (!response.ok) throw new Error('Parish data could not load.');
+    const data = await response.json();
+    if (data.features?.length !== 64) throw new Error('Incomplete parish data.');
+    for (const feature of data.features) records.set(feature.properties.parish,feature.properties);
+    for (const name of [...records.keys()].sort()) select.add(new Option(name,name));
+    select.disabled = false;
+  });
+  const sdkReady = new Promise((resolve,reject) => {
+    const script = document.createElement('script');
+    script.src = 'https://js.arcgis.com/4.34/';
+    script.onload = resolve;
+    script.onerror = () => reject(new Error('ArcGIS could not load.'));
+    document.head.append(script);
+  });
+  const loadTimer = setTimeout(() => {
+    if (!mapActions) status.textContent = 'The map is still loading. You can also use the parish selector or download the data below.';
+  }, 12000);
+  async function start() {
+    await Promise.all([dataReady,sdkReady]);
+    const [EsriMap,MapView,GeoJSONLayer,reactiveUtils] = await $arcgis.import([
+      '@arcgis/core/Map.js','@arcgis/core/views/MapView.js','@arcgis/core/layers/GeoJSONLayer.js','@arcgis/core/core/reactiveUtils.js'
+    ]);
+    const layer = new GeoJSONLayer({
+      url:dataUrl, title:'Change in child SNAP participation', geometryType:'polygon', outFields:['*'], popupEnabled:false,
+      renderer:{type:'class-breaks', field:'change_percent',
+        classBreakInfos:bounds.map((b,i) => ({
+          minValue:-b.max, maxValue:i===0 ? 0 : -bounds[i-1].max,label:b.label,
+          symbol:{type:'simple-fill', color:b.color, outline:{color:'#52675c', width:0.65}}
+        })).reverse()}
+    });
+    await layer.load();
+    const view = new MapView({
+      container:'map', map:new EsriMap({layers:[layer]}),
+      spatialReference:layer.fullExtent.spatialReference, extent:layer.fullExtent.expand(1.08),
+      background:{color:'#f1f5f3'}, constraints:{rotationEnabled:false,snapToZoom:false}, popupEnabled:false
+    });
+    await view.when();
+    const lv = await view.whenLayerView(layer);
+    const {features} = await layer.queryFeatures({where:'1=1',outFields:['parish'],returnGeometry:true});
+    if (features.length!==64) throw new Error('Map layer is incomplete.');
+    const byName = new Map(features.map(f=>[f.attributes.parish,f]));
+    let highlighted;
+    function highlight(name) {
+      highlighted?.remove();
+      highlighted = byName.has(name) ? lv.highlight(byName.get(name)) : null;
+    }
+    function goTo(extent) {
+      view.goTo(extent,{animate:false}).catch(err => { if(err.name!=='AbortError') console.warn(err); });
+    }
+    mapActions = {focus(name) {
+      highlight(name);
+      const f = byName.get(name);
+      goTo(f ? f.geometry.extent.expand(1.6) : layer.fullExtent.expand(1.08));
+    }};
+    view.on('click',async event => {
+      const hits = await view.hitTest(event,{include:[layer]});
+      const hit = hits.results.find(r=>r.type==='graphic' && r.graphic.layer===layer);
+      if (!hit) return;
+      const name=hit.graphic.attributes.parish;
+      showParish(name); highlight(name);
+    });
+    reset.disabled=false;
+    if (select.value) mapActions.focus(select.value);
+    await reactiveUtils.whenOnce(() => !view.updating);
+    status.textContent='';
+  }
+  start().catch(error => {
+    console.warn('ArcGIS parish view:',error);
+    document.getElementById('map').classList.add('fallback');
+    status.textContent='The ArcGIS map could not load. Use the parish selector or download the map data below.';
+    dataReady.catch(() => { status.textContent='The parish dataset could not load. Open the LDH source or return to the dashboard.'; });
+  }).finally(() => clearTimeout(loadTimer));
+</script>
+</body>
+</html>

@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Invest in Louisiana | SNAP Child Impact Dashboard</title>
+  <script defer src="district-brief.js"></script>
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
@@ -87,6 +88,8 @@
       .animate-pulse { animation: none !important; }
     }
   </style>
+  <link rel="stylesheet" href="parish-explorer.css">
+  <script defer src="parish-explorer.js"></script>
 </head>
 
 <body class="antialiased flex flex-col min-h-screen">
@@ -150,7 +153,7 @@
       <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Original LDH Child Series</p><p class="text-sm font-black text-brand-900 mt-1">Through June 2026</p></div>
       <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">CBPP Child Comparison</p><p class="text-sm font-black text-brand-900 mt-1">October 2026</p></div>
       <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">USDA Accuracy Rates</p><p class="text-sm font-black text-brand-900 mt-1">FY2025 Certified</p></div>
-      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Website Review</p><p class="text-sm font-black text-brand-900 mt-1"><time datetime="2026-12-05">December 5, 2026</time></p></div>
+      <div class="freshness-card"><p class="text-[11px] font-black uppercase tracking-widest text-slate-500">Website Review</p><p class="text-sm font-black text-brand-900 mt-1"><time datetime="2026-12-07">December 7, 2026</time></p></div>
     </section>
     <p class="text-xs text-slate-600 leading-relaxed font-medium mb-8">July 2025 remains the baseline. H.R. 1 was enacted July 4, 2025; its provisions have different implementation dates. Reporting cutoffs describe the observations available here. The website review date does not add a new month of data, and timing alone does not establish causation.</p>
     <p id="chartLoadNotice" hidden role="status" class="rounded-xl border border-amber-200 bg-amber-50 p-4 mb-6 text-sm">Charts could not load. The findings, accessible data tables, and source links remain available.</p>
@@ -183,6 +186,45 @@
 <tr class="border-t border-slate-200"><th scope="row" class="p-2 text-left font-medium">June 2026</th><td class="p-2">281,101</td><td class="p-2">354,305</td><td class="p-2">635,406</td><td class="p-2">2</td></tr></tbody></table></div></details>
       </div>
       <p class="text-xs text-slate-500 leading-relaxed mt-4"><a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Age.pdf" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Source: LDH recipients by children and adults</a>. Differences and percentages are author calculations. <a href="data/child-participation-monthly.csv" class="text-brand-700 underline decoration-brand-300" download>Download monthly counts</a>.</p>
+      <div id="parish-explorer" class="parish-explorer" aria-labelledby="parish-heading">
+        <h3 id="parish-heading" class="text-2xl font-black text-brand-900">Explore child participation by parish</h3>
+        <p class="text-sm text-slate-600 mt-2">Compare children under 18 receiving SNAP with July 2025. Choose a parish for its monthly counts.</p>
+        <p id="parish-loading" role="status">Loading parish data…</p>
+        <div id="parish-interactive" hidden>
+          <div class="parish-controls">
+            <label>Comparison month<select id="parish-month"></select></label>
+            <label>Shade the map by<select id="parish-metric"><option value="percent">Percentage change</option><option value="count">Change in number of children</option></select></label>
+            <label>Parish<select id="parish-select"></select></label>
+          </div>
+          <div class="parish-grid">
+            <div class="parish-map-panel">
+              <div id="parish-map" aria-label="Louisiana parish map of child SNAP participation"></div>
+              <p id="parish-map-summary" class="parish-caption"></p>
+              <div id="parish-legend" aria-label="Map legend"></div>
+            </div>
+            <div class="parish-profile">
+              <h4 id="parish-name"></h4>
+              <p id="parish-stats" aria-live="polite"></p>
+              <div id="parish-trend" aria-hidden="true"></div>
+              <div id="parish-trend-dates" aria-hidden="true"></div>
+              <details><summary>Monthly counts and source pages</summary><table><caption class="sr-only" id="parish-month-caption"></caption><thead><tr><th scope="col">Benefit month</th><th scope="col">Children</th><th scope="col">Source page</th></tr></thead><tbody id="parish-history"></tbody></table></details>
+              <a id="parish-share" href="#parish-explorer">Link to this parish view</a>
+            </div>
+          </div>
+          <details class="parish-rankings"><summary>Compare all 64 parishes</summary>
+            <label>Find a parish<input id="parish-search" type="search" autocomplete="off" placeholder="Parish name"></label>
+            <div class="parish-table-scroll"><table><caption id="parish-table-caption"></caption><thead><tr><th scope="col">Parish</th><th scope="col">July 2025</th><th scope="col" id="parish-end-header"></th><th scope="col">Change</th><th scope="col">% change</th></tr></thead><tbody id="parish-ranking-body"></tbody></table></div>
+          </details>
+        </div>
+        <div class="parish-links">
+          <a href="parish-arcgis.html">Open the ArcGIS map</a>
+          <a href="data/parish-participation-monthly.csv" download>Download monthly counts</a>
+          <a href="data/parish-child-participation.geojson" download>Download GIS layer</a>
+          <a href="data/ldh-snap-recipients-by-age-sfy2026.pdf">Read the verified LDH report</a>
+        </div>
+        <p class="parish-caption">Monthly counts measure participation. A change between months cannot identify which children entered or left SNAP. LDH includes records with no assigned parish in the statewide total. The CSV lists them under “Other.” Boundaries from the U.S. Census Bureau.</p>
+        <p class="parish-help"><strong>Find SNAP application help.</strong> Use the <a href="https://ldh.la.gov/directory/snap-community-partners">LDH community partner directory</a> to search by region and service. Gold partners can complete an application with a family. Silver partners offer a computer and staff who can answer questions.</p>
+      </div>
     </section>
 
     <section id="poverty" class="glass-card rounded-3xl p-6 md:p-10 mb-8" aria-labelledby="poverty-title">
@@ -450,7 +492,7 @@
         <h3 class="text-sm font-black text-brand-900 mb-2">Scheduled future requirement · October 1, 2027</h3>
         <p class="text-sm text-slate-700 leading-relaxed">Under enacted law, the general start of benefit cost sharing is federal fiscal year 2028, subject to statutory exceptions. This is a scheduled policy date, not an observed outcome. <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm" class="text-brand-700 underline decoration-brand-300" target="_blank" rel="noopener">Public Law 119 21, section 10105.</a></p>
       </div>
-      <p class="text-xs text-slate-500 leading-relaxed mt-4">Website reviewed December 5, 2026. LDH child counts run through June, LDH benefit issuance through September, and CBPP’s child comparison through October 2026.</p>
+      <p class="text-xs text-slate-500 leading-relaxed mt-4">Website reviewed December 7, 2026. LDH child counts run through June, LDH benefit issuance through September, and CBPP’s child comparison through October 2026.</p>
     </section>
 
     <!-- Methodology Section -->
@@ -461,7 +503,7 @@
             <p class="text-[11px] font-black text-slate-500 uppercase tracking-widest">Audit Trail</p>
             <h3 class="text-xl font-black text-brand-900 mt-1">Methodology, Limitations, and Data Lineage</h3>
           </div>
-          <p class="text-xs text-slate-500 font-semibold">Content reviewed <time datetime="2026-12-05">December 5, 2026</time></p>
+          <p class="text-xs text-slate-500 font-semibold">Content reviewed <time datetime="2026-12-07">December 7, 2026</time></p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-xs leading-relaxed text-slate-600 font-medium">
@@ -541,7 +583,7 @@
         </div>
         <div>
           <h5 class="text-white font-black uppercase tracking-widest text-[10px] mb-2">Policy Research Support</h5>
-          <p class="text-slate-300 text-sm font-medium">Invest in Louisiana | 2026 SNAP Child Impact Monitor · Content reviewed December 5, 2026</p>
+          <p class="text-slate-300 text-sm font-medium">Invest in Louisiana | 2026 SNAP Child Impact Monitor · Content reviewed December 7, 2026</p>
         </div>
       </div>
       <div class="flex flex-col md:flex-row gap-6 md:gap-12 text-[10px] font-black uppercase tracking-widest text-slate-400">
@@ -935,7 +977,9 @@
           <div class="bg-white/10 rounded-xl p-3"><p class="text-[11px] uppercase tracking-widest text-white/60 font-black">Recipients</p><p class="text-lg font-black">${formatNumber(row.members)}</p></div>
         </div>
         <div class="bg-white/10 rounded-xl p-3"><p class="text-[11px] uppercase tracking-widest text-white/60 font-black">Monthly Benefit Activity</p><p class="text-2xl font-black text-accent-mint">${formatCurrency(row.total)}</p></div>
+        <button type="button" class="rounded-lg border border-white/60 px-3 py-2 text-sm font-bold text-white" data-district-brief>View printable district brief</button>
       `;
+      panel.querySelector('[data-district-brief]').addEventListener('click', () => window.showSnapDistrictBrief(row));
     }
 
     function selectDistrictById(ch, d) {

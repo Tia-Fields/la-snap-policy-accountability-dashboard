@@ -1,0 +1,35 @@
+.parish-explorer { margin-top: 1.6rem; padding-top: 1.5rem; border-top: 1px solid #d9e9e6; color: #1a1a1a; }
+.parish-explorer [hidden] { display: none !important; }
+.parish-explorer a, .parish-explorer summary, .parish-rankings button { color: #005236; font-weight: 700; }
+.parish-explorer a, .parish-rankings button { text-decoration: underline; text-underline-offset: 2px; }
+.parish-controls, .parish-links { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem 1rem; margin: 1.1rem 0; }
+.parish-explorer label { display: grid; gap: .3rem; color: #334155; font-size: .78rem; font-weight: 700; }
+.parish-explorer select, .parish-explorer input { background: white; color: #002e25; border: 1px solid #a8bcb6; border-radius: .5rem; padding: .5rem; min-height: 2.5rem; font: inherit; }
+.parish-explorer :focus-visible { outline: 3px solid #bb4f07; outline-offset: 2px; }
+.parish-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+.parish-map-panel, .parish-profile { padding: 1rem; border: 1px solid #d9e9e6; border-radius: 1rem; background: #f8fafc; }
+#parish-map { isolation: isolate; height: clamp(265px, 42vw, 375px); background: #edf4f2; border-radius: .65rem; }
+.parish-caption, #parish-trend-dates, #parish-legend { font-size: .75rem; line-height: 1.5; color: #475569; }
+.parish-caption { margin-top: .65rem; }
+#parish-legend { display: flex; flex-wrap: wrap; gap: .3rem .75rem; margin-top: .4rem; }
+#parish-legend span { display: inline-flex; align-items: center; gap: .25rem; }
+#parish-legend i { width: .8rem; height: .8rem; border: 1px solid #677972; border-radius: 2px; }
+.parish-profile h4 { font-weight: 850; color: #002e25; font-size: 1.15rem; }
+#parish-stats { margin: .4rem 0 .9rem; line-height: 1.5; font-size: .875rem; }
+#parish-trend { display: grid; grid-template-columns: repeat(12, 1fr); align-items: end; gap: 3px; height: 68px; border-bottom: 1px solid #79948d; }
+#parish-trend span { background: #6bc4a6; }
+#parish-trend span.active { background: #005236; }
+#parish-trend-dates { display: flex; justify-content: space-between; margin-top: .2rem; }
+.parish-explorer details { margin: .8rem 0; }
+.parish-explorer summary { cursor: pointer; font-size: .85rem; }
+.parish-explorer table { width: 100%; border-collapse: collapse; color: #334155; font-size: .77rem; font-variant-numeric: tabular-nums; }
+.parish-explorer caption { text-align: left; padding: .5rem 0; color: #475569; }
+.parish-explorer th, .parish-explorer td { padding: .36rem .45rem; border-bottom: 1px solid #dde7e4; text-align: right; }
+.parish-explorer th:first-child, .parish-explorer td:first-child { text-align: left; }
+.parish-explorer tbody th { position: static; background: transparent; }
+.parish-table-scroll { overflow: auto; max-height: 23rem; }
+.parish-rankings input { max-width: 22rem; }
+.parish-rankings button { text-align: left; }
+.parish-links, #parish-share, .parish-help, #parish-loading { font-size: .82rem; }
+.parish-help { margin-top: .8rem; line-height: 1.5; }
+@media (max-width: 760px) { .parish-grid { grid-template-columns: 1fr; } .parish-controls label { flex: 1 1 11rem; min-width: 0; } .parish-controls select { width: 100%; } }

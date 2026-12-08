@@ -2,6 +2,20 @@
 
 This document identifies the source, calculation method, and limitations of the figures presented in the Louisiana SNAP Child Impact Dashboard. Its purpose is to make the analysis auditable. A reader, policymaker, researcher, or journalist should be able to distinguish between figures published directly by government agencies, figures calculated from published data, and estimates or contextual analysis produced by outside organizations.
 
+## Parish participation review of December 7, 2026
+
+LDH's *SNAP Recipients by Children and Adults* covers the July 2025 through June 2026 benefit months on 24 pages. The original PDF was recovered from the research archive and its SHA256 matched the hash previously recorded in this ledger: `bf9f5977bfe878007f1f997dab96b0e79e2256541302797996396d657ec87e41`. This release publishes the underlying parish counts within the existing reporting period. [Agency report](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Age.pdf) · [Verified copy](data/ldh-snap-recipients-by-age-sfy2026.pdf)
+
+The [monthly CSV](data/parish-participation-monthly.csv) contains a record for each benefit month and parish, plus a separate Other record each month for LDH's unassigned and virtual categories. Children are recipients under 18. Each row identifies the printed PDF page. All 768 parish rows passed the check that children plus adults equals total recipients. All 108 monthly regional totals, twelve unassigned subtotals, and twelve statewide age and recipient totals reconcile. In June the 64 parishes account for 280,973 children, with another 128 in Other, giving the published statewide total of 281,101. The parish GEOID is blank for Other. No counts were redistributed.
+
+The [geographic file](data/parish-child-participation.geojson) contains one feature per parish. The monthly child and source page fields are keyed by benefit month. Change in children equals the endpoint count minus July 2025, and percent change uses the July count as denominator. The main map can compare any subsequent month in the report against that baseline. The ArcGIS companion uses the July and June endpoints. Monthly snapshots do not follow individual children. Sources in the statewide closure and payment accuracy panels retain their original geographic coverage.
+
+Boundaries are from the U.S. Census Bureau, 2025 county cartographic boundaries at 1:500,000. Selected Louisiana county equivalents using state FIPS 22, converted to WGS84, and joined five digit Census GEOIDs to the LDH parish names. Normalized De Soto, La Salle and St. John the Baptist. The layer contains all 64 unique polygons or multipolygons. The Census layer is intended for thematic display. [Census publication](https://www.census.gov/geographies/mapping-files/2025/geo/carto-boundary-file.html) · [Original source archive](https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_500k.zip)
+
+District briefs use the Legislature's district and parish reports for the plans in effect for the December 2025 observation. The [district to parish lookup](data/district-parishes.json) identifies the intersecting parishes for each of 105 House districts and 39 Senate districts. Original report pages list 180 House and 141 Senate relationships. Each district's reported parish population rows sum to its published district population. The brief displays official LDH district SNAP figures alongside whole parish child counts. The 2026 precinct changes to Senate districts 33, 34 and 35 postdate these district observations. [House plan](https://redist.legis.la.gov/2023_07/2023HOUSE) · [Senate plan](https://redist.legis.la.gov/2023_07/2023SENATE) · [Act 955 of 2026](https://redist.legis.la.gov/2026_Files/2026SenateAct955)
+
+The application assistance link uses the [LDH SNAP community partner directory](https://ldh.la.gov/directory/snap-community-partners) and [service definitions](https://ldh.la.gov/page/snap-community-partners). A complete agency location file with verified coordinates and service levels was unavailable for this release.
+
 ## Review of December 5, 2026
 
 ### Louisiana statewide benefit issuance
