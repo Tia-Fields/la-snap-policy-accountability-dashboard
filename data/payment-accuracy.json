@@ -1,5 +1,11 @@
 {
   "reviewed_on": "2026-11-02",
+  "latest_certified_rate_review": {
+    "updated_at": "2026-12-08T08:03:34-06:00",
+    "federal_fiscal_year": 2025,
+    "measure_period": "October 2024 through September 2025",
+    "result": "The latest certified annual Louisiana rates are still 8.14 percent for payment errors and 30.51 percent for negative case actions and required procedures. This review confirmed the existing values."
+  },
   "rows": [
     {
       "federal_fiscal_year": 2023,

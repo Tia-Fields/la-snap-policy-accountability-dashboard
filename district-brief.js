@@ -153,6 +153,12 @@
     parishes.append(contextTitle, status);
     const sources = tag('footer', undefined, 'db-foot');
     sources.append(tag('p','Tia Fields, Safety Net Policy Analyst • Invest in Louisiana'));
+    const revision = tag('p');
+    const time = tag('time', 'December 8, 2026 at 8:03 a.m. CST');
+    time.dateTime = '2026-12-08T08:03:34-06:00';
+    revision.append('Brief updated ', time, '. ');
+    revision.append(link('Statewide child counts through October 2026', './#children'));
+    sources.append(revision);
     sourceLine(sources, 'LDH district report, February 2, 2026 • Source notes', ledgerUrl + '#ldh-tina-bi-geocoded-snap-cases-by-legislative-district');
     panel.replaceChildren(header,tag('h3','District participation in December 2025'),stats,parishes,sources);
     document.body.classList.add('district-brief-open');

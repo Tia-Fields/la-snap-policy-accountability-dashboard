@@ -1,9 +1,11 @@
 {
-  "review_date": "2026-12-07",
+  "review_date": "2026-12-08",
+  "dashboard_updated_at": "2026-12-08T08:03:34-06:00",
+  "time_zone": "America/Chicago",
   "baseline_month": "2025-07",
-  "implementation": "Public snapshot inputs transcribed into index.html; this file is a provenance record, not an automatic data feed.",
+  "implementation": "One reviewed GitHub release updates the display, downloads and evidence. Timestamps are set at release preparation. The reporting period and agency publication date are separate.",
   "cbpp_published_comparison": {
-    "source_type": "secondary published calculations",
+    "source_type": "State agency data republished by CBPP; published CBPP calculations",
     "source_url": "https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-republican-megabill",
     "publication_updated": "2026-11-24",
     "source_data_as_of": "2026-11-24",
@@ -13,11 +15,29 @@
     "total_participation_change": -184696,
     "total_percent_change_as_published": -23,
     "child_share_of_decline_as_published": 45,
-    "percent_precision": "Whole percentages published by CBPP; no additional decimal precision inferred.",
-    "verification_status": "Compared with the published Louisiana row in CBPP's November 24 table. The dashboard's independently checked LDH monthly child series runs through June 2026.",
-    "child_endpoint": null,
-    "total_endpoint": null,
-    "source_data_as_of_basis": "Date given in the source note under the state child participation table."
+    "percent_precision": "CBPP displays whole percentages. Separately labeled dashboard percentages use the published exact endpoints and are rounded to one decimal.",
+    "verification_status": "Child and all age endpoints read directly from the downloadable workbook. July 2025 to June 2026 values match the archived LDH age report. July through October 2026 all age totals also match the LDH state fiscal year totals report.",
+    "child_endpoint": 280206,
+    "total_endpoint": 620937,
+    "source_data_as_of_basis": "Date given in the source note under the state child participation table.",
+    "dashboard_updated_at": "2026-12-08T08:03:34-06:00",
+    "workbook_url": "https://snaptracker.apps.cbpp.org/data/downloadable_data.xlsx",
+    "workbook_sha256": "06911f9e6ffd5720a339ad308c7f999181d40246a66ed43ad1650aa184c670da",
+    "workbook_cells": {
+      "baseline_children": "State agency child!M12",
+      "october_children": "State agency child!AB12",
+      "baseline_all_ages": "State agency!M17",
+      "october_all_ages": "State agency!AB17",
+      "agency_index": "Data sources!B17"
+    },
+    "calculated_child_percent_change_1dp": -22.8,
+    "calculated_total_percent_change_1dp": -22.9,
+    "september_to_october": {
+      "child_change": -15568,
+      "total_change": -30606,
+      "child_percent_change_1dp": -5.3,
+      "total_percent_change_1dp": -4.7
+    }
   },
   "usda_published_snapshot": {
     "source_type": "primary federal administrative tables",
@@ -60,9 +80,9 @@
     ],
     "july_revision": "July figures for Louisiana agree with the October 9 release for persons, households and benefits. USDA changed their status from initial to preliminary.",
     "original_table_last_verified": {
-      "persons": "2026-12-05",
-      "households": "2026-12-05",
-      "benefits": "2026-12-02"
+      "persons": "2026-12-08",
+      "households": "2026-12-08",
+      "benefits": "2026-12-08"
     },
     "change_from_previous_month": {
       "comparison_month": "2026-07",
@@ -93,33 +113,34 @@
         "change": -28036546,
         "percent_change": -19.0
       }
-    }
+    },
+    "verification_updated_at": "2026-12-08T08:03:34-06:00"
   },
   "original_ldh_cutoffs": {
-    "participation": "2026-06",
+    "participation": "2026-10",
     "renewals": "2026-06",
-    "earned_income_households": "2026-06",
-    "benefits": "2026-09",
+    "earned_income_households": "2026-10",
+    "benefits": "2026-10",
     "closures_report_month": "2026-06",
     "closures_effective_month": "2026-07",
-    "district_benefit_month": "2025-12"
+    "district_benefit_month": "2025-12",
+    "statewide_child_age_report": "2026-06",
+    "parish_children": "2026-06",
+    "households": "2026-10"
   },
   "access_gap": {
     "source_index": "https://ldh.la.gov/page/program-statistics-2026-2027",
-    "observed_response": "The original state statistics index and direct PDF downloads were inaccessible during review. The indexed first page of the official benefit issuance PDF was readable.",
-    "interpretation": "The partial state benefit issuance table extends the verified dollar series through September 2026. Availability of later original participation, age, closure and renewal observations remains unresolved.",
+    "observed_response": "The December 8 source check recovered the state fiscal year totals report in extracted form; the full PDF and its page image could not be retrieved again during publication. The original newer parish age table and closure detail were unavailable for this release.",
+    "interpretation": "Statewide counts of children extend through October in the CBPP workbook. LDH statewide people, households, earnings and benefit amounts extend through October. The state totals report has no parish or age breakdown.",
     "needed_original_reports": [
-      "FY2027 SNAP Recipients by Children and Adults",
-      "FY2027 SNAP Cases and Recipients",
+      "FY2027 SNAP Recipients by Children and Adults with parish rows",
       "FY2027 SNAP Cases Closed by Reason",
-      "FY2027 SNAP redetermination outcomes",
-      "FY2027 SNAP Households with Earned Income",
-      "Full FY2027 benefits report and subsequent releases for months after September"
+      "FY2027 SNAP redetermination outcomes"
     ]
   },
   "presentation": {
-    "main_focus": "Children's participation, poverty context, and payment and closure accuracy",
-    "child_comparison_position": "After original monthly child series and poverty context",
+    "main_focus": "October statewide SNAP participation and child caseloads, with historical parish records and annual accuracy measures",
+    "child_comparison_position": "October statewide comparison leads the dashboard and the statewide monthly chart",
     "usda_all_age_snapshot_position": "Collapsed supporting context in methodology",
     "removed_sections": [
       "redetermination outcomes",
@@ -138,7 +159,8 @@
     "parish_months": 768,
     "monthly_csv": "data/parish-participation-monthly.csv",
     "geojson": "data/parish-child-participation.geojson",
-    "archived_original": "data/ldh-snap-recipients-by-age-sfy2026.pdf"
+    "archived_original": "data/ldh-snap-recipients-by-age-sfy2026.pdf",
+    "published_at": "2026-12-07T21:59:58-06:00"
   },
   "original_ldh_child_source": {
     "source_url": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Age.pdf",
@@ -149,7 +171,8 @@
     "observation_end": "2026-06",
     "parishes_with_child_decline": 64,
     "parishes_checked": 64,
-    "definition": "Children under 18. Counts are monthly participation observations, not longitudinal counts of unique exits."
+    "definition": "Children under 18. Counts are monthly participation observations, not longitudinal counts of unique exits.",
+    "published_rows_in_monthly_file": "2025-07 through 2026-06; the four later rows identify their own sources."
   },
   "child_poverty_context_file": "child-poverty-context.json",
   "payment_accuracy_file": "payment-accuracy.json",
@@ -216,62 +239,69 @@
   ],
   "ldh_benefit_issuance": {
     "source_type": "primary state administrative table",
-    "source_title": "SNAP Benefits Issued by Fiscal Year, Statewide Monthly Totals",
-    "source_url": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Ben_FY.pdf#page=1",
+    "source_title": "LDH statewide fiscal year totals and benefits issued by fiscal year",
+    "source_url": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf#page=1",
     "source_page": 1,
     "source_publication_date": null,
-    "verified_on": "2026-12-05",
-    "verification_method": "Read the indexed first page of the official LDH PDF, including the month rows, fiscal year columns, actual total and scope note. A direct download of the original PDF was unavailable.",
+    "verified_on": "2026-12-08",
+    "verification_method": "July to September whole dollar values from the benefits report agree with the recovered fiscal year totals at their displayed precision. October is from the fiscal year totals report. The archived earlier display left October blank.",
     "scope": "Statewide dollars issued. LDH excludes reinstated or reissued benefits.",
     "period": {
       "state_fiscal_year_ending": 2027,
-      "quarter": 1,
       "start_month": "2026-07",
-      "end_month": "2026-09"
+      "end_month": "2026-10"
     },
     "records": [
       {
         "month": "2026-07",
         "benefits_usd": 115072304,
         "comparison_month": "2025-07",
-        "comparison_benefits_usd": 148695359,
+        "comparison_benefits_usd": 148695358.8,
         "year_over_year_change_usd": -33623055,
-        "year_over_year_percent_change": -22.6
+        "year_over_year_percent_change": -22.6,
+        "benefits_precision": "whole dollars",
+        "year_over_year_change_precision": "approximate whole dollars"
       },
       {
         "month": "2026-08",
         "benefits_usd": 116670847,
         "comparison_month": "2025-08",
-        "comparison_benefits_usd": 148179826,
+        "comparison_benefits_usd": 148179826.0,
         "year_over_year_change_usd": -31508979,
-        "year_over_year_percent_change": -21.3
+        "year_over_year_percent_change": -21.3,
+        "benefits_precision": "whole dollars",
+        "year_over_year_change_precision": "approximate whole dollars"
       },
       {
         "month": "2026-09",
         "benefits_usd": 121397294,
         "comparison_month": "2025-09",
-        "comparison_benefits_usd": 144879155,
+        "comparison_benefits_usd": 144879155.28,
         "year_over_year_change_usd": -23481861,
-        "year_over_year_percent_change": -16.2
+        "year_over_year_percent_change": -16.2,
+        "benefits_precision": "whole dollars",
+        "year_over_year_change_precision": "approximate whole dollars"
+      },
+      {
+        "month": "2026-10",
+        "benefits_usd": 118059452.8,
+        "comparison_month": "2025-10",
+        "comparison_benefits_usd": 149373659.0,
+        "year_over_year_change_usd": -31314206.2,
+        "year_over_year_percent_change": -21.0,
+        "benefits_precision": "cents",
+        "year_over_year_change_precision": "cents"
       }
     ],
-    "same_quarter_comparison": {
-      "current_period": "July through September 2026",
-      "benefits_usd": 353140445,
-      "previous_period": "July through September 2025",
-      "previous_benefits_usd": 441754340,
-      "change_usd": -88613895,
-      "percent_change": -20.1,
-      "calculation": "Both quarters sum the same three calendar months from adjacent columns of the same LDH table. The current quarter sum agrees with the printed fiscal year to date actual total."
-    },
     "annualized_benefit_share_illustration": {
-      "base_period": "2026-07 through 2026-09",
-      "quarterly_issuance_usd": 353140445,
-      "quarters_per_year": 4,
-      "annualized_issuance_usd": 1412561780,
+      "base_period": "2026-07 through 2026-10",
+      "periods_per_year": 3,
       "assumed_state_share_percent": 10,
-      "annualized_benefit_share_usd": 141256178.0,
-      "interpretation": "Illustrative annual benefit cost if all four quarters matched the first quarter and a 10 percent state benefit share applied. Actual annual issuance and the final federal fiscal year 2028 share may differ. Administrative expenses are outside this calculation."
+      "annualized_benefit_share_millions_approximate": 141.36,
+      "interpretation": "Illustration if the four month average continues for twelve months. This excludes administrative costs. The actual FY2028 benefit assessment depends on the applicable certified rate and issuance.",
+      "annualized_issuance_usd": 1413599693,
+      "annualized_benefit_share_usd": 141359969,
+      "precision": "Approximate whole dollars based on the four published monthly inputs."
     },
     "federal_state_issuance_comparison": {
       "difference_definition": "USDA benefits less LDH benefits issued for the same calendar month, in dollars.",
@@ -290,6 +320,83 @@
         }
       ],
       "interpretation": "Published scopes differ. Federal tables may include disaster assistance and LDH excludes reinstated or reissued benefits. The source tables do not explain the dollar gaps. September USDA figures await a later federal release."
+    },
+    "dashboard_updated_at": "2026-12-08T08:03:34-06:00",
+    "overlap_source_url": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Ben_FY.pdf#page=1",
+    "matched_four_month_comparison": {
+      "months": "July through October",
+      "current_year": 2026,
+      "previous_year": 2025,
+      "current_usd_approximate": 471199898,
+      "previous_usd": 591127999.08,
+      "change_usd_approximate": -119928101,
+      "percent_change_1dp": -20.3,
+      "precision": "The first three 2026 figures are whole dollars. The four month current sum and difference are approximate."
+    },
+    "same_quarter_comparison": {
+      "current_period": "July through September 2026",
+      "benefits_usd": 353140445,
+      "previous_period": "July through September 2025",
+      "previous_benefits_usd": 441754340,
+      "change_usd": -88613895,
+      "percent_change": -20.1,
+      "calculation": "Both quarters sum the same three calendar months from adjacent columns of the same LDH table. The current quarter sum agrees with the printed fiscal year to date actual total.",
+      "period_note": "Historical first quarter, July to September. The current four month comparison includes October."
+    }
+  },
+  "release_history": [
+    {
+      "updated_at": "2026-12-08T08:03:34-06:00",
+      "change": "October 2026 became the statewide headline. Four months added to the child series and the statewide people, household, earnings and benefits records. Local child counts still end in June.",
+      "period": "2025-07 through 2026-10 for statewide participation",
+      "sources": [
+        "cbpp_published_comparison",
+        "statewide_sfy2027",
+        "ldh_benefit_issuance"
+      ]
+    },
+    {
+      "updated_at": "2026-12-07T21:59:58-06:00",
+      "change": "Published the parish explorer, ArcGIS map, monthly parish download and district briefs.",
+      "period": "2025-07 through 2026-06 for parish children",
+      "commit": "fd5b12acb64e49f765423dd8ee805e9e13abd48c"
+    },
+    {
+      "updated_at": "2026-12-05T09:30:36-06:00",
+      "change": "Extended the LDH benefit issuance series through September and documented the October CBPP comparison.",
+      "period": "2026-07 through 2026-09 for state benefits",
+      "commit": "8ef1d98396812190052de4863ab6c762ba4908d2"
+    }
+  ],
+  "statewide_sfy2027": {
+    "dashboard_updated_at": "2026-12-08T08:03:34-06:00",
+    "source_title": "LDH SNAP State Fiscal Year 2026/2027 Totals",
+    "source_url": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf#page=1",
+    "source_publication_date": null,
+    "retrieval_date": "2026-12-08",
+    "source_check": "December 8 source review read the original extracted PDF text. Page image and repeat PDF retrieval were unavailable at publication. All four recipient values also agree with the CBPP state agency worksheet.",
+    "data_file": "data/statewide-snap-sfy2027.csv",
+    "period_start": "2026-07",
+    "period_end": "2026-10",
+    "source_revision_status": "unspecified",
+    "geography": "Louisiana statewide",
+    "october": {
+      "recipients": 620937,
+      "households": 311072,
+      "households_with_earned_income": 81553,
+      "benefits_usd": 118059452.8
+    },
+    "july_2025_baseline": {
+      "source_url": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_SFY_Totals.pdf#page=1",
+      "recipients": 805633,
+      "households": 396857,
+      "households_with_earned_income": 116054,
+      "benefits_usd": 148695358.8
+    },
+    "baseline_change": {
+      "recipients": -184696,
+      "households": -85785,
+      "households_with_earned_income": -34501
     }
   }
 }
