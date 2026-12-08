@@ -2,7 +2,15 @@
 
 This document identifies the source, calculation method, and limitations of the figures presented in the Louisiana SNAP Child Impact Dashboard. Its purpose is to make the analysis auditable. A reader, policymaker, researcher, or journalist should be able to distinguish between figures published directly by government agencies, figures calculated from published data, and estimates or contextual analysis produced by outside organizations.
 
-**Last content update** · December 8, 2026 at 8:03 a.m. CST
+**Last content update** · December 8, 2026 at 8:40 a.m. CST
+
+## Federal policy review of December 8, 2026
+
+CBPP's December 7 public statement reports a bipartisan agreement to delay the SNAP benefit cost shift for all states by two years. This release treats the agreement as pending and retains the enacted general start of October 1, 2027, subject to statutory exceptions. [Public statement](https://www.cbpp.org/press/statements/congress-shouldnt-ignore-worsening-hunger-crisis-in-year-end-funding-package).
+
+USDA published its proposed categorical eligibility rule on November 10. Written comments are due December 10, 2026. The proposed restriction of the TANF eligibility pathway is not a final rule. Louisiana household losses are not estimated from national projections. [Official Federal Register notice](https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22936.htm).
+
+Reviewed December 8, 2026 at 8:40 a.m. CST. Participation counts, fiscal scenarios and certified accuracy rates are unchanged by this policy review.
 
 ## Statewide participation review of December 8, 2026
 
@@ -44,6 +52,7 @@ The [statewide age and recipient file](data/child-participation-monthly.csv) use
 
 | Dashboard update in Central time | Change |
 | :--- | :--- |
+| December 8, 2026 at 8:40 a.m. CST | Added pending federal policy developments and verified comment deadline; no changes to observed counts or enacted financing dates. |
 | December 8, 2026 at 8:03 a.m. CST | Added exact statewide counts for July through October and October household and benefit figures. Updated the age chart, downloads, calculations, methodology and citation metadata. |
 | December 7, 2026 at 9:59 p.m. CST | Published all 64 parish rows across twelve months through June 2026, maps and district briefs. |
 | December 5, 2026 at 9:30 a.m. CST | Verified LDH fiscal year benefit issuance through September, CBPP's October summary and USDA's August release. |
