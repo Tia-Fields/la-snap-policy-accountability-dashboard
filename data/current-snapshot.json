@@ -426,5 +426,12 @@
       "crs": "https://www.everycrsreport.com/files/2026-12-08_IN12723_552f7cbe64c5b1864cf2a455e0d44a7886690646.html",
       "funding": "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill"
     }
+  },
+  "research_expansion": {
+    "review_date": "2026-12-09",
+    "archive_commit": "6933e17ea22f3e802b33fa09973051f454ddde61",
+    "cep_isp_file": "data/cep-isp-bands.json",
+    "implementation_register": "research/implementation-register.md",
+    "school_inventory_status": "source located; complete extraction and reconciliation pending"
   }
 }

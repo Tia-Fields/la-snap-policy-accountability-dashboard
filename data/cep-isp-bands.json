@@ -1,0 +1,32 @@
+{
+  "reporting_period": "2025 to 2026 school year",
+  "publication_date": "2026-07",
+  "retrieval_date": "2026-12-09",
+  "source": "https://frac.org/wp-content/uploads/2026/08/CEP-Report-2026.pdf#page=15",
+  "table": 3,
+  "bands": [
+    {
+      "label": "25 to 39%",
+      "eligible": 57,
+      "adopting": 5
+    },
+    {
+      "label": "40 to 49%",
+      "eligible": 169,
+      "adopting": 155
+    },
+    {
+      "label": "50 to 59%",
+      "eligible": 330,
+      "adopting": 326
+    },
+    {
+      "label": "60% or higher",
+      "eligible": 719,
+      "adopting": 719
+    }
+  ],
+  "adopting_below_60": 486,
+  "total_adopting": 1205,
+  "interpretation": "Observed bands; no projected losses; 60%+ straddles 62.5% threshold."
+}
