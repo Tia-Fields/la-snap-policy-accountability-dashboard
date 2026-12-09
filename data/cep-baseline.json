@@ -1,0 +1,38 @@
+{
+  "reporting_period": "school year 2025 to 2026",
+  "publication_date": "2026-07",
+  "retrieval_date": "2026-12-09",
+  "source": "https://frac.org/wp-content/uploads/2026/08/CEP-Report-2026.pdf",
+  "source_type": "FRAC survey of state agencies; original report tables 1 and 2 visually verified",
+  "schools": [
+    {
+      "year": "2024 to 2025",
+      "eligible": 1301,
+      "adopting": 1230
+    },
+    {
+      "year": "2025 to 2026",
+      "eligible": 1275,
+      "adopting": 1205
+    }
+  ],
+  "districts": [
+    {
+      "year": "2024 to 2025",
+      "eligible": 147,
+      "adopting": 130
+    },
+    {
+      "year": "2025 to 2026",
+      "eligible": 147,
+      "adopting": 131
+    }
+  ],
+  "school_level_inventory_status": "not yet verified",
+  "sources": [
+    "https://frac.org/wp-content/uploads/2026/08/CEP-Report-2026.pdf",
+    "https://www.law.cornell.edu/cfr/text/7/245.9",
+    "https://frac.org/research-resources/interactive-data-tools/about-the-cep-database/",
+    "https://doe.louisiana.gov/data-and-reports/enrollment-data"
+  ]
+}

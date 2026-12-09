@@ -133,3 +133,7 @@ See [LICENSE](LICENSE) and [CITATION.cff](CITATION.cff). Reporting periods shoul
 Safety Net Policy Analyst
 Invest in Louisiana
 Tia@investlouisiana.org
+
+## December 9 research expansion
+
+The [complete pre expansion archive](https://github.com/Tia-Fields/la-snap-policy-accountability-dashboard/tree/archive/2026-12-09-pre-expansion) preserves the prior repository tree and layout. New sections separate fiscal scenarios, legislative status and observed school nutrition participation. FRAC's July 2026 report, tables 1 and 2, records 1,205 participating Louisiana schools out of 1,275 eligible (94.5 percent), compared with 1,230 out of 1,301 in the prior school year. The net decline is 25 divided by 1,230, or 2.0 percent. District adoption is 131 of 147 eligible districts. Original table images checked December 9, 2026. [Report](https://frac.org/wp-content/uploads/2026/08/CEP-Report-2026.pdf). No causal inference or school level projection is made. [Baseline data](data/cep-baseline.json). Fiscal simulator uses existing FRAC issuance and administrative inputs, statutory PER bands and a hypothetical delay; no new fiscal forecast is asserted. School inventory and geographic joins remain pending.
