@@ -2,7 +2,13 @@
 
 This document identifies the source, calculation method, and limitations of the figures presented in the Louisiana SNAP Child Impact Dashboard. Its purpose is to make the analysis auditable. A reader, policymaker, researcher, or journalist should be able to distinguish between figures published directly by government agencies, figures calculated from published data, and estimates or contextual analysis produced by outside organizations.
 
-**Last content update** · December 8, 2026 at 8:40 a.m. CST
+**Last content update** · December 9, 2026 at 3:07 p.m. CST
+
+## Federal policy review of December 9, 2026
+
+On December 6, House and Senate Agriculture Committee leaders released negotiated Farm Bill text; technical corrections followed December 8. The agreement would move the general SNAP benefit cost share start from October 1, 2027 (federal FY2028) to October 1, 2029 (federal FY2030) for all states. On December 9 the House agreed to H. Res. 1689 concerning H.R. 1520 by 344 to 74 (roll call 343, 1:37 p.m. Eastern). The temporary funding measure does not include the proposed delay. House Agriculture Chairman Thompson announced a leadership commitment to a Farm Bill vote this week; no specific floor date or enactment is confirmed. Senate negotiations remain unresolved. The administrative state share of 75 percent effective October 1, 2026 is separate and is not postponed by this benefit cost share proposal. Existing statutory dates, certified rates and fiscal scenarios remain unchanged; future benefit issuance and applicable error rates determine actual liability.
+
+Verified December 9, 2026 at 3:07 p.m. CST. Public sources: [agreement](https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8297) · [text](https://www.agriculture.senate.gov/agricultural-act-of-2026-farm-bill-20) · [vote](https://clerk.house.gov/Votes/2026343) · [commitment](https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8301) · [crs](https://www.everycrsreport.com/files/2026-12-08_IN12723_552f7cbe64c5b1864cf2a455e0d44a7886690646.html) · [funding](https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill).
 
 ## Federal policy review of December 8, 2026
 

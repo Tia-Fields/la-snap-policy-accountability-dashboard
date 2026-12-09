@@ -1,6 +1,6 @@
 {
   "review_date": "2026-12-08",
-  "dashboard_updated_at": "2026-12-08T08:03:34-06:00",
+  "dashboard_updated_at": "2026-12-09T15:07:00-06:00",
   "time_zone": "America/Chicago",
   "baseline_month": "2025-07",
   "implementation": "One reviewed GitHub release updates the display, downloads and evidence. Timestamps are set at release preparation. The reporting period and agency publication date are separate.",
@@ -111,7 +111,7 @@
       },
       "benefits_usd": {
         "change": -28036546,
-        "percent_change": -19.0
+        "percent_change": -19
       }
     },
     "verification_updated_at": "2026-12-08T08:03:34-06:00"
@@ -266,7 +266,7 @@
         "month": "2026-08",
         "benefits_usd": 116670847,
         "comparison_month": "2025-08",
-        "comparison_benefits_usd": 148179826.0,
+        "comparison_benefits_usd": 148179826,
         "year_over_year_change_usd": -31508979,
         "year_over_year_percent_change": -21.3,
         "benefits_precision": "whole dollars",
@@ -286,9 +286,9 @@
         "month": "2026-10",
         "benefits_usd": 118059452.8,
         "comparison_month": "2025-10",
-        "comparison_benefits_usd": 149373659.0,
+        "comparison_benefits_usd": 149373659,
         "year_over_year_change_usd": -31314206.2,
-        "year_over_year_percent_change": -21.0,
+        "year_over_year_percent_change": -21,
         "benefits_precision": "cents",
         "year_over_year_change_precision": "cents"
       }
@@ -397,6 +397,34 @@
       "recipients": -184696,
       "households": -85785,
       "households_with_earned_income": -34501
+    }
+  },
+  "policy_legislative_review": {
+    "reviewed_at": "2026-12-09T15:07:00-06:00",
+    "status": "pending, not enacted",
+    "agreement_released": "2026-12-06",
+    "technical_corrections": "2026-12-08",
+    "house_vote": {
+      "date": "2026-12-09",
+      "time_eastern": "13:37",
+      "roll_call": 343,
+      "measure": "H. Res. 1689 concerning H.R. 1520",
+      "yeas": 344,
+      "nays": 74,
+      "includes_benefit_delay": false
+    },
+    "current_general_benefit_start": "2027-10-01",
+    "proposed_general_benefit_start": "2029-10-01",
+    "administrative_state_share": 0.75,
+    "administrative_share_effective": "2026-10-01",
+    "summary": "On December 6, House and Senate Agriculture Committee leaders released negotiated Farm Bill text; technical corrections followed December 8. The agreement would move the general SNAP benefit cost share start from October 1, 2027 (federal FY2028) to October 1, 2029 (federal FY2030) for all states. On December 9 the House agreed to H. Res. 1689 concerning H.R. 1520 by 344 to 74 (roll call 343, 1:37 p.m. Eastern). The temporary funding measure does not include the proposed delay. House Agriculture Chairman Thompson announced a leadership commitment to a Farm Bill vote this week; no specific floor date or enactment is confirmed. Senate negotiations remain unresolved. The administrative state share of 75 percent effective October 1, 2026 is separate and is not postponed by this benefit cost share proposal. Existing statutory dates, certified rates and fiscal scenarios remain unchanged; future benefit issuance and applicable error rates determine actual liability.",
+    "sources": {
+      "agreement": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8297",
+      "text": "https://www.agriculture.senate.gov/agricultural-act-of-2026-farm-bill-20",
+      "vote": "https://clerk.house.gov/Votes/2026343",
+      "commitment": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8301",
+      "crs": "https://www.everycrsreport.com/files/2026-12-08_IN12723_552f7cbe64c5b1864cf2a455e0d44a7886690646.html",
+      "funding": "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill"
     }
   }
 }
