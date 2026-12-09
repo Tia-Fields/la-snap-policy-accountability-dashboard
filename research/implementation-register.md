@@ -33,3 +33,7 @@ Reviewed December 9, 2026. Dates below are planned milestones, not completed del
 ## Release control
 
 Archive each release before changes. Verify original sources, note reporting period separately from retrieval date, test simulator and links, record commit and Pages deployment. Never publish restricted materials before clearance.
+
+## Louisiana School Nutrition Exposure Index
+
+December 9, 2026: independent illustrative claiming sensitivity calculator and [methodology](cep-exposure-methodology.md) added. FRAC interactive school records not extracted; state aggregate data requested. No named school scores or map published.
