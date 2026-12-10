@@ -2,7 +2,7 @@
 
 This document identifies the source, calculation method, and limitations of the figures presented in the Louisiana SNAP Child Impact Dashboard. Its purpose is to make the analysis auditable. A reader, policymaker, researcher, or journalist should be able to distinguish between figures published directly by government agencies, figures calculated from published data, and estimates or contextual analysis produced by outside organizations.
 
-**Last content update** · December 9, 2026 at 3:07 p.m. CST
+**Last content update** · December 9, 2026 at 10:20 p.m. CST
 
 ## Federal policy review of December 9, 2026
 
@@ -656,3 +656,16 @@ The [prior expanded release](https://github.com/Tia-Fields/la-snap-policy-accoun
 ## Louisiana School Nutrition Exposure Index
 
 December 9, 2026: independent illustrative claiming sensitivity calculator and [methodology](research/cep-exposure-methodology.md) added. FRAC interactive school records not extracted; state aggregate data requested. No named school scores or map published.
+
+## Congressional watch: December 9, 2026 at 10:20 p.m. CST
+
+As of December 9, 2026 at 10:20 p.m. CST, Section 4102 remains pending. H. Res. 1693 has been reported by the Rules Committee but not verified as adopted by the House. The December 10 schedule lists the rule for possible consideration. General benefit cost sharing remains October 1, 2027 under current law, subject to exceptions; the proposal would defer the general start to October 1, 2029. Administrative financing is separate. Congress.gov direct retrieval unsuccessful.
+
+* 2026-12-09 | 2:40 p.m. CST (earliest announced consideration, not actual start): **Emergency Rules Committee consideration.** H.R. 11270 added to emergency agenda; consideration scheduled no earlier than 2:40 p.m. Central. [Official source](https://rules.house.gov/media/announcement/meeting-announcement-december-9-2026).
+* 2026-12-09 | Exact event time unknown: **Amendment to strike Section 4102.** Clyde amendment version 2 proposes removing the benefit cost sharing delay; revised, not adopted. [Official source](https://rules.house.gov/bill/119/hr-11270).
+* 2026-12-09 | Exact event time unknown: **Closed rule reported.** Rules Committee reported H. Res. 1693 by voice vote; H. Rept. 119–928. If adopted, ordinary floor amendments are not permitted. One hour of general debate and one motion to recommit are provided. [Official source](https://rules.house.gov/bill/119/hr-11270).
+* 2026-12-09 | 9:00:26 p.m. CST (House Clerk 10:00:26 p.m. Eastern): **House adjourns.** No adoption of H. Res. 1693 or passage of H.R. 11270 verified in the December 9 proceedings. [Official source](https://clerk.house.gov/FloorSummary/ViewFloorActions).
+* 2026-12-09 | Exact event time unknown: **Separate Senate procedural vote.** Roll call 300 rejected cloture on the motion to proceed to H.R. 2913, 45 to 50. This was not a direct vote on Section 4102. [Official source](https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm).
+* 2026-12-10 | 8:00 a.m. CST (scheduled convening; not a completed event): **House rule listed for potential consideration.** First votes expected 11:30 a.m. Central; last votes expected 4:30 p.m. Central. No specific Farm Bill rule vote time confirmed. [Official source](https://www.majorityleader.gov/schedule/).
+
+Illustrative FY2028 exposure remains $226.4 million under current law versus $42.3 million if the delay is enacted, holding existing FRAC inputs constant. No new fiscal estimate or observed participation revision. No private correspondence used.

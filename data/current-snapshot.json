@@ -1,6 +1,6 @@
 {
   "review_date": "2026-12-08",
-  "dashboard_updated_at": "2026-12-09T15:07:00-06:00",
+  "dashboard_updated_at": "2026-12-09T22:20:00-06:00",
   "time_zone": "America/Chicago",
   "baseline_month": "2025-07",
   "implementation": "One reviewed GitHub release updates the display, downloads and evidence. Timestamps are set at release preparation. The reporting period and agency publication date are separate.",
@@ -433,5 +433,10 @@
     "cep_isp_file": "data/cep-isp-bands.json",
     "implementation_register": "research/implementation-register.md",
     "school_inventory_status": "source located; complete extraction and reconciliation pending"
+  },
+  "congressional_watch": {
+    "reviewed_at": "2026-12-09T22:20:00-06:00",
+    "status": "As of December 9, 2026 at 10:20 p.m. CST, Section 4102 remains pending. H. Res. 1693 has been reported by the Rules Committee but not verified as adopted by the House. The December 10 schedule lists the rule for possible consideration. General benefit cost sharing remains October 1, 2027 under current law, subject to exceptions; the proposal would defer the general start to October 1, 2029. Administrative financing is separate. Congress.gov direct retrieval unsuccessful.",
+    "event_log": "data/congressional-watch.json"
   }
 }

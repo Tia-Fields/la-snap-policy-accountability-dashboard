@@ -1,0 +1,59 @@
+{
+  "reviewed_at": "2026-12-09T22:20:00-06:00",
+  "status": "As of December 9, 2026 at 10:20 p.m. CST, Section 4102 remains pending. H. Res. 1693 has been reported by the Rules Committee but not verified as adopted by the House. The December 10 schedule lists the rule for possible consideration. General benefit cost sharing remains October 1, 2027 under current law, subject to exceptions; the proposal would defer the general start to October 1, 2029. Administrative financing is separate. Congress.gov direct retrieval unsuccessful.",
+  "events": [
+    {
+      "date": "2026-12-09",
+      "time": "2:40 p.m. CST",
+      "time_basis": "earliest announced consideration, not actual start",
+      "title": "Emergency Rules Committee consideration",
+      "detail": "H.R. 11270 added to emergency agenda; consideration scheduled no earlier than 2:40 p.m. Central.",
+      "source": "https://rules.house.gov/media/announcement/meeting-announcement-december-9-2026"
+    },
+    {
+      "date": "2026-12-09",
+      "time": null,
+      "title": "Amendment to strike Section 4102",
+      "detail": "Clyde amendment version 2 proposes removing the benefit cost sharing delay; revised, not adopted.",
+      "source": "https://rules.house.gov/bill/119/hr-11270"
+    },
+    {
+      "date": "2026-12-09",
+      "time": null,
+      "title": "Closed rule reported",
+      "detail": "Rules Committee reported H. Res. 1693 by voice vote; H. Rept. 119–928. If adopted, ordinary floor amendments are not permitted. One hour of general debate and one motion to recommit are provided.",
+      "source": "https://rules.house.gov/bill/119/hr-11270"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "9:00:26 p.m. CST",
+      "time_basis": "House Clerk 10:00:26 p.m. Eastern",
+      "title": "House adjourns",
+      "detail": "No adoption of H. Res. 1693 or passage of H.R. 11270 verified in the December 9 proceedings.",
+      "source": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+    },
+    {
+      "date": "2026-12-09",
+      "time": null,
+      "title": "Separate Senate procedural vote",
+      "detail": "Roll call 300 rejected cloture on the motion to proceed to H.R. 2913, 45 to 50. This was not a direct vote on Section 4102.",
+      "source": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "8:00 a.m. CST",
+      "time_basis": "scheduled convening; not a completed event",
+      "title": "House rule listed for potential consideration",
+      "detail": "First votes expected 11:30 a.m. Central; last votes expected 4:30 p.m. Central. No specific Farm Bill rule vote time confirmed.",
+      "source": "https://www.majorityleader.gov/schedule/"
+    }
+  ],
+  "sources": {
+    "rules": "https://rules.house.gov/bill/119/hr-11270",
+    "meeting": "https://rules.house.gov/media/announcement/meeting-announcement-december-9-2026",
+    "schedule": "https://www.majorityleader.gov/schedule/",
+    "floor": "https://clerk.house.gov/FloorSummary/ViewFloorActions",
+    "senate": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
+    "agreement": "https://www.agriculture.senate.gov/farm-bill"
+  }
+}
