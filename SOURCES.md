@@ -2,7 +2,7 @@
 
 This document identifies the source, calculation method, and limitations of the figures presented in the Louisiana SNAP Child Impact Dashboard. Its purpose is to make the analysis auditable. A reader, policymaker, researcher, or journalist should be able to distinguish between figures published directly by government agencies, figures calculated from published data, and estimates or contextual analysis produced by outside organizations.
 
-**Last content update** · December 9, 2026 at 10:20 p.m. CST
+**Last content update** · December 10, 2026 at 5:33 p.m. CST
 
 ## Federal policy review of December 9, 2026
 
@@ -669,3 +669,15 @@ As of December 9, 2026 at 10:20 p.m. CST, Section 4102 remains pending. H. Res. 
 * 2026-12-10 | 8:00 a.m. CST (scheduled convening; not a completed event): **House rule listed for potential consideration.** First votes expected 11:30 a.m. Central; last votes expected 4:30 p.m. Central. No specific Farm Bill rule vote time confirmed. [Official source](https://www.majorityleader.gov/schedule/).
 
 Illustrative FY2028 exposure remains $226.4 million under current law versus $42.3 million if the delay is enacted, holding existing FRAC inputs constant. No new fiscal estimate or observed participation revision. No private correspondence used.
+
+## Congressional watch: December 10, 2026 at 5:33 p.m. CST
+
+House adopted H. Res. 1693 by 404 to 17 at 2:55 p.m. CST on December 10. This is adoption of the closed rule, not passage of H.R. 11270. Section 4102 remains in the introduced bill; ordinary floor amendments are not permitted under the adopted rule. Final House passage, Senate passage and enactment have not been verified. Current law retains the general October 1, 2027 benefit cost share start, subject to statutory exceptions. The proposal would begin October 1, 2029, using FY2027 payment error rates for FY2030. Administrative financing remains separate.
+
+* 10:36:43 CST: House takes up H. Res. 1693. Formal consideration of the rule begins.
+* 10:38:11 CST: Rule debate begins. House proceeds with debate on the procedural resolution.
+* 11:24:33 CST: Recorded vote requested. Proceedings postponed after a recorded vote was demanded on the previous question.
+* 14:40:30 CST: Previous question ordered. Roll call 352: 409 yeas, 8 nays.
+* 14:55:24 CST: House adopts closed rule. Roll call 353: 404 yeas, 17 nays. This is not final passage of the Farm Bill.
+
+Official records: [floor](https://clerk.house.gov/FloorSummary/ViewFloorActions) · [rules](https://rules.house.gov/bill/119/hr-11270) · [bill](https://www.govinfo.gov/content/pkg/BILLS-119hr11270ih/html/BILLS-119hr11270ih.htm) · [resolution](https://www.govinfo.gov/content/pkg/BILLS-119hres1693rh/html/BILLS-119hres1693rh.htm) · [vote](https://clerk.house.gov/Votes/2026353?Page=2) · [senate](https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm). House floor records reviewed through 5:01:25 p.m. CST. Congress.gov direct retrieval unsuccessful. No verified final passage. Illustrative fiscal inputs and all observed participation records unchanged.

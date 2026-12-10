@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-09T22:20:00-06:00",
-  "status": "As of December 9, 2026 at 10:20 p.m. CST, Section 4102 remains pending. H. Res. 1693 has been reported by the Rules Committee but not verified as adopted by the House. The December 10 schedule lists the rule for possible consideration. General benefit cost sharing remains October 1, 2027 under current law, subject to exceptions; the proposal would defer the general start to October 1, 2029. Administrative financing is separate. Congress.gov direct retrieval unsuccessful.",
+  "reviewed_at": "2026-12-10T17:33:00-06:00",
+  "status": "House adopted H. Res. 1693 by 404 to 17 at 2:55 p.m. CST on December 10. This is adoption of the closed rule, not passage of H.R. 11270. Section 4102 remains in the introduced bill; ordinary floor amendments are not permitted under the adopted rule. Final House passage, Senate passage and enactment have not been verified. Current law retains the general October 1, 2027 benefit cost share start, subject to statutory exceptions. The proposal would begin October 1, 2029, using FY2027 payment error rates for FY2030. Administrative financing remains separate.",
   "events": [
     {
       "date": "2026-12-09",
@@ -46,6 +46,57 @@
       "title": "House rule listed for potential consideration",
       "detail": "First votes expected 11:30 a.m. Central; last votes expected 4:30 p.m. Central. No specific Farm Bill rule vote time confirmed.",
       "source": "https://www.majorityleader.gov/schedule/"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "10:36:43 CST",
+      "event_at": "2026-12-10T10:36:43-06:00",
+      "time_basis": "House Clerk floor event time converted from Eastern",
+      "title": "House takes up H. Res. 1693",
+      "detail": "Formal consideration of the rule begins.",
+      "source": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "10:38:11 CST",
+      "event_at": "2026-12-10T10:38:11-06:00",
+      "time_basis": "House Clerk floor event time converted from Eastern",
+      "title": "Rule debate begins",
+      "detail": "House proceeds with debate on the procedural resolution.",
+      "source": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "11:24:33 CST",
+      "event_at": "2026-12-10T11:24:33-06:00",
+      "time_basis": "House Clerk floor event time converted from Eastern",
+      "title": "Recorded vote requested",
+      "detail": "Proceedings postponed after a recorded vote was demanded on the previous question.",
+      "source": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "14:40:30 CST",
+      "event_at": "2026-12-10T14:40:30-06:00",
+      "time_basis": "House Clerk floor event time converted from Eastern",
+      "title": "Previous question ordered",
+      "detail": "Roll call 352: 409 yeas, 8 nays.",
+      "source": "https://clerk.house.gov/FloorSummary/ViewFloorActions",
+      "roll_call": 352,
+      "yeas": 409,
+      "nays": 8
+    },
+    {
+      "date": "2026-12-10",
+      "time": "14:55:24 CST",
+      "event_at": "2026-12-10T14:55:24-06:00",
+      "time_basis": "House Clerk floor event time converted from Eastern",
+      "title": "House adopts closed rule",
+      "detail": "Roll call 353: 404 yeas, 17 nays. This is not final passage of the Farm Bill.",
+      "source": "https://clerk.house.gov/FloorSummary/ViewFloorActions",
+      "roll_call": 353,
+      "yeas": 404,
+      "nays": 17
     }
   ],
   "sources": {
@@ -54,6 +105,17 @@
     "schedule": "https://www.majorityleader.gov/schedule/",
     "floor": "https://clerk.house.gov/FloorSummary/ViewFloorActions",
     "senate": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
-    "agreement": "https://www.agriculture.senate.gov/farm-bill"
+    "agreement": "https://www.agriculture.senate.gov/farm-bill",
+    "bill": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270ih/html/BILLS-119hr11270ih.htm",
+    "resolution": "https://www.govinfo.gov/content/pkg/BILLS-119hres1693rh/html/BILLS-119hres1693rh.htm",
+    "vote": "https://clerk.house.gov/Votes/2026353?Page=2"
+  },
+  "previous_review": {
+    "reviewed_at": "2026-12-09T22:20:00-06:00",
+    "status": "As of December 9, 2026 at 10:20 p.m. CST, Section 4102 remains pending. H. Res. 1693 has been reported by the Rules Committee but not verified as adopted by the House. The December 10 schedule lists the rule for possible consideration. General benefit cost sharing remains October 1, 2027 under current law, subject to exceptions; the proposal would defer the general start to October 1, 2029. Administrative financing is separate. Congress.gov direct retrieval unsuccessful."
+  },
+  "verification": {
+    "house_floor_latest": "2026-12-10T17:01:25-06:00",
+    "congress_gov": "direct retrieval unsuccessful"
   }
 }
