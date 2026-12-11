@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-10T17:33:00-06:00",
-  "status": "House adopted H. Res. 1693 by 404 to 17 at 2:55 p.m. CST on December 10. This is adoption of the closed rule, not passage of H.R. 11270. Section 4102 remains in the introduced bill; ordinary floor amendments are not permitted under the adopted rule. Final House passage, Senate passage and enactment have not been verified. Current law retains the general October 1, 2027 benefit cost share start, subject to statutory exceptions. The proposal would begin October 1, 2029, using FY2027 payment error rates for FY2030. Administrative financing remains separate.",
+  "reviewed_at": "2026-12-11T10:13:00-06:00",
+  "status": "House passed H.R. 11270 on December 11 at 9:54:22 a.m. CST, 376 yeas to 43 nays (roll call 355). The bill was considered under the closed rule adopted December 10; no amendment removing Section 4102 is recorded in the retrieved House proceedings. Section 4102 in the introduced text moves the general benefit cost share start to October 1, 2029 (FY2030) and uses FY2027 payment error rates for the initial year. Senate passage and enactment remain unverified. Current law remains in force, with a general October 1, 2027 benefit cost share start subject to statutory exceptions; the 75 percent state administrative share is separate.",
   "events": [
     {
       "date": "2026-12-09",
@@ -97,6 +97,73 @@
       "roll_call": 353,
       "yeas": 404,
       "nays": 17
+    },
+    {
+      "date": "2026-12-10",
+      "time": null,
+      "time_basis": "Letter publication date; exact time unknown",
+      "title": "Governors submit joint BBCE comment",
+      "detail": "December 10: a joint governors' letter published by the North Carolina governor's office urges USDA to withdraw its proposed BBCE restriction. The letter describes its signatories as representing 24 states. This is a public regulatory comment position, not a final rule or a measured change in eligibility.",
+      "source": "https://governor.nc.gov/december-10-2026-joint-letter-led-governor-stein-letter-us-department-agriculture"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "08:18:21 CST",
+      "event_at": "2026-12-11T08:18:21-06:00",
+      "time_basis": "House Clerk floor event time converted from Eastern",
+      "title": "House begins consideration of H.R. 11270",
+      "detail": "Consideration under H. Res. 1693.",
+      "source": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "08:18:47 CST",
+      "event_at": "2026-12-11T08:18:47-06:00",
+      "time_basis": "House Clerk floor event time converted from Eastern",
+      "title": "General debate begins",
+      "detail": "House debates the Farm Bill under the closed rule.",
+      "source": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "08:51:08 CST",
+      "event_at": "2026-12-11T08:51:08-06:00",
+      "time_basis": "House Clerk floor event time converted from Eastern",
+      "title": "Debate resumes",
+      "detail": "House resumes consideration.",
+      "source": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "09:27:51 CST",
+      "event_at": "2026-12-11T09:27:51-06:00",
+      "time_basis": "House Clerk floor event time converted from Eastern",
+      "title": "Previous question ordered",
+      "detail": "Ordered pursuant to the rule.",
+      "source": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "09:54:22 CST",
+      "event_at": "2026-12-11T09:54:22-06:00",
+      "time_basis": "House Clerk floor event time converted from Eastern",
+      "title": "House passes Farm Bill",
+      "detail": "Roll call 355: 376 yeas, 43 nays. Senate passage and enactment remain pending.",
+      "source": "https://clerk.house.gov/FloorSummary/ViewFloorActions",
+      "roll_call": 355,
+      "yeas": 376,
+      "nays": 43,
+      "measure": "H.R. 11270",
+      "stage": "House passage"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "09:54:28 CST",
+      "event_at": "2026-12-11T09:54:28-06:00",
+      "time_basis": "House Clerk floor event time converted from Eastern",
+      "title": "Motion to reconsider disposed of",
+      "detail": "Laid on the table without objection.",
+      "source": "https://clerk.house.gov/FloorSummary/ViewFloorActions"
     }
   ],
   "sources": {
@@ -108,14 +175,32 @@
     "agreement": "https://www.agriculture.senate.gov/farm-bill",
     "bill": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270ih/html/BILLS-119hr11270ih.htm",
     "resolution": "https://www.govinfo.gov/content/pkg/BILLS-119hres1693rh/html/BILLS-119hres1693rh.htm",
-    "vote": "https://clerk.house.gov/Votes/2026353?Page=2"
+    "vote": "https://clerk.house.gov/Votes/2026353?Page=2",
+    "section_4102": "https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ffnsa26_01_xml.pdf#page=322",
+    "senate_committee": "https://www.agriculture.senate.gov/farm-bill",
+    "governors_letter": "https://governor.nc.gov/december-10-2026-joint-letter-led-governor-stein-letter-us-department-agriculture"
   },
   "previous_review": {
-    "reviewed_at": "2026-12-09T22:20:00-06:00",
-    "status": "As of December 9, 2026 at 10:20 p.m. CST, Section 4102 remains pending. H. Res. 1693 has been reported by the Rules Committee but not verified as adopted by the House. The December 10 schedule lists the rule for possible consideration. General benefit cost sharing remains October 1, 2027 under current law, subject to exceptions; the proposal would defer the general start to October 1, 2029. Administrative financing is separate. Congress.gov direct retrieval unsuccessful."
+    "reviewed_at": "2026-12-10T17:33:00-06:00",
+    "status": "House adopted H. Res. 1693 by 404 to 17 at 2:55 p.m. CST on December 10. This is adoption of the closed rule, not passage of H.R. 11270. Section 4102 remains in the introduced bill; ordinary floor amendments are not permitted under the adopted rule. Final House passage, Senate passage and enactment have not been verified. Current law retains the general October 1, 2027 benefit cost share start, subject to statutory exceptions. The proposal would begin October 1, 2029, using FY2027 payment error rates for FY2030. Administrative financing remains separate."
   },
   "verification": {
-    "house_floor_latest": "2026-12-10T17:01:25-06:00",
-    "congress_gov": "direct retrieval unsuccessful"
-  }
+    "house_floor_latest": "2026-12-11T09:57:17-06:00",
+    "congress_gov": "direct retrieval unsuccessful",
+    "roll_call_detail": "not available at review",
+    "introduced_section_4102": "pages 322 and 323 visually verified",
+    "engrossed_text": "not independently retrieved",
+    "senate_receipt": "not verified",
+    "senate_passage": "not verified"
+  },
+  "review_history": [
+    {
+      "reviewed_at": "2026-12-10T17:33:00-06:00",
+      "status": "House adopted H. Res. 1693 by 404 to 17 at 2:55 p.m. CST on December 10. This is adoption of the closed rule, not passage of H.R. 11270. Section 4102 remains in the introduced bill; ordinary floor amendments are not permitted under the adopted rule. Final House passage, Senate passage and enactment have not been verified. Current law retains the general October 1, 2027 benefit cost share start, subject to statutory exceptions. The proposal would begin October 1, 2029, using FY2027 payment error rates for FY2030. Administrative financing remains separate.",
+      "verification": {
+        "house_floor_latest": "2026-12-10T17:01:25-06:00",
+        "congress_gov": "direct retrieval unsuccessful"
+      }
+    }
+  ]
 }

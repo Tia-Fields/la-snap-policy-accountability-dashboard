@@ -6,7 +6,7 @@ An interactive policy research dashboard following children's SNAP participation
 
 [Live dashboard](https://tia-fields.github.io/la-snap-policy-accountability-dashboard/) · [Source and calculation ledger](SOURCES.md)
 
-**Last content update** · December 10, 2026 at 5:33 p.m. CST
+**Last content update** · December 11, 2026 at 10:13 a.m. CST
 
 ## Federal policy review of December 9, 2026
 
@@ -170,3 +170,20 @@ House adopted H. Res. 1693 by 404 to 17 at 2:55 p.m. CST on December 10. This is
 * 14:55:24 CST: House adopts closed rule. Roll call 353: 404 yeas, 17 nays. This is not final passage of the Farm Bill.
 
 Official records: [floor](https://clerk.house.gov/FloorSummary/ViewFloorActions) · [rules](https://rules.house.gov/bill/119/hr-11270) · [bill](https://www.govinfo.gov/content/pkg/BILLS-119hr11270ih/html/BILLS-119hr11270ih.htm) · [resolution](https://www.govinfo.gov/content/pkg/BILLS-119hres1693rh/html/BILLS-119hres1693rh.htm) · [vote](https://clerk.house.gov/Votes/2026353?Page=2) · [senate](https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm). House floor records reviewed through 5:01:25 p.m. CST. Congress.gov direct retrieval unsuccessful. No verified final passage. Illustrative fiscal inputs and all observed participation records unchanged.
+
+## Congressional and regulatory watch: December 11, 2026 at 10:13 a.m. CST
+
+House passed H.R. 11270 on December 11 at 9:54:22 a.m. CST, 376 yeas to 43 nays (roll call 355). The bill was considered under the closed rule adopted December 10; no amendment removing Section 4102 is recorded in the retrieved House proceedings. Section 4102 in the introduced text moves the general benefit cost share start to October 1, 2029 (FY2030) and uses FY2027 payment error rates for the initial year. Senate passage and enactment remain unverified. Current law remains in force, with a general October 1, 2027 benefit cost share start subject to statutory exceptions; the 75 percent state administrative share is separate.
+
+* 08:18:21 CST: House begins consideration of H.R. 11270. Consideration under H. Res. 1693.
+* 08:18:47 CST: General debate begins. House debates the Farm Bill under the closed rule.
+* 08:51:08 CST: Debate resumes. House resumes consideration.
+* 09:27:51 CST: Previous question ordered. Ordered pursuant to the rule.
+* 09:54:22 CST: House passes Farm Bill. Roll call 355: 376 yeas, 43 nays. Senate passage and enactment remain pending.
+* 09:54:28 CST: Motion to reconsider disposed of. Laid on the table without objection.
+
+December 10: a joint governors' letter published by the North Carolina governor's office urges USDA to withdraw its proposed BBCE restriction. The letter describes its signatories as representing 24 states. This is a public regulatory comment position, not a final rule or a measured change in eligibility. [Published letter](https://governor.nc.gov/december-10-2026-joint-letter-led-governor-stein-letter-us-department-agriculture).
+
+Illustrative FY2028 exposure remains $226.4 million under current law and $42.3 million under the proposed delay, using unchanged FRAC reference assumptions. The two year benefit cost deferral illustration remains $368.2 million, not realized savings. The official House floor record confirms passage. The separate roll call detail and Congress.gov were inaccessible at review; the engrossed text and Senate receipt were not independently retrieved. The introduced text (pages 322 and 323) and closed rule were verified. No change to existing fiscal inputs or observed participation series.
+
+Official sources: [floor](https://clerk.house.gov/FloorSummary/ViewFloorActions) · [rules](https://rules.house.gov/bill/119/hr-11270) · [section 4102](https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ffnsa26_01_xml.pdf#page=322) · [senate](https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm) · [senate committee](https://www.agriculture.senate.gov/farm-bill) · [governors letter](https://governor.nc.gov/december-10-2026-joint-letter-led-governor-stein-letter-us-department-agriculture).
