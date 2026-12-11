@@ -1,6 +1,6 @@
 {
   "review_date": "2026-12-08",
-  "dashboard_updated_at": "2026-12-11T10:13:00-06:00",
+  "dashboard_updated_at": "2026-12-11T12:52:00-06:00",
   "time_zone": "America/Chicago",
   "baseline_month": "2025-07",
   "implementation": "One reviewed GitHub release updates the display, downloads and evidence. Timestamps are set at release preparation. The reporting period and agency publication date are separate.",
@@ -400,8 +400,8 @@
     }
   },
   "policy_legislative_review": {
-    "reviewed_at": "2026-12-11T10:13:00-06:00",
-    "status": "House passed H.R. 11270; Senate passage and enactment pending",
+    "reviewed_at": "2026-12-11T12:52:00-06:00",
+    "status": "House passed H.R. 11270; Senate action and enactment unverified",
     "agreement_released": "2026-12-06",
     "technical_corrections": "2026-12-08",
     "house_vote": {
@@ -417,7 +417,7 @@
     "proposed_general_benefit_start": "2029-10-01",
     "administrative_state_share": 0.75,
     "administrative_share_effective": "2026-10-01",
-    "summary": "House passed H.R. 11270 on December 11 at 9:54:22 a.m. CST, 376 yeas to 43 nays (roll call 355). The bill was considered under the closed rule adopted December 10; no amendment removing Section 4102 is recorded in the retrieved House proceedings. Section 4102 in the introduced text moves the general benefit cost share start to October 1, 2029 (FY2030) and uses FY2027 payment error rates for the initial year. Senate passage and enactment remain unverified. Current law remains in force, with a general October 1, 2027 benefit cost share start subject to statutory exceptions; the 75 percent state administrative share is separate.",
+    "summary": "House passed H.R. 11270 on December 11 at 9:54:22 a.m. CST, 376 yeas to 43 nays (roll call 355). The House Clerk floor record reconfirms passage under a closed rule. Section 4102 in the introduced text proposes moving the general benefit cost share start to October 1, 2029 (FY2030), using FY2027 payment error rates for the initial year. Senate receipt, passage and enactment are not verified. The December 11 Senate vote 303 concerns cloture on H.R. 1520, not the Farm Bill. Current law retains the general October 1, 2027 start, subject to statutory exceptions. The 75 percent state administrative share is separate and unchanged by the proposed benefit delay.",
     "sources": {
       "agreement": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8297",
       "text": "https://www.agriculture.senate.gov/agricultural-act-of-2026-farm-bill-20",
@@ -432,7 +432,11 @@
       "senate": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
       "section_4102": "https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ffnsa26_01_xml.pdf#page=322",
       "senate_committee": "https://www.agriculture.senate.gov/farm-bill",
-      "governors_letter": "https://governor.nc.gov/december-10-2026-joint-letter-led-governor-stein-letter-us-department-agriculture"
+      "governors_letter": "https://governor.nc.gov/december-10-2026-joint-letter-led-governor-stein-letter-us-department-agriculture",
+      "house_passage_vote": "https://clerk.house.gov/Votes/2026355?Page=1",
+      "senate_floor_log": "https://www.periodicalpress.senate.gov/",
+      "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "independent_corroboration": "https://apnews.com/article/776d9ada83725235ce650b4cb83e5e43"
     },
     "rule_votes": [
       {
@@ -474,7 +478,17 @@
       "measure": "H.R. 11270",
       "stage": "House passage"
     },
-    "verification": "The official House floor record confirms passage. The separate roll call detail and Congress.gov were inaccessible at review; the engrossed text and Senate receipt were not independently retrieved. The introduced text (pages 322 and 323) and closed rule were verified. No change to existing fiscal inputs or observed participation series."
+    "verification": "The House Clerk floor summary reconfirms final passage and reports the conclusion of anticipated legislative business at 10:28:07 a.m. CST. The individual roll call was reported accessible in the 12:35 p.m. monitoring review; repeat retrieval at this review was unsuccessful. The Senate official roll call list shows vote 303 on H.R. 1520; the Senate Agriculture Committee page still lists the negotiated text released December 6 and technical corrections December 8. Congress.gov and the engrossed text were inaccessible. No Senate receipt, passage or enactment was verified. Fiscal assumptions and observed participation data remain unchanged.",
+    "related_senate_proceedings": {
+      "date": "2026-12-11",
+      "measure": "H.R. 1520",
+      "roll_call": 303,
+      "yeas": 85,
+      "nays": 14,
+      "stage": "Cloture invoked",
+      "scope": "Separate continuing resolution, not a Farm Bill milestone",
+      "source": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
+    }
   },
   "research_expansion": {
     "review_date": "2026-12-09",
@@ -484,8 +498,8 @@
     "school_inventory_status": "source located; complete extraction and reconciliation pending"
   },
   "congressional_watch": {
-    "reviewed_at": "2026-12-11T10:13:00-06:00",
-    "status": "House passed H.R. 11270 on December 11 at 9:54:22 a.m. CST, 376 yeas to 43 nays (roll call 355). The bill was considered under the closed rule adopted December 10; no amendment removing Section 4102 is recorded in the retrieved House proceedings. Section 4102 in the introduced text moves the general benefit cost share start to October 1, 2029 (FY2030) and uses FY2027 payment error rates for the initial year. Senate passage and enactment remain unverified. Current law remains in force, with a general October 1, 2027 benefit cost share start subject to statutory exceptions; the 75 percent state administrative share is separate.",
+    "reviewed_at": "2026-12-11T12:52:00-06:00",
+    "status": "House passed H.R. 11270 on December 11 at 9:54:22 a.m. CST, 376 yeas to 43 nays (roll call 355). The House Clerk floor record reconfirms passage under a closed rule. Section 4102 in the introduced text proposes moving the general benefit cost share start to October 1, 2029 (FY2030), using FY2027 payment error rates for the initial year. Senate receipt, passage and enactment are not verified. The December 11 Senate vote 303 concerns cloture on H.R. 1520, not the Farm Bill. Current law retains the general October 1, 2027 start, subject to statutory exceptions. The 75 percent state administrative share is separate and unchanged by the proposed benefit delay.",
     "event_log": "data/congressional-watch.json"
   },
   "regulatory_watch": {

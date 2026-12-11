@@ -6,7 +6,7 @@ An interactive policy research dashboard following children's SNAP participation
 
 [Live dashboard](https://tia-fields.github.io/la-snap-policy-accountability-dashboard/) · [Source and calculation ledger](SOURCES.md)
 
-**Last content update** · December 11, 2026 at 10:13 a.m. CST
+**Last content update** · December 11, 2026 at 12:52 p.m. CST
 
 ## Federal policy review of December 9, 2026
 
@@ -187,3 +187,14 @@ December 10: a joint governors' letter published by the North Carolina governor'
 Illustrative FY2028 exposure remains $226.4 million under current law and $42.3 million under the proposed delay, using unchanged FRAC reference assumptions. The two year benefit cost deferral illustration remains $368.2 million, not realized savings. The official House floor record confirms passage. The separate roll call detail and Congress.gov were inaccessible at review; the engrossed text and Senate receipt were not independently retrieved. The introduced text (pages 322 and 323) and closed rule were verified. No change to existing fiscal inputs or observed participation series.
 
 Official sources: [floor](https://clerk.house.gov/FloorSummary/ViewFloorActions) · [rules](https://rules.house.gov/bill/119/hr-11270) · [section 4102](https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ffnsa26_01_xml.pdf#page=322) · [senate](https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm) · [senate committee](https://www.agriculture.senate.gov/farm-bill) · [governors letter](https://governor.nc.gov/december-10-2026-joint-letter-led-governor-stein-letter-us-department-agriculture).
+
+
+## Congressional status refresh: December 11, 2026 at 12:52 p.m. CST
+
+House passed H.R. 11270 on December 11 at 9:54:22 a.m. CST, 376 yeas to 43 nays (roll call 355). The House Clerk floor record reconfirms passage under a closed rule. Section 4102 in the introduced text proposes moving the general benefit cost share start to October 1, 2029 (FY2030), using FY2027 payment error rates for the initial year. Senate receipt, passage and enactment are not verified. The December 11 Senate vote 303 concerns cloture on H.R. 1520, not the Farm Bill. Current law retains the general October 1, 2027 start, subject to statutory exceptions. The 75 percent state administrative share is separate and unchanged by the proposed benefit delay.
+
+The House Clerk floor summary reconfirms final passage and reports the conclusion of anticipated legislative business at 10:28:07 a.m. CST. The individual roll call was reported accessible in the 12:35 p.m. monitoring review; repeat retrieval at this review was unsuccessful. The Senate official roll call list shows vote 303 on H.R. 1520; the Senate Agriculture Committee page still lists the negotiated text released December 6 and technical corrections December 8. Congress.gov and the engrossed text were inaccessible. No Senate receipt, passage or enactment was verified. Fiscal assumptions and observed participation data remain unchanged.
+
+The proposed delay remains conditional on enactment. FY2028 illustrative exposure remains $226.4 million under current law and $42.3 million under the proposed delay; the two year benefit cost deferral illustration remains $368.2 million, not realized savings. The proposal does not itself reverse existing eligibility restrictions or restore lost benefits. No participant count is presented as a guaranteed number of households protected.
+
+Sources: [House proceedings](https://clerk.house.gov/FloorSummary/ViewFloorActions) · [House roll call 355](https://clerk.house.gov/Votes/2026355?Page=1) · [Senate roll calls](https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm) · [Senate floor log](https://www.periodicalpress.senate.gov/) · [Senate Agriculture Committee](https://www.agriculture.senate.gov/farm-bill) · [Congress.gov bill record](https://www.congress.gov/bill/119th-congress/house-bill/11270) · [Associated Press corroboration](https://apnews.com/article/776d9ada83725235ce650b4cb83e5e43).
