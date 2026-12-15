@@ -1,0 +1,137 @@
+[
+  {
+    "id": "enactment",
+    "date": "2025-07-04",
+    "display_date": "July 4, 2025",
+    "title": "H.R. 1 becomes law",
+    "level": "Federal",
+    "category": "Legislation",
+    "summary": "Congress enacted changes to SNAP through Public Law 119-21.",
+    "verifiable_impact": "The law sets separate schedules for state contributions to administrative costs and benefits. The dashboard uses July 2025 as Louisiana’s comparison month.",
+    "source_citation": {
+      "organization": "U.S. Government Publishing Office",
+      "title": "Public Law 119-21",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    }
+  },
+  {
+    "id": "transfer",
+    "date": "2025-10-01",
+    "display_date": "October 1, 2025",
+    "title": "Louisiana transfers SNAP administration to LDH",
+    "level": "Louisiana",
+    "category": "Administrative / Error Rate",
+    "summary": "The Louisiana Department of Health (LDH) took over SNAP from the Department of Children and Family Services.",
+    "verifiable_impact": "Federal FY2025 ended the day before the transfer. Its quality control results cover the prior agency’s administration.",
+    "source_citation": {
+      "organization": "Louisiana Department of Health",
+      "title": "SNAP transition to LDH",
+      "url": "https://ldh.la.gov/news/snap-to-ldh"
+    }
+  },
+  {
+    "id": "work-rules",
+    "date": "2025-11-01",
+    "display_date": "November 1, 2025",
+    "title": "Work requirements expand in Louisiana",
+    "level": "Both",
+    "category": "Eligibility",
+    "summary": "Louisiana expanded the age range subject to the federal time limit for able-bodied adults without dependents.",
+    "verifiable_impact": "LDH applied the change to applicable applications and redeterminations. Monthly participation figures alone cannot establish how many people lost eligibility under this rule.",
+    "source_citation": {
+      "organization": "Louisiana Department of Health",
+      "title": "SNAP work rules and time limits",
+      "url": "https://www.ldh.la.gov/page/abawd"
+    }
+  },
+  {
+    "id": "time-limit",
+    "date": "2026-04-01",
+    "display_date": "April 1, 2026",
+    "title": "Louisiana begins a new time limit period",
+    "level": "Louisiana",
+    "category": "Eligibility",
+    "summary": "LDH began a new 36-month period for the SNAP time limit.",
+    "verifiable_impact": "The period runs through March 2029. It defines the window for counting months subject to the limit.",
+    "source_citation": {
+      "organization": "Louisiana Department of Health",
+      "title": "SNAP work rules and time limits",
+      "url": "https://www.ldh.la.gov/page/abawd"
+    }
+  },
+  {
+    "id": "per",
+    "date": "2026-06-24",
+    "display_date": "June 24, 2026",
+    "title": "Louisiana payment error rate reaches 8.14%",
+    "level": "Louisiana",
+    "category": "Administrative / Error Rate",
+    "summary": "USDA certified a federal FY2025 payment error rate (PER) of 8.14% for Louisiana.",
+    "verifiable_impact": "Overpayments accounted for 6.84 percentage points and underpayments for 1.30. The rate measures erroneous benefit dollars and determines the applicable benefit cost share.",
+    "source_citation": {
+      "organization": "USDA Food and Nutrition Service",
+      "title": "FY2025 SNAP quality control · PER",
+      "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-per.pdf"
+    }
+  },
+  {
+    "id": "caper",
+    "date": "2026-06-24",
+    "display_date": "June 24, 2026",
+    "title": "Louisiana case and procedural error rate reaches 30.51%",
+    "level": "Louisiana",
+    "category": "Administrative / Error Rate",
+    "summary": "USDA reported a federal FY2025 case and procedural error rate (CAPER) of 30.51% for Louisiana.",
+    "verifiable_impact": "CAPER covers denials, terminations, suspensions and required procedures, including notices. It does not determine the state benefit cost share.",
+    "source_citation": {
+      "organization": "USDA Food and Nutrition Service",
+      "title": "FY2025 SNAP quality control · CAPER",
+      "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-caper.pdf"
+    }
+  },
+  {
+    "id": "administration",
+    "date": "2026-10-01",
+    "display_date": "October 1, 2026",
+    "title": "State administrative share rises to 75%",
+    "level": "Both",
+    "category": "Fiscal Impact",
+    "summary": "Section 10106 changed the financing of SNAP administration at the start of federal FY2027.",
+    "verifiable_impact": "Louisiana now pays 75% of administrative costs. This percentage applies separately from the payment error rate schedule for benefits.",
+    "source_citation": {
+      "organization": "U.S. Government Publishing Office",
+      "title": "Public Law 119-21",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    }
+  },
+  {
+    "id": "benefit-share",
+    "date": "2027-10-01",
+    "display_date": "October 1, 2027",
+    "title": "Scheduled start of state benefit cost sharing",
+    "level": "Both",
+    "category": "Fiscal Impact",
+    "summary": "Section 10105 generally starts benefit sharing in federal FY2028, subject to statutory exceptions. States may select their FY2025 or FY2026 PER for the first year.",
+    "verifiable_impact": "A PER below 6% yields a 0% share. From 6% to below 8%, the share is 5%. From 8% to below 10%, it is 10%. At 10% or above, it is 15%. Selecting Louisiana’s FY2025 PER of 8.14% would imply a 10% share. Actual costs depend on the selected rate and benefits issued.",
+    "source_citation": {
+      "organization": "U.S. Government Publishing Office",
+      "title": "Public Law 119-21",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    }
+  },
+  {
+    "id": "snap-ed",
+    "date": "TODO_VERIFY",
+    "display_date": "Date pending verification",
+    "title": "SNAP-Ed elimination · pending verification",
+    "level": "Federal",
+    "category": "Legislation",
+    "summary": "TODO_VERIFY — Confirm the statutory provision and effective date for SNAP-Ed.",
+    "verifiable_impact": "TODO_VERIFY — Verify the funding change and Louisiana implementation before reporting an impact.",
+    "source_citation": {
+      "organization": "TODO_VERIFY",
+      "title": "TODO_VERIFY",
+      "url": "TODO_VERIFY"
+    }
+  }
+]

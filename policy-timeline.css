@@ -1,0 +1,16 @@
+#policy-story {margin-top:1.5rem;overflow-wrap:anywhere}
+#policy-story .field {min-width:0}
+#policy-story select {border-color:var(--green)}
+#policy-story .button:disabled {background:var(--muted);cursor:default}
+#story-next {margin-left:.6rem}
+#story-detail {
+  margin-top:1rem;
+  padding:clamp(.9rem,2vw,1.5rem);
+  border-left:4px solid var(--green);
+  background:var(--tint);
+}
+#story-detail h4 {margin:.5rem 0;font:700 1.4rem/1.25 var(--reading)}
+#story-meta,#story-detail .source {color:var(--green)}
+@media print {
+  #policy-story .field,#story-status {display:none}
+}

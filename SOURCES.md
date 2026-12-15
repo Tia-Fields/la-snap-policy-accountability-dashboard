@@ -356,6 +356,12 @@ A closure does not itself lower the payment error rate. As an analytical possibi
 
 The next normal deadline is **June 30, 2027 for FY2026 rates** under 7 CFR 275.23(c). The regulation allows a delay where late state data prevent calculation; this is not a guaranteed publication date. Exact annual inputs, definitions, sources, and comparison limits are recorded in [data/payment-accuracy.json](data/payment-accuracy.json).
 
+### Policy Story Timeline
+
+[Timeline data](data/hr1-timeline.json) uses the dates below and the June 24, 2026 USDA tables in [payment accuracy data](data/payment-accuracy.json). [Public Law 119-21](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm) governs benefit sharing (§10105) and administration (§10106). [LDH’s transition announcement](https://ldh.la.gov/news/snap-to-ldh) and [work rules](https://www.ldh.la.gov/page/abawd) document Louisiana implementation. [USDA PER](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-per.pdf) determines the benefit share band. [CAPER](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-caper.pdf) measures case actions and procedures.
+
+The timeline uses publication dates for quality control results. Monthly participation and issuance remain descriptive series. **TODO_VERIFY** — Confirm the SNAP-Ed provision, effective date, Louisiana impact and primary citation before assigning a date.
+
 ### Public timeline sources
 
 | Event | Date | Public source |
