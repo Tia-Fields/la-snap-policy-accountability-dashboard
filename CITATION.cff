@@ -1,7 +1,9 @@
 cff-version: 1.2.0
 message: >-
-  Cite the dashboard by author, title, version and URL. When quoting a figure,
-  include the observation period and cite the originating source.
+  Credit Tia Fields, Safety Net Policy Analyst at Invest in Louisiana, for
+  dashboard development, coding, research and policy analysis. Cite the title,
+  version and URL. When quoting a figure, include the observation period
+  and cite the originating source.
 type: software
 title: Louisiana SNAP Policy Accountability Dashboard
 authors:

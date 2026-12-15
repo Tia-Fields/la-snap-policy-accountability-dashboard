@@ -1,5 +1,7 @@
 # Data Sources, Methodology, and Lineage
 
+Dashboard development, coding, research and policy analysis by **Tia Fields**, Safety Net Policy Analyst at Invest in Louisiana. The sources below identify the agencies and publishers responsible for the underlying data.
+
 ## Louisiana SNAP evidence as of December 15, 2026
 
 **How often do eligible households lose SNAP during renewal, and how can Louisiana improve payment accuracy?** The available totals describe separate outcomes. They cannot establish why any household left SNAP.

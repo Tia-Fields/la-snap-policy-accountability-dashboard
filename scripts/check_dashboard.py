@@ -90,6 +90,15 @@ class Dashboard(HTMLParser):
 def main():
     source = read('index.html')
     doc = Dashboard(source)
+    # Keep the full byline in the opening view, independent of the footer.
+    opening = source.split('id="overview"', 1)[1].split('<h1', 1)[0]
+    byline = re.search(r'<p class="byline">(.*?)</p>', opening, re.S)
+    assert byline, 'Restore the visible author credit above the headline.'
+    credit = ' '.join(re.sub(r'<[^>]*>', '', byline.group(1)).split())
+    assert credit == ('Dashboard development, coding, research and policy analysis by '
+                      'Tia Fields, Safety Net Policy Analyst at Invest in Louisiana.')
+    assert '<meta name="author" content="Tia Fields">' in source
+    assert 'given-names: Tia' in read('CITATION.cff') and 'family-names: Fields' in read('CITATION.cff')
     assert doc.sections == ['overview', 'policy', 'children', 'drivers', 'error-rate',
                             'legislative-intelligence', 'usda-monthly', 'school-nutrition', 'methodology']
     assert doc.depth == 0 and len(set(doc.ids)) == len(doc.ids)

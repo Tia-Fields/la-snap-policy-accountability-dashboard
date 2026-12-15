@@ -2,7 +2,9 @@
 
 [Public dashboard](https://tia-fields.github.io/la-snap-policy-accountability-dashboard/) · [Evidence and methods](SOURCES.md) · [Citation](CITATION.cff)
 
-Prepared by Tia Fields, Safety Net Policy Analyst, Invest in Louisiana. Evidence review dated December 15, 2026.
+Dashboard development, coding, research and policy analysis by **Tia Fields**, Safety Net Policy Analyst at Invest in Louisiana.
+
+Evidence review dated December 15, 2026.
 
 Louisiana counted **82,959 fewer children receiving SNAP** in October 2026 than in July 2025. Of 322,048 closure events across all ages effective August 2025 through July 2026, 242,560 carried procedural codes. These totals cannot identify which children left because of paperwork, how long households waited for benefits, or whether churn changed payment accuracy.
 
