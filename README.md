@@ -50,6 +50,16 @@ The public page uses statewide measures. The former map address redirects to sta
 * [December 2025 district archive](archive/legislative-districts-2025-12.geojson) retains the original records and display geometry from [the prior page](https://github.com/Tia-Fields/la-snap-policy-accountability-dashboard/blob/2f2d57ca822139eac56b52f09877d6eb827e6a82/index.html). Each chamber separately totals 710,588 recipients, 45,484 below the statewide 756,072. Never add the chambers. The December statewide observation remains in the monthly series.
 * The [House boundaries](la-house-districts.json), [Senate boundaries](la-senate-districts.json) and [crosswalk](data/district-parishes.json) remain unchanged. The former geographic scripts and stylesheet are inert. The complete [previous map page](https://github.com/Tia-Fields/la-snap-policy-accountability-dashboard/blob/2f2d57ca822139eac56b52f09877d6eb827e6a82/parish-arcgis.html) remains in Git history.
 
+## Website integration
+
+The [Invest in Louisiana homepage](https://investlouisiana.org/) and [report layout](https://investlouisiana.org/guide-to-the-nov-3-constitutional-amendments/) guide the visual treatment. The [primary wordmark](IIL-Logo-Primary-FullColor-Website.svg) comes from the [official website header](https://investlouisiana.org/wp-content/uploads/2026/02/IIL-Logo-Primary-FullColor-Website.svg). The secondary logo remains the social preview. Both belong to Invest in Louisiana.
+
+The [stylesheet](dashboard.css) defines the palette and type families at the top. Antonio sets navigation, section labels and report headings. Hind sets card headlines, article text, charts and tables. The local Latin fonts come from Fontsource for [Antonio](https://github.com/fontsource/font-files/tree/main/fonts/variable/antonio/files) and [Hind](https://github.com/fontsource/font-files/tree/main/fonts/google/hind/files). Retain both SIL Open Font License notices with the files, [Antonio](fonts/OFL-Antonio.txt) and [Hind](fonts/OFL-Hind.txt).
+
+Keep the compact Tia Fields credit above the headline and preserve equal styling for all four contributions. The byline uses the report template’s Mr Eaves XL Modern Narrow family when available through the host theme, then Verdana, Arial and sans serif. This package includes no Adobe kit. Keep the local fonts directory next to the stylesheet. When changing CSS, refresh the stylesheet version in index.html.
+
+For the simplest integration, serve this folder as its own static page. If integrating into a CMS theme, isolate the dashboard styles from global site rules and avoid duplicating the site header. Keep the section anchors, navigation controls and script references together. Check the print view, navigation and both calculators after integration.
+
 ## Review and maintenance
 
 Open the repository root index.html directly or serve this directory as a static site. The page uses local CSS, JavaScript, logo and embedded charts. No build system, external script, credentials or live data requests are required. All key figures and comparison tables work without JavaScript. Online sources require an internet connection.
