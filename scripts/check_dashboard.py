@@ -95,8 +95,12 @@ def main():
     byline = re.search(r'<p class="byline">(.*?)</p>', opening, re.S)
     assert byline, 'Restore the visible author credit above the headline.'
     credit = ' '.join(re.sub(r'<[^>]*>', '', byline.group(1)).split())
-    assert credit == ('Dashboard development, coding, research and policy analysis by '
-                      'Tia Fields, Safety Net Policy Analyst at Invest in Louisiana.')
+    assert credit.startswith('By Tia Fields, Safety Net Policy Analyst at Invest in Louisiana ')
+    contributions = ['Development and coding', 'Research', 'Policy analysis', 'Spatial analysis']
+    assert credit.endswith(' · '.join(contributions))
+    for field in contributions:
+        assert '<span>' + field + '</span>' in byline.group(1)
+        assert field.lower() in ' '.join(read('CITATION.cff').lower().split())
     assert '<meta name="author" content="Tia Fields">' in source
     assert 'given-names: Tia' in read('CITATION.cff') and 'family-names: Fields' in read('CITATION.cff')
     assert doc.sections == ['overview', 'policy', 'children', 'drivers', 'error-rate',

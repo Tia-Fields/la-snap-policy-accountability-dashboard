@@ -2,7 +2,7 @@
 
 [Public dashboard](https://tia-fields.github.io/la-snap-policy-accountability-dashboard/) · [Evidence and methods](SOURCES.md) · [Citation](CITATION.cff)
 
-Dashboard development, coding, research and policy analysis by **Tia Fields**, Safety Net Policy Analyst at Invest in Louisiana.
+Dashboard development and coding, research, policy analysis and spatial analysis by **Tia Fields**, Safety Net Policy Analyst at Invest in Louisiana.
 
 Evidence review dated December 15, 2026.
 

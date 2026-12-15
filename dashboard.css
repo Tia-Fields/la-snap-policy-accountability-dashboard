@@ -45,9 +45,14 @@ nav a[aria-current]::after {content:"";position:absolute;inset:auto 0 0;height:3
 .menu {display:none}
 .hero {background:var(--pine);color:white;padding:clamp(26px,2.7vw,40px) 0 clamp(28px,3vw,44px)}
 .kicker {margin-bottom:.46rem}
-.byline {font-size:1rem;color:#e2f3ec;line-height:1.45;margin:0 0 1.05rem}
-.byline-author {white-space:nowrap}
-.hero .byline strong {color:#fff;font-size:1.1em;font-weight:750}
+.byline {display:flex;align-items:baseline;flex-wrap:wrap;gap:.22rem 1rem;margin:0 0 1.05rem;font-size:.875rem;line-height:1.4;color:#e2f3ec}
+.byline-author strong {white-space:nowrap;font-size:1.04em;font-weight:700}
+.byline-work {border-left:1px solid #80b6a6;padding-left:1rem;font-weight:400}
+.byline-work span {font:inherit}
+@media (max-width:1120px) {
+  .byline {display:block}
+  .byline-work {display:block;padding:0;border:0;margin-top:.18rem}
+}
 .eyebrow,.reviewed {display:flex;gap:.65rem;align-items:center}
 .eyebrow {font-size:.75rem;line-height:1.4;font-weight:750;letter-spacing:.13em;text-transform:uppercase;color:var(--link)}
 .eyebrow::before {content:"";display:block;width:25px;height:3px;flex:none;background:#ed8426}
@@ -175,7 +180,7 @@ input,select {display:block;background:white;border-radius:6px;border:1px solid 
 .votes time,.votes a {font-weight:600;font-size:.92rem}
 .votes p {margin:.22rem 0 .4rem}
 .timeline {line-height:1.62}
-footer {background:var(--pine);color:#c9e4d8;font-size:.91rem;padding:2rem 0}
+footer {background:var(--pine);color:#c9e4d8;font-size:.875rem;padding:2rem 0}
 footer strong,footer a {color:white}
 
 @media (max-width:1130px) {
@@ -226,8 +231,8 @@ footer strong,footer a {color:white}
   .hero-grid,.question,.grid-3,.grid-2 {grid-template-columns:minmax(0,1fr);gap:1rem}
   .hero {padding:1.4rem 0}
   .kicker {display:block;margin-bottom:.62rem}
-  .byline {font-size:.94rem;margin-bottom:1rem}
-  .hero .byline strong {font-size:1.12em}
+  .byline {font-size:.84375rem;margin-bottom:1rem;text-wrap:pretty}
+  .byline-work {margin-top:.28rem}
   .hero .eyebrow {font-size:.66rem;letter-spacing:.09em}
   .hero .eyebrow::before {width:17px}
   .reviewed {margin-top:.45rem;font-size:.76rem}
@@ -265,6 +270,11 @@ footer strong,footer a {color:white}
   .votes time {font-size:.84rem}
   .definitions h3 {font-size:1.88rem}
 }
+@media (max-width:555px) {
+  .byline-author .role {display:block}
+  .byline-author .separator,.byline-work .separator {display:none}
+  .byline-work .pair {display:block}
+}
 @media (max-width:410px) {
   .print,.menu {font-size:.82rem;padding:.5em .6em}
   .trend figcaption {font-size:.865rem}
@@ -293,7 +303,8 @@ footer strong,footer a {color:white}
   .print,.menu,nav,.button,.skip,.trend a,.pillars a,.tip,footer a {display:none!important}
   .hero,footer {background:white;color:var(--ink);padding:1rem 0}
   .hero *,footer * {color:var(--ink)!important}
-  .byline {break-inside:avoid;break-after:avoid}
+  .byline {break-inside:avoid;break-after:avoid;font-size:10pt;display:block}
+  .byline-work {display:block;padding:0;border:0}
   .hero {--linechart:#00674d;--second:#a34b0a}
   .series text,.series .endpoint {fill:var(--ink)}
   .series .guide {stroke:#628278}

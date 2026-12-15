@@ -1,6 +1,6 @@
 # Data Sources, Methodology, and Lineage
 
-Dashboard development, coding, research and policy analysis by **Tia Fields**, Safety Net Policy Analyst at Invest in Louisiana. The sources below identify the agencies and publishers responsible for the underlying data.
+Dashboard development and coding, research, policy analysis and spatial analysis by **Tia Fields**, Safety Net Policy Analyst at Invest in Louisiana. The sources below identify the agencies and publishers responsible for the underlying data.
 
 ## Louisiana SNAP evidence as of December 15, 2026
 
