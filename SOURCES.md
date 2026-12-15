@@ -2,7 +2,23 @@
 
 This document identifies the source, calculation method, and limitations of the figures presented in the Louisiana SNAP Child Impact Dashboard. Its purpose is to make the analysis auditable. A reader, policymaker, researcher, or journalist should be able to distinguish between figures published directly by government agencies, figures calculated from published data, and estimates or contextual analysis produced by outside organizations.
 
-**Last content update** · December 11, 2026 at 12:52 p.m. CST
+**Last content update** · December 15, 2026
+
+## USDA September 2026 state tables (verified December 15, 2026)
+
+The three original USDA state tables are dated December 11, 2026. The release index retrieved still showed August; the original PDFs independently establish the September figures. August status changed from initial to preliminary, with the same Louisiana values. September is initial. Both months may undergo significant revision, and figures may include disaster assistance.
+
+| Louisiana measure | September 2025 | August 2026 | September 2026 | Monthly change | Annual change |
+|---|---:|---:|---:|---:|---:|
+| Participants | 782,139 | 616,299 | 648,957 | +5.3% | -17.0% |
+| Households | 386,514 | 309,488 | 322,798 | +4.3% | -16.5% |
+| Benefits | $144,114,763 | $119,414,859 | $121,473,598 | +1.7% | -15.7% |
+
+Monthly changes: 32,658 people, 13,310 households and $2,058,739 more benefits. Annual declines: 133,182 people, 63,716 households and $22,641,165 in benefits. Changes compare USDA observations only and percentages divide the difference by the earlier observation. September LDH reports 651,543 people, 324,244 households and $121,397,294 in benefits. LDH exceeds USDA by 2,586 people and 1,446 households; USDA exceeds LDH benefits by $76,304. Published scopes differ; the reason for the gaps remains unresolved. The federal data do not provide child counts and do not replace the October state series or revise parish or closure observations.
+
+Original sources: [persons](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-12.pdf) · [households](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-12.pdf) · [benefits](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-12.pdf). [Structured snapshot](data/current-snapshot.json).
+
+
 
 ## Federal policy review of December 9, 2026
 
@@ -48,7 +64,7 @@ July through September dollars are shown at the whole dollar precision of the ea
 
 A percentage change divides the difference by the earlier month's count. Children account for 82,959 divided by 184,696, or 44.9% of the net decline since July 2025. CBPP publishes this share as 45% and both participation declines as 23%. The download provides monthly counts for reproduction at a different precision. The decline between July 2025 and June 2026 remains 82,064 children. Movements between months measure net changes in caseload. The data do not follow individuals across benefit months.
 
-For the same July and August 2026 months, LDH reports 1,276 and 3,877 more people than USDA, respectively, and 639 and 1,853 more households. Federal issuance exceeds the rounded state amounts by $576,019 in July and $2,744,012 in August. USDA classifies July as preliminary and August as initial. Differences in timing or coverage require agency confirmation before reconciling the series. [Federal persons](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-11.pdf) · [Federal households](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-11.pdf) · [Federal benefits](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-11.pdf)
+For the same July and August 2026 months, LDH reports 1,276 and 3,877 more people than USDA, respectively, and 639 and 1,853 more households. Federal issuance exceeds the rounded state amounts by $576,019 in July and $2,744,012 in August. In the November 13 release USDA classified July as preliminary and August as initial; the December 11 release moves August to preliminary. Differences in timing or coverage require agency confirmation before reconciling the series. [Federal persons](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-11.pdf) · [Federal households](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-11.pdf) · [Federal benefits](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-11.pdf)
 
 The first four months of state FY2027 total approximately $471.2 million in recipient benefits. The same four months a year earlier totaled $591,127,999.08 using the fiscal summary's cents. The decline was approximately $119.9 million, or 20.3%. Annualizing the observed four month amount and applying a hypothetical 10% benefit share gives approximately $141.36 million. The calculation multiplies four months of issuance by three and then by 0.10. It assumes the same average monthly issuance for the other eight months and covers benefit costs only.
 
@@ -99,7 +115,7 @@ Summing the three months in each column gives a decline of $88,613,895 divided b
 
 ### Louisiana observations in the USDA release
 
-USDA updated its state tables on November 19, 2026, using data as of November 13. July moved from initial to preliminary with the same Louisiana values as the October release. August is the new observation. Both months are subject to revision, and USDA says the figures may include disaster assistance. [USDA monthly release index](https://fns-prod.azureedge.us/pd/supplemental-nutrition-assistance-program-snap).
+USDA updated its state tables on November 19, 2026, using data as of November 13. July moved from initial to preliminary with the same Louisiana values as the October release. August was the new observation in that release. Both months are subject to revision, and USDA says the figures may include disaster assistance. [USDA monthly release index](https://fns-prod.azureedge.us/pd/supplemental-nutrition-assistance-program-snap).
 
 | Louisiana measure | July 2026, preliminary | August 2026, initial | July to August change |
 | :--- | ---: | ---: | :--- |
@@ -641,7 +657,7 @@ Where a newer government source supersedes a preliminary estimate or earlier rep
 
 **Statewide participation.** Monthly records cover July 2025 through October 2026. Original LDH age records and parish observations extend through June. Statewide child counts for July through October come from state agency data published by CBPP. LDH's original statewide fiscal records verify all age recipients, households, households with earnings and recipient benefits through October.
 
-**Other reporting periods.** LDH's closure analysis spans effective August 2025 through July 2026. USDA's latest verified monthly Louisiana release covers August 2026. The latest certified Louisiana PER and CAPER are for federal FY2025. The ordinary FY2026 rate publication deadline is June 30, 2027, subject to the late state data exception. Census context uses the 2025 ACS one year estimates released October 29, 2026. The district benefit month is December 2025.
+**Other reporting periods.** LDH's closure analysis spans effective August 2025 through July 2026. USDA's latest verified monthly Louisiana release covers September 2026. The latest certified Louisiana PER and CAPER are for federal FY2025. The ordinary FY2026 rate publication deadline is June 30, 2027, subject to the late state data exception. Census context uses the 2025 ACS one year estimates released October 29, 2026. The district benefit month is December 2025.
 
 **Latest source and content review** · December 8, 2026 at 8:03 a.m. CST. Use the separate reporting month or fiscal year with each figure.
 
