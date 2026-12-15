@@ -6,7 +6,23 @@ An interactive policy research dashboard following children's SNAP participation
 
 [Live dashboard](https://tia-fields.github.io/la-snap-policy-accountability-dashboard/) · [Source and calculation ledger](SOURCES.md)
 
-**Last content update** · December 11, 2026 at 12:52 p.m. CST
+**Last content update** · December 15, 2026
+
+## USDA September 2026 state tables (verified December 15, 2026)
+
+The three original USDA state tables are dated December 11, 2026. The release index retrieved still showed August; the original PDFs independently establish the September figures. August status changed from initial to preliminary, with the same Louisiana values. September is initial. Both months may undergo significant revision, and figures may include disaster assistance.
+
+| Louisiana measure | September 2025 | August 2026 | September 2026 | Monthly change | Annual change |
+|---|---:|---:|---:|---:|---:|
+| Participants | 782,139 | 616,299 | 648,957 | +5.3% | -17.0% |
+| Households | 386,514 | 309,488 | 322,798 | +4.3% | -16.5% |
+| Benefits | $144,114,763 | $119,414,859 | $121,473,598 | +1.7% | -15.7% |
+
+Monthly changes: 32,658 people, 13,310 households and $2,058,739 more benefits. Annual declines: 133,182 people, 63,716 households and $22,641,165 in benefits. Changes compare USDA observations only and percentages divide the difference by the earlier observation. September LDH reports 651,543 people, 324,244 households and $121,397,294 in benefits. LDH exceeds USDA by 2,586 people and 1,446 households; USDA exceeds LDH benefits by $76,304. Published scopes differ; the reason for the gaps remains unresolved. The federal data do not provide child counts and do not replace the October state series or revise parish or closure observations.
+
+Original sources: [persons](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-12.pdf) · [households](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-12.pdf) · [benefits](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-12.pdf). [Structured snapshot](data/current-snapshot.json).
+
+
 
 ## Federal policy review of December 9, 2026
 
@@ -37,7 +53,7 @@ July 2025 is the baseline. H.R. 1 was enacted July 4, 2025, and its provisions h
 | Statewide children under 18 | October 2026. LDH age report through June, then state agency counts published by CBPP. |
 | Statewide recipients, households, households with earnings and benefit issuance | October 2026. LDH state fiscal year 2027 totals. |
 | Parish children, adults and recipients | June 2026. Twelve original monthly observations per parish. |
-| USDA all age monthly snapshot | August 2026, initial and subject to revision. |
+| USDA all age monthly snapshot | September 2026, initial and subject to revision. |
 | LDH closure reasons | June 2026 report, with closures effective July 2026. |
 | LDH renewal outcomes | June 2026 dispositions. |
 | Legislative district cases, recipients and benefits | December 2025 benefit month. |
@@ -66,7 +82,7 @@ This replaces the former fixed denominator SNAP chart. An expandable note cross 
 
 The November 24 CBPP tracker rounds Louisiana's child and total participation declines to 23% each and the child share of the decline to 45%. The workbook provides exact monthly counts, which the dashboard uses to calculate percentages to one decimal place. [CBPP tracker, Louisiana row](https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-republican-megabill) · [Workbook](https://snaptracker.apps.cbpp.org/data/downloadable_data.xlsx)
 
-The USDA snapshot records **616,299 people**, **309,488 households** and **$119,414,859 in benefits** in August 2026. USDA labels July preliminary and August initial. LDH's August figures are 620,176 people and 311,341 households. Users should compare observations from the same agency when measuring a monthly change. [Release records](data/current-snapshot.json)
+The USDA snapshot records **648,957 people**, **322,798 households** and **$121,473,598 in benefits** in September 2026. USDA labels August preliminary and September initial. LDH’s September figures are 651,543 people and 324,244 households. Compare observations from the same agency when measuring change. [Release records](data/current-snapshot.json)
 
 ## Louisiana households and benefit issuance
 
