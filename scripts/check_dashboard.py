@@ -3,6 +3,7 @@ import csv
 import json
 import re
 from collections import Counter
+from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -87,7 +88,39 @@ class Dashboard(HTMLParser):
             self.in_table = False
 
 
+def check_policy_timeline():
+    entries = facts('data/hr1-timeline.json')
+    ledger = read('SOURCES.md')
+    by_id = {entry['id']: entry for entry in entries}
+    assert len(by_id) == len(entries)
+    for entry in entries:
+        for field in ('id', 'date', 'display_date', 'title', 'summary', 'verifiable_impact'):
+            assert entry[field].strip(), (entry['id'], field)
+        assert entry['level'] in ('Federal', 'Louisiana', 'Both')
+        assert entry['category'] in ('Legislation', 'Fiscal Impact', 'Administrative / Error Rate', 'Eligibility')
+        citation = entry['source_citation']
+        assert all(citation[k].strip() for k in ('organization', 'title', 'url'))
+        if entry['date'] == 'TODO_VERIFY':
+            assert 'TODO_VERIFY' in entry['summary'] and citation['url'] == 'TODO_VERIFY'
+            continue
+        day = date.fromisoformat(entry['date'])
+        assert entry['display_date'] == f'{day:%B} {day.day}, {day.year}'
+        assert citation['url'].startswith('https://') and citation['url'] in ledger
+
+    rates = next(row for row in facts('data/payment-accuracy.json')['rows']
+                 if row['federal_fiscal_year'] == 2025)
+    for code in ('per', 'caper'):
+        value = rates[f'louisiana_{code}_pct']
+        assert f'{value:.2f}%' in by_id[code]['summary']
+    assert by_id['administration']['date'] == '2026-10-01'
+    assert '75%' in by_id['administration']['title']
+    assert by_id['benefit-share']['date'] == '2027-10-01'
+    assert f"{rates['louisiana_per_pct']:.2f}%" in by_id['benefit-share']['verifiable_impact']
+    print('Checked', len(entries), 'policy milestones against the ledger and FY2025 rates.')
+
+
 def main():
+    check_policy_timeline()
     source = read('index.html')
     doc = Dashboard(source)
     # Keep the full byline in the opening view, independent of the footer.

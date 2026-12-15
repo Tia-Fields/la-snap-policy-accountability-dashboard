@@ -20,6 +20,8 @@
   <link rel="preload" href="fonts/antonio.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/hind-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="dashboard.css?v=2b4922006b">
+  <link rel="stylesheet" href="policy-timeline.css">
+  <script src="policy-timeline.js" defer></script>
   <script src="dashboard.js" defer></script>
   <script src="fiscal-simulator.js" defer></script>
   <script src="cep-exposure.js" defer></script>
@@ -468,6 +470,36 @@
         <li><time datetime="2026-12-15">Dec 15, 2026</time><div><strong>Final Senate passage and enactment pending verification</strong><p>The Senate schedule concerns the motion to proceed. Until a change becomes law, the dashboard uses the October 1, 2027 general start under H.R. 1.</p><a href="https://www.democrats.senate.gov/2026/12/14/schedule-for-tuesday-december-15-2026">Senate schedule</a> · <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm">Enacted law</a> · <a href="data/congressional-watch.json">Dated action log (JSON)</a></div></li>
       </ol>
     </div>
+    <section class="panel" id="policy-story" aria-labelledby="story-title">
+      <h3 id="story-title">Policy Story Timeline</h3>
+      <p id="story-fallback">See the implementation dates below or <a href="data/hr1-timeline.json">read the timeline data (JSON)</a>.</p>
+      <div id="story-browser" hidden>
+        <div class="grid-2">
+          <div class="field">
+            <label for="story-level">Level</label>
+            <select id="story-level"><option value="">All</option></select>
+          </div>
+          <div class="field">
+            <label for="story-category">Category</label>
+            <select id="story-category"><option value="">All</option></select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="story-event">Milestone</label>
+          <select id="story-event"></select>
+        </div>
+        <button type="button" id="story-back" class="button">Previous</button>
+        <button type="button" id="story-next" class="button">Next</button>
+        <p role="status" aria-atomic="true" class="note" id="story-status"></p>
+        <article id="story-detail">
+          <p class="eyebrow" id="story-meta"></p>
+          <h4></h4>
+          <p id="story-summary"></p>
+          <p><strong>Impact</strong> <span id="story-impact"></span></p>
+          <p class="source" id="story-source"></p>
+        </article>
+      </div>
+    </section>
     <details id="timeline">
       <summary>H.R. 1 implementation and upcoming dates</summary>
       <ol class="timeline">
