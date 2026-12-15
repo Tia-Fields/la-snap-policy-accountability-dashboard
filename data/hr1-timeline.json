@@ -15,6 +15,21 @@
     }
   },
   {
+    "id": "snap-ed",
+    "date": "2025-08-13",
+    "display_date": "August 13, 2025",
+    "title": "USDA clarifies the final required SNAP-Ed grant allocation",
+    "level": "Federal",
+    "category": "Legislation",
+    "summary": "USDA explained how Section 10107 of Public Law 119-21, enacted July 4, 2025, amended Section 28(d)(1)(F) of the Food and Nutrition Act of 2008.",
+    "verifiable_impact": "FY2025 was the last fiscal year for which federal law required a SNAP-Ed grant allocation. The amended provision does not require a new allocation for Louisiana in FY2026.",
+    "source_citation": {
+      "organization": "USDA Food and Nutrition Administration",
+      "title": "SNAP-Ed OBBB Act Questions and Answers",
+      "url": "https://www.usda.gov/sites/default/files/guidance-documents/fna.snap-ed-OBBBqas081325.pdf"
+    }
+  },
+  {
     "id": "transfer",
     "date": "2025-10-01",
     "display_date": "October 1, 2025",
@@ -117,21 +132,6 @@
       "organization": "U.S. Government Publishing Office",
       "title": "Public Law 119-21",
       "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
-    }
-  },
-  {
-    "id": "snap-ed",
-    "date": "TODO_VERIFY",
-    "display_date": "Date pending verification",
-    "title": "SNAP-Ed elimination · pending verification",
-    "level": "Federal",
-    "category": "Legislation",
-    "summary": "TODO_VERIFY — Confirm the statutory provision and effective date for SNAP-Ed.",
-    "verifiable_impact": "TODO_VERIFY — Verify the funding change and Louisiana implementation before reporting an impact.",
-    "source_citation": {
-      "organization": "TODO_VERIFY",
-      "title": "TODO_VERIFY",
-      "url": "TODO_VERIFY"
     }
   }
 ]

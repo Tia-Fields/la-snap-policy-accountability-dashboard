@@ -360,13 +360,16 @@ The next normal deadline is **June 30, 2027 for FY2026 rates** under 7 CFR 275.2
 
 [Timeline data](data/hr1-timeline.json) uses the dates below and the June 24, 2026 USDA tables in [payment accuracy data](data/payment-accuracy.json). [Public Law 119-21](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm) governs benefit sharing (§10105) and administration (§10106). [LDH’s transition announcement](https://ldh.la.gov/news/snap-to-ldh) and [work rules](https://www.ldh.la.gov/page/abawd) document Louisiana implementation. [USDA PER](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-per.pdf) determines the benefit share band. [CAPER](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-caper.pdf) measures case actions and procedures.
 
-The timeline uses publication dates for quality control results. Monthly participation and issuance remain descriptive series. **TODO_VERIFY** — Confirm the SNAP-Ed provision, effective date, Louisiana impact and primary citation before assigning a date.
+The timeline uses publication dates for quality control results. Monthly participation and issuance remain descriptive series.
+
+**SNAP-Ed funding.** Section 10107 of Public Law 119-21, enacted July 4, 2025, amended Section 28(d)(1)(F) of the Food and Nutrition Act of 2008. The FY2025 grant allocation was the last required federal SNAP-Ed allocation. The timeline dates this entry to USDA’s August 13 guidance. The guidance date does not establish a service end date for Louisiana providers.
 
 ### Public timeline sources
 
 | Event | Date | Public source |
 | :--- | :--- | :--- |
 | H.R. 1 enactment; July baseline | July 4, 2025 | [GovInfo law record](https://www.govinfo.gov/app/details/PLAW-119publ21) |
+| USDA guidance on the final required SNAP-Ed grant allocation | August 13, 2025 | USDA Food and Nutrition Administration, [SNAP-Ed OBBB Act Questions and Answers](https://www.usda.gov/sites/default/files/guidance-documents/fna.snap-ed-OBBBqas081325.pdf) |
 | SNAP transfer from DCFS to LDH | October 1, 2025 | [LDH transition announcement](https://ldh.la.gov/news/snap-to-ldh) |
 | Expanded ABAWD age range for applicable applications and redeterminations | November 1, 2025 | [LDH applicability chart](https://www.ldh.la.gov/page/abawd), also identified by [page 5514](https://ldh.la.gov/page/5514) |
 | Shutdown disruption; restoration announcement | November 2025; November 17, 2025 | [LDH notice](https://ldh.la.gov/news/shutdown-snap-benefits) and [governor announcement](https://www.gov.louisiana.gov/news/4989) |
