@@ -1,12 +1,47 @@
 # Data Sources, Methodology, and Lineage
 
-This document identifies the source, calculation method, and limitations of the figures presented in the Louisiana SNAP Child Impact Dashboard. Its purpose is to make the analysis auditable. A reader, policymaker, researcher, or journalist should be able to distinguish between figures published directly by government agencies, figures calculated from published data, and estimates or contextual analysis produced by outside organizations.
+## Louisiana SNAP evidence as of December 15, 2026
 
-**Last content update** · December 15, 2026
+**How often do eligible households lose SNAP during renewal, and how can Louisiana improve payment accuracy?** The available totals describe separate outcomes. They cannot establish why any household left SNAP.
+
+[Monthly participation](data/child-participation-monthly.csv) · [State household and benefit totals](data/statewide-snap-sfy2027.csv) · [Monthly closure records](#verified-monthly-closure-events) · [USDA accuracy inputs](data/payment-accuracy.json) · [Federal participation](#usda-september-2026-state-tables-verified-december-15-2026) · [Historical source notes](#historical-source-notes)
+
+### How to read the evidence
+
+| Measure | Finding | Evidence and limits |
+| :--- | :--- | :--- |
+| Child participation | Louisiana recorded 363,165 children in July 2025 and 280,206 in October 2026. The net decline was 82,959, or 22.8%. | [Louisiana Department of Health (LDH) age records](data/ldh-snap-recipients-by-age-sfy2026.pdf) cover the series through June 2026. [Center on Budget and Policy Priorities (CBPP)](https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-republican-megabill) republishes state counts through October. The comparison measures net change across months. |
+| Procedural closures | Of 322,048 closure events effective August 2025 through July 2026, 242,560 carried procedural codes, or 75.3%. | The dashboard sums twelve [LDH reports](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Closures.pdf) across all ages. The reports do not establish unique households, continuing eligibility, agency fault or the number of affected children. |
+| Case and procedural error rate (CAPER) | USDA reported 30.51% for Louisiana in federal FY2025. | [This review](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-caper.pdf) covers denials, terminations, suspensions and procedural requirements, including notices. It uses a different denominator from the closure share. |
+| Payment error rate (PER) | USDA certified 8.14% for Louisiana in federal FY2025, with 6.84 points from overpayments and 1.30 from underpayments. | [The rate](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-per.pdf) measures erroneous benefit dollars. It does not measure fraud. Only two months of the closure series overlap that fiscal year. |
+
+**Closure records need further review.** The reports for closures effective December 2025 and February 2026 have identical totals across the broad categories, but the detailed codes differ. The primary calculation retains both months. Omitting February solely to test sensitivity changes the share to 74.8%. The match alone cannot establish duplication. See [the monthly calculation](#verified-monthly-closure-events) and [coding limits](#important-closure-data-caveat).
+
+### Geographic coverage and reconciliation
+
+The [parish file](data/parish-participation-monthly.csv) ends in June 2026. That month, 280,973 children across 64 parishes plus 128 in the unassigned category equal the statewide count of 281,101. Changes in [overlapping parishes](data/district-parishes.json) cover each whole parish. They cannot be assigned to a legislative district.
+
+For **December 2025**, the geocoded data for 105 House districts and 39 Senate districts each sum to 710,588 recipients across all ages. Each chamber represents a separate view of the same population. Adding the two chambers would double count recipients. The [LDH statewide report](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_SFY_Totals.pdf) lists 756,072 recipients for that month. The difference of 45,484 people, about 6.0% of the statewide count, remains unexplained. Reconciliation requires the agency's inclusion criteria and records of unmatched cases. No district child counts or procedural closure rates are inferred. See [district source notes](#ldh-tina-bi-geocoded-snap-cases-by-legislative-district).
+
+### Federal benefit cost sharing
+
+[Enacted law](https://www.law.cornell.edu/uscode/text/7/2013) generally begins state benefit sharing in federal FY2028, subject to statutory exceptions. States may select FY2025 or FY2026 for the initial payment error rate. Applying 8.14% would put Louisiana in the 10% benefit share band. Actual costs depend on the rate used and benefits issued. [Administrative financing](https://www.govinfo.gov/app/details/PLAW-119publ21) follows a separate schedule.
+
+The U.S. House passed H.R. 11270 on December 11 by 376 to 43 in [roll call 355](https://clerk.house.gov/Votes/2026355?Page=1). On December 14, the Senate voted 83 to 6 in [roll call 307](https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm) to invoke cloture on the motion to proceed. The [Senate floor record](https://www.dailypress.senate.gov/monday-december-14-2026/) confirms this interim step limited debate on whether to take up the bill. **Final Senate passage and enactment remained pending at this review.** [Section 4102 in the text received by the Senate](https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-119hr11270rds.htm) would move the general start to federal FY2030 and use the FY2027 payment error rate for that first year. Any estimates using the delay are conditional. See the [dated congressional record](data/congressional-watch.json).
+
+### Proposed Louisiana House study
+
+A House resolution could request that the Louisiana Department of Health examine procedural terminations, reinstatements, gaps in benefits, notice accuracy and the sources of payment errors. The proposal calls for **one public report by February 1, 2028** with findings, fiscal implications and corrective options. The resolution and reporting date are recommendations for legislative consideration.
+
+### Study design and downloadable records
+
+The [Louisiana Legislative Auditor](https://app.lla.state.la.us/publicreports.nsf/0/81a8cf9a2ac671bb86258965005b5181/%24file/00000d26a.pdf?.7773098=&openelement=#page=3) found 59.5% of cases closed from January 2019 through February 2020 reopened within 90 days. This historical measure cannot establish current churn. The study would ask for returns after 30, 60 and 90 days, benefit gaps and costs. The proposed recipients are the House Committees on Health and Welfare and Appropriations, before the 2028 Regular Session. [House Resolution 7 of 2021](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1220707) is a drafting example on a separate subject.
+
+The [closure download](data/closure-events-monthly.csv) reproduces the twelve monthly rows used in the totals. The [archived district records](archive/legislative-districts-2025-12.geojson) preserve the former display geometry and all original district fields. Both were extracted from the [previous dashboard](https://github.com/Tia-Fields/la-snap-policy-accountability-dashboard/blob/2f2d57ca822139eac56b52f09877d6eb827e6a82/index.html). The [FRAC fiscal reference](https://frac.org/wp-content/uploads/2026/10/SNAP-Cost-Shift-Table-1.pdf) provides the projected $42.3 million administrative increase and federal FY2025 issuance. The [LDH state fiscal totals](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_SFY_Totals.pdf) give $1,622,294,094.36 for state FY2026. The dashboard rounds this reference to whole dollars.
 
 ## USDA September 2026 state tables (verified December 15, 2026)
 
-The three original USDA state tables are dated December 11, 2026. The release index retrieved still showed August; the original PDFs independently establish the September figures. August status changed from initial to preliminary, with the same Louisiana values. September is initial. Both months may undergo significant revision, and figures may include disaster assistance.
+The three original USDA state tables are dated December 11, 2026. The release index retrieved still showed August. The three PDFs provide September data. USDA now labels August preliminary and September initial. Both months may change substantially and may include disaster assistance. Louisiana's August figures are unchanged.
 
 | Louisiana measure | September 2025 | August 2026 | September 2026 | Monthly change | Annual change |
 |---|---:|---:|---:|---:|---:|
@@ -14,19 +49,25 @@ The three original USDA state tables are dated December 11, 2026. The release in
 | Households | 386,514 | 309,488 | 322,798 | +4.3% | -16.5% |
 | Benefits | $144,114,763 | $119,414,859 | $121,473,598 | +1.7% | -15.7% |
 
-Monthly changes: 32,658 people, 13,310 households and $2,058,739 more benefits. Annual declines: 133,182 people, 63,716 households and $22,641,165 in benefits. Changes compare USDA observations only and percentages divide the difference by the earlier observation. September LDH reports 651,543 people, 324,244 households and $121,397,294 in benefits. LDH exceeds USDA by 2,586 people and 1,446 households; USDA exceeds LDH benefits by $76,304. Published scopes differ; the reason for the gaps remains unresolved. The federal data do not provide child counts and do not replace the October state series or revise parish or closure observations.
+Since August, participation rose by 32,658 people and 13,310 households, while benefits rose by $2,058,739. Compared with September 2025, participation fell by 133,182 people and 63,716 households, while benefits fell by $22,641,165. Changes compare USDA observations only and percentages divide the difference by the earlier observation. September LDH reports 651,543 people, 324,244 households and $121,397,294 in benefits. LDH exceeds USDA by 2,586 people and 1,446 households. USDA exceeds LDH benefits by $76,304. The reports differ in scope. The available records do not explain the differences. The federal data do not provide child counts and do not replace the October state series or revise parish or closure observations.
 
-Original sources: [persons](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-12.pdf) · [households](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-12.pdf) · [benefits](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-12.pdf). [Structured snapshot](data/current-snapshot.json).
+See the original USDA tables for [persons](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-12.pdf) · [households](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-12.pdf) · [benefits](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-12.pdf). [Structured snapshot](data/current-snapshot.json).
 
+## Historical source notes
 
+The material below preserves earlier releases and their verification limits. Dates refer to the reviews in which those findings were recorded. Read any references to current status, coverage or pending action in that historical context. For the December 15 review, use [the overview](#louisiana-snap-evidence-as-of-december-15-2026) and [the congressional record](data/congressional-watch.json).
 
 ## Federal policy review of December 9, 2026
+
+> **Archived review.** This entry records what was known on the date above. [December 15 overview](#louisiana-snap-evidence-as-of-december-15-2026)
 
 On December 6, House and Senate Agriculture Committee leaders released negotiated Farm Bill text; technical corrections followed December 8. The agreement would move the general SNAP benefit cost share start from October 1, 2027 (federal FY2028) to October 1, 2029 (federal FY2030) for all states. On December 9 the House agreed to H. Res. 1689 concerning H.R. 1520 by 344 to 74 (roll call 343, 1:37 p.m. Eastern). The temporary funding measure does not include the proposed delay. House Agriculture Chairman Thompson announced a leadership commitment to a Farm Bill vote this week; no specific floor date or enactment is confirmed. Senate negotiations remain unresolved. The administrative state share of 75 percent effective October 1, 2026 is separate and is not postponed by this benefit cost share proposal. Existing statutory dates, certified rates and fiscal scenarios remain unchanged; future benefit issuance and applicable error rates determine actual liability.
 
 Verified December 9, 2026 at 3:07 p.m. CST. Public sources: [agreement](https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8297) · [text](https://www.agriculture.senate.gov/agricultural-act-of-2026-farm-bill-20) · [vote](https://clerk.house.gov/Votes/2026343) · [commitment](https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8301) · [crs](https://www.everycrsreport.com/files/2026-12-08_IN12723_552f7cbe64c5b1864cf2a455e0d44a7886690646.html) · [funding](https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill).
 
 ## Federal policy review of December 8, 2026
+
+> **Archived review.** This entry records what was known on the date above. [December 15 overview](#louisiana-snap-evidence-as-of-december-15-2026)
 
 CBPP's December 7 public statement reports a bipartisan agreement to delay the SNAP benefit cost shift for all states by two years. This release treats the agreement as pending and retains the enacted general start of October 1, 2027, subject to statutory exceptions. [Public statement](https://www.cbpp.org/press/statements/congress-shouldnt-ignore-worsening-hunger-crisis-in-year-end-funding-package).
 
@@ -35,6 +76,8 @@ USDA published its proposed categorical eligibility rule on November 10. Written
 Reviewed December 8, 2026 at 8:40 a.m. CST. Participation counts, fiscal scenarios and certified accuracy rates are unchanged by this policy review.
 
 ## Statewide participation review of December 8, 2026
+
+> **Archived review.** This entry records what was known on the date above. [December 15 overview](#louisiana-snap-evidence-as-of-december-15-2026)
 
 **Current statewide benefit month: October 2026.** Louisiana had 280,206 children under 18 among 620,937 people receiving SNAP. There were 311,072 participating households, including 81,553 with earned income. Statewide recipient benefits totaled $118,059,452.80. The four new monthly rows extend the statewide series through October. The latest verified LDH parish age report covers June 2026. The legislative district figures cover all ages for December 2025.
 
@@ -84,6 +127,8 @@ The dated reviews below describe the evidence available at the time of each revi
 
 ## Parish participation review of December 7, 2026
 
+> **Archived review.** This entry records what was known on the date above. [December 15 overview](#louisiana-snap-evidence-as-of-december-15-2026)
+
 LDH's *SNAP Recipients by Children and Adults* covers the July 2025 through June 2026 benefit months on 24 pages. The original PDF was recovered from the research archive and its SHA256 matched the hash previously recorded in this ledger: `bf9f5977bfe878007f1f997dab96b0e79e2256541302797996396d657ec87e41`. This release publishes the underlying parish counts within the existing reporting period. [Agency report](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Age.pdf) · [Verified copy](data/ldh-snap-recipients-by-age-sfy2026.pdf)
 
 The [monthly CSV](data/parish-participation-monthly.csv) contains a record for each benefit month and parish, plus a separate Other record each month for LDH's unassigned and virtual categories. Children are recipients under 18. Each row identifies the printed PDF page. All 768 parish rows passed the check that children plus adults equals total recipients. All 108 monthly regional totals, twelve unassigned subtotals, and twelve statewide age and recipient totals reconcile. In June the 64 parishes account for 280,973 children, with another 128 in Other, giving the published statewide total of 281,101. The parish GEOID is blank for Other. No counts were redistributed.
@@ -97,6 +142,8 @@ District briefs use the Legislature's district and parish reports for the plans 
 The application assistance link uses the [LDH SNAP community partner directory](https://ldh.la.gov/directory/snap-community-partners) and [service definitions](https://ldh.la.gov/page/snap-community-partners). A complete agency location file with verified coordinates and service levels was unavailable for this release.
 
 ## Review of December 5, 2026
+
+> **Archived review.** This entry records what was known on the date above. [December 15 overview](#louisiana-snap-evidence-as-of-december-15-2026)
 
 ### Louisiana statewide benefit issuance
 
@@ -134,6 +181,8 @@ CBPP's November 24 tracker compares October 2026 with July 2025. Its Louisiana r
 At the December 5 review, original LDH child, adult, total recipient and case records ran through June 2026. The verified LDH closure report covers closures effective July 2026. The December check did not recover later original age or closure tables. The earlier September CBPP comparison and July USDA release are documented in the November review below. [Current inputs and source status](data/current-snapshot.json) · [LDH FY2027 statistics index](https://ldh.la.gov/page/program-statistics-2026-2027).
 
 ## Review of November 2, 2026
+
+> **Archived review.** This entry records what was known on the date above. [December 15 overview](#louisiana-snap-evidence-as-of-december-15-2026)
 
 The fixed baseline remains July 2025, the month in which H.R. 1 was enacted on July 4. Implementation dates differ by provision. The content review date is separate from every observation cutoff.
 
@@ -659,7 +708,7 @@ Where a newer government source supersedes a preliminary estimate or earlier rep
 
 **Other reporting periods.** LDH's closure analysis spans effective August 2025 through July 2026. USDA's latest verified monthly Louisiana release covers September 2026. The latest certified Louisiana PER and CAPER are for federal FY2025. The ordinary FY2026 rate publication deadline is June 30, 2027, subject to the late state data exception. Census context uses the 2025 ACS one year estimates released October 29, 2026. The district benefit month is December 2025.
 
-**Latest source and content review** · December 8, 2026 at 8:03 a.m. CST. Use the separate reporting month or fiscal year with each figure.
+**Archived source and content review** · December 8, 2026 at 8:03 a.m. CST. Use the separate reporting month or fiscal year with each figure.
 
 ## December 9 research expansion
 
@@ -675,6 +724,8 @@ December 9, 2026: independent illustrative claiming sensitivity calculator and [
 
 ## Congressional watch: December 9, 2026 at 10:20 p.m. CST
 
+> **Archived review.** This entry records what was known on the date above. [December 15 overview](#louisiana-snap-evidence-as-of-december-15-2026)
+
 As of December 9, 2026 at 10:20 p.m. CST, Section 4102 remains pending. H. Res. 1693 has been reported by the Rules Committee but not verified as adopted by the House. The December 10 schedule lists the rule for possible consideration. General benefit cost sharing remains October 1, 2027 under current law, subject to exceptions; the proposal would defer the general start to October 1, 2029. Administrative financing is separate. Congress.gov direct retrieval unsuccessful.
 
 * 2026-12-09 | 2:40 p.m. CST (earliest announced consideration, not actual start): **Emergency Rules Committee consideration.** H.R. 11270 added to emergency agenda; consideration scheduled no earlier than 2:40 p.m. Central. [Official source](https://rules.house.gov/media/announcement/meeting-announcement-december-9-2026).
@@ -688,6 +739,8 @@ Illustrative FY2028 exposure remains $226.4 million under current law versus $42
 
 ## Congressional watch: December 10, 2026 at 5:33 p.m. CST
 
+> **Archived review.** This entry records what was known on the date above. [December 15 overview](#louisiana-snap-evidence-as-of-december-15-2026)
+
 House adopted H. Res. 1693 by 404 to 17 at 2:55 p.m. CST on December 10. This is adoption of the closed rule, not passage of H.R. 11270. Section 4102 remains in the introduced bill; ordinary floor amendments are not permitted under the adopted rule. Final House passage, Senate passage and enactment have not been verified. Current law retains the general October 1, 2027 benefit cost share start, subject to statutory exceptions. The proposal would begin October 1, 2029, using FY2027 payment error rates for FY2030. Administrative financing remains separate.
 
 * 10:36:43 CST: House takes up H. Res. 1693. Formal consideration of the rule begins.
@@ -699,6 +752,8 @@ House adopted H. Res. 1693 by 404 to 17 at 2:55 p.m. CST on December 10. This is
 Official records: [floor](https://clerk.house.gov/FloorSummary/ViewFloorActions) · [rules](https://rules.house.gov/bill/119/hr-11270) · [bill](https://www.govinfo.gov/content/pkg/BILLS-119hr11270ih/html/BILLS-119hr11270ih.htm) · [resolution](https://www.govinfo.gov/content/pkg/BILLS-119hres1693rh/html/BILLS-119hres1693rh.htm) · [vote](https://clerk.house.gov/Votes/2026353?Page=2) · [senate](https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm). House floor records reviewed through 5:01:25 p.m. CST. Congress.gov direct retrieval unsuccessful. No verified final passage. Illustrative fiscal inputs and all observed participation records unchanged.
 
 ## Congressional and regulatory watch: December 11, 2026 at 10:13 a.m. CST
+
+> **Archived review.** This entry records what was known on the date above. [December 15 overview](#louisiana-snap-evidence-as-of-december-15-2026)
 
 House passed H.R. 11270 on December 11 at 9:54:22 a.m. CST, 376 yeas to 43 nays (roll call 355). The bill was considered under the closed rule adopted December 10; no amendment removing Section 4102 is recorded in the retrieved House proceedings. Section 4102 in the introduced text moves the general benefit cost share start to October 1, 2029 (FY2030) and uses FY2027 payment error rates for the initial year. Senate passage and enactment remain unverified. Current law remains in force, with a general October 1, 2027 benefit cost share start subject to statutory exceptions; the 75 percent state administrative share is separate.
 
@@ -717,6 +772,8 @@ Official sources: [floor](https://clerk.house.gov/FloorSummary/ViewFloorActions)
 
 
 ## Congressional status refresh: December 11, 2026 at 12:52 p.m. CST
+
+> **Archived review.** This entry records what was known on the date above. [December 15 overview](#louisiana-snap-evidence-as-of-december-15-2026)
 
 House passed H.R. 11270 on December 11 at 9:54:22 a.m. CST, 376 yeas to 43 nays (roll call 355). The House Clerk floor record reconfirms passage under a closed rule. Section 4102 in the introduced text proposes moving the general benefit cost share start to October 1, 2029 (FY2030), using FY2027 payment error rates for the initial year. Senate receipt, passage and enactment are not verified. The December 11 Senate vote 303 concerns cloture on H.R. 1520, not the Farm Bill. Current law retains the general October 1, 2027 start, subject to statutory exceptions. The 75 percent state administrative share is separate and unchanged by the proposed benefit delay.
 

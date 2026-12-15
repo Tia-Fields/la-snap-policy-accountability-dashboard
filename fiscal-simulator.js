@@ -1,1 +1,87 @@
-(()=>{"use strict";const ids=["fs-issuance","fs-per","fs-admin","fs-scenario"],el=ids.map(x=>document.getElementById(x)),out=document.getElementById("fs-results");if(el.some(x=>!x)||!out)return;const money=x=>"$"+x.toLocaleString("en-US",{minimumFractionDigits:1,maximumFractionDigits:1})+"M";function render(){const [i,p,a]=el.slice(0,3).map(x=>x.valueAsNumber);if(![i,p,a].every(Number.isFinite)||i<0||p<0||p>100||a<0||i>100000||a>100000){out.textContent="Enter valid nonnegative amounts and a payment error rate from 0 to 100.";return;}const share=p<6?0:p<8?5:p<10?10:15,b=i*share/100,delay=el[3].value==="delay";const values=[["Benefit share",share+"%"],["Annual benefit exposure",money(b)],["Additional administration",money(a)],["FY2028 additional exposure",money(a+(delay?0:b))],["FY2029 additional exposure",money(a+(delay?0:b))],["General benefit start",delay?"October 1, 2029":"October 1, 2027"]];out.replaceChildren(...values.map(([label,value])=>{const d=document.createElement("div");d.className="border rounded-xl p-4";const l=document.createElement("p");l.className="text-xs text-slate-600";l.textContent=label;const v=document.createElement("p");v.className="text-xl font-black text-brand-900";v.textContent=value;d.append(l,v);return d;}));}el.forEach(x=>x.addEventListener("input",render));document.getElementById("fs-reset").addEventListener("click",()=>{["1840.754476","8.14","42.3","current"].forEach((v,i)=>el[i].value=v);render();});render();})();
+/* Louisiana SNAP fiscal scenarios. Monetary inputs and outputs are USD millions. */
+(() => {
+  'use strict';
+
+  function initialize() {
+    const panel = document.getElementById('fiscal-simulator');
+    if (!panel) return;
+    const get = id => panel.querySelector('#fs-' + id);
+    const benefits = get('issuance');
+    const admin = get('admin');
+    const rates = [get('per'), get('per-2029')];
+    const amounts = [benefits, admin];
+    const inputs = [...amounts, ...rates];
+    const scenario = get('scenario');
+    const currency = new Intl.NumberFormat('en-US', {
+      style: 'currency', currency: 'USD', minimumFractionDigits: 1, maximumFractionDigits: 1
+    });
+
+    // 7 USC 2013(a)(2)(B). Exactly 6%, 8% and 10% enter the higher band.
+    const tier = rate => rate < 6 ? 0 : rate < 8 ? 5 : rate < 10 ? 10 : 15;
+    const money = amount => amount === 0 ? '$0' : amount < 0.05 ? 'Under $0.1M' : currency.format(amount) + 'M';
+    function setText(id, text) {
+      const node = get(id);
+      if (node.textContent !== text) node.textContent = text;
+    }
+
+    function render() {
+      const deferred = scenario.value === 'delay';
+      get('rates').hidden = deferred;
+      for (const rate of rates) rate.disabled = deferred;
+      setText('timing', deferred
+        ? 'The proposed delay would start benefit sharing on October 1, 2029. Louisiana would pay no state benefit share in FY2028 or FY2029. Added administrative costs would continue.'
+        : 'The general start for benefit sharing is October 1, 2027. This model excludes special statutory start dates. Louisiana’s higher administrative share began October 1, 2026.');
+
+      const messages = [];
+      for (const input of inputs) {
+        const invalid = !input.disabled && (!Number.isFinite(input.valueAsNumber) || !input.validity.valid);
+        input.setAttribute('aria-invalid', String(invalid));
+        if (invalid) {
+          const rule = rates.includes(input)
+            ? 'Enter 0 through 100 with up to two decimal places.'
+            : 'Enter 0 through 100,000 in millions of dollars.';
+          messages.push(input.labels[0].textContent + '. ' + rule);
+        }
+      }
+      get('results').hidden = messages.length > 0;
+      get('error').hidden = messages.length === 0;
+      setText('error', messages.join(' '));
+      if (messages.length) return;
+
+      const annual = benefits.valueAsNumber;
+      const additional = admin.valueAsNumber;
+      const totals = rates.map((rate, index) => {
+        const year = index === 0 ? '28' : '29';
+        const share = deferred ? 0 : tier(rate.valueAsNumber);
+        const cost = annual * share / 100;
+        setText('share-' + year, share + '%');
+        setText('benefits-' + year, money(cost));
+        setText('added-' + year, money(additional));
+        setText('total-' + year, money(cost + additional));
+        return money(cost + additional);
+      });
+      const name = deferred ? 'Proposed delay if enacted' : 'Current law under the general start date';
+      setText('summary', name + '. Estimated additional state costs are ' + totals[0] + ' in FY2028 and ' + totals[1] + ' in FY2029.');
+      const exception = !deferred && rates.some(rate => rate.valueAsNumber * 1.5 >= 20);
+      setText('exception', exception
+        ? 'Check the statutory exception. If the FY2026 payment error rate multiplied by 1.5 reaches 20% or more, the general start date shown here may not apply. This table does not model that exception.'
+        : 'Totals use unrounded values. Amounts are annual illustrations and do not represent appropriations.');
+    }
+
+    for (const input of inputs) input.addEventListener('input', render);
+    scenario.addEventListener('change', render);
+    get('reset').addEventListener('click', () => {
+      for (const input of inputs) input.value = input.defaultValue;
+      scenario.value = 'current';
+      render();
+    });
+    render();
+    get('controls').hidden = false;
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initialize, { once: true });
+  } else {
+    initialize();
+  }
+})();
