@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-15",
-  "status": "The House passed H.R. 11270 by 376 to 43 on December 11. The Senate received the bill that day and voted 83 to 6 on December 14 to limit debate on whether to take it up. Final Senate passage and enactment remain pending. Section 4102 would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029. The separate 75% state administrative share remains in effect.",
+  "reviewed_at": "2026-12-16",
+  "status": "The House passed H.R. 11270 by 376 to 43 on December 11. The Senate invoked cloture on the motion to proceed by 83 to 6 on December 14, approved the motion to proceed by voice vote on December 15, and Majority Leader Thune filed cloture on the bill itself. Final Senate passage and enactment remain pending verification. Section 4102 in the Senate received text would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029. The separate 75% state administrative share remains in effect.",
   "events": [
     {
       "date": "2026-12-09",
@@ -214,6 +214,22 @@
       "source": "https://www.periodicalpress.senate.gov/tuesday-december-15-2026-2/",
       "schedule_source": "https://www.democrats.senate.gov/2026/12/14/schedule-for-tuesday-december-15-2026",
       "event_at": "2026-12-15T09:00-06:00"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Senate approves motion to proceed",
+      "detail": "Motion to proceed to H.R. 11270 approved by voice vote; not final passage.",
+      "measure": "H.R. 11270",
+      "stage": "Motion to proceed approved",
+      "source": "https://www.periodicalpress.senate.gov/tuesday-december-15-2026-2/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Cloture filed on Farm Bill",
+      "detail": "Majority Leader Thune filed cloture on H.R. 11270 itself. Cloture vote and final passage pending verification.",
+      "measure": "H.R. 11270",
+      "stage": "Senate considering bill; cloture filed on legislation",
+      "source": "https://www.periodicalpress.senate.gov/tuesday-december-15-2026-2/"
     }
   ],
   "sources": {
@@ -245,7 +261,8 @@
     "senate_cloture_log": "https://www.dailypress.senate.gov/monday-december-14-2026/",
     "senate_december_15_log": "https://www.periodicalpress.senate.gov/tuesday-december-15-2026-2/",
     "senate_december_15_schedule": "https://www.democrats.senate.gov/2026/12/14/schedule-for-tuesday-december-15-2026",
-    "bbce_proposed_rule": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22936.htm"
+    "bbce_proposed_rule": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22936.htm",
+    "senate_december_16_schedule": "https://www.democrats.senate.gov/2026/12/15/schedule-for-wednesday-december-16-2026"
   },
   "previous_review": {
     "reviewed_at": "2026-12-11T12:52:00-06:00",
@@ -270,9 +287,12 @@
     "senate_receipt": "The Senate received H.R. 11270 and read it twice on December 11, 2026.",
     "senate_received_text": "Section 4102 verified in the text received by the Senate on December 11, 2026.",
     "senate_cloture": "On December 14 the Senate invoked cloture on the motion to proceed by 83 to 6. The vote limited debate on taking up the bill.",
-    "senate_passage": "Pending at the December 15 review.",
-    "enactment": "Pending at the December 15 review.",
-    "congress_gov": "Direct retrieval unavailable. Verification used the House Clerk, Senate floor records, Senate votes and GovInfo."
+    "senate_passage": "Pending at the December 16 review.",
+    "enactment": "Pending at the December 16 review.",
+    "congress_gov": "Direct retrieval unavailable. Verification used the House Clerk, Senate floor records, Senate votes and GovInfo.",
+    "senate_motion_to_proceed": "Approved by voice vote December 15, 2026.",
+    "senate_bill_cloture": "Filed December 15, 2026; vote pending verification.",
+    "amendment_verification": "Individual amendment texts and December 16 filing deadline not independently retrieved during this update."
   },
   "review_history": [
     {
@@ -324,8 +344,8 @@
     "source": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
   },
   "measure": "H.R. 11270",
-  "stage": "Senate invoked cloture on the motion to proceed",
-  "review_basis": "The latest verified vote on H.R. 11270 is Senate roll call 307. The December 15 schedule calls for continued consideration of the motion to proceed. Scheduled business is recorded separately from completed votes.",
+  "stage": "Senate considering bill; cloture filed on legislation",
+  "review_basis": "December 15 floor log confirms the voice vote and cloture filing. Roll call 307 remains the latest recorded Farm Bill roll call. Individual amendment texts and the amendment deadline were not independently retrieved during the December 16 update.",
   "latest_vote": {
     "date": "2026-12-14",
     "time": "16:22 CST",
