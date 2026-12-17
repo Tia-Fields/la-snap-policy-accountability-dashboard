@@ -1,6 +1,6 @@
 {
-  "review_date": "2026-12-15",
-  "dashboard_updated_at": "2026-12-16",
+  "review_date": "2026-12-17",
+  "dashboard_updated_at": "2026-12-17",
   "time_zone": "America/Chicago",
   "baseline_month": "2025-07",
   "implementation": "One reviewed GitHub release updates the display, downloads and evidence. Timestamps are set at release preparation. The reporting period and agency publication date are separate.",
@@ -17,6 +17,14 @@
     "child_share_of_decline_as_published": 45,
     "percent_precision": "CBPP displays whole percentages. Separately labeled dashboard percentages use the published exact endpoints and are rounded to one decimal.",
     "verification_status": "Child and all age endpoints read directly from the downloadable workbook. July 2025 to June 2026 values match the archived LDH age report. July through October 2026 all age totals also match the LDH state fiscal year totals report.",
+    "child_count_verification": {
+      "reviewed_on": "2026-12-17",
+      "source_url": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Age.pdf",
+      "source_publication_date": null,
+      "period_start": "2026-07",
+      "period_end": "2026-10",
+      "method": "Summed the 64 parish rows and Other in the extracted LDH age report for each month. All four counts match the CBPP workbook. Both sources use Louisiana agency records."
+    },
     "child_endpoint": 280206,
     "total_endpoint": 620937,
     "source_data_as_of_basis": "Date given in the source note under the state child participation table.",
@@ -41,8 +49,8 @@
   },
   "usda_published_snapshot": {
     "source_type": "primary federal administrative tables",
-    "index_url": "https://fns-prod.azureedge.us/pd/supplemental-nutrition-assistance-program-snap",
-    "index_updated": null,
+    "index_url": "https://www.fna.usda.gov/pd/supplemental-nutrition-assistance-program-snap",
+    "index_updated": "2026-12-16",
     "source_data_as_of": "2026-12-11",
     "observation_month": "2026-09",
     "sources": {
@@ -114,8 +122,8 @@
         "percent_change": -15.7
       }
     },
-    "verification_updated_at": "2026-12-15",
-    "index_note": "Index retrieved still listed August; December 11 original state tables independently verified."
+    "verification_updated_at": "2026-12-17",
+    "index_note": "The December 16 index lists September 2026 as the latest month. The Louisiana figures match the December 11 tables."
   },
   "original_ldh_cutoffs": {
     "participation": "2026-10",
@@ -131,10 +139,9 @@
   },
   "access_gap": {
     "source_index": "https://ldh.la.gov/page/program-statistics-2026-2027",
-    "observed_response": "The December 8 source check recovered the state fiscal year totals report in extracted form; the full PDF and its page image could not be retrieved again during publication. The original newer parish age table and closure detail were unavailable for this release.",
-    "interpretation": "Statewide counts of children extend through October in the CBPP workbook. LDH statewide people, households, earnings and benefit amounts extend through October. The state totals report has no parish or age breakdown.",
+    "observed_response": "The December 8 check recovered text from the state fiscal year totals report. The page image, newer age table and closure detail were unavailable at that time. On December 17, the extracted LDH age report confirmed the July through October child counts.",
+    "interpretation": "The archived LDH age series ends in June 2026. The dashboard uses CBPP’s workbook for July through October 2026. The LDH age report confirms the child counts. The separate fiscal totals report supplies statewide participation, household, earnings and benefit figures without an age breakdown.",
     "needed_original_reports": [
-      "FY2027 SNAP Recipients by Children and Adults with parish rows",
       "FY2027 SNAP Cases Closed by Reason",
       "FY2027 SNAP redetermination outcomes"
     ]
@@ -429,6 +436,15 @@
     }
   },
   "release_history": [
+    {
+      "updated_at": "2026-12-17",
+      "change": "Checked the USDA index and corroborated four child counts against LDH. All displayed figures and reporting periods remain unchanged.",
+      "period": "September 2026 federal tables and July through October 2026 child participation",
+      "sources": [
+        "usda_published_snapshot",
+        "cbpp_published_comparison"
+      ]
+    },
     {
       "updated_at": "2026-12-15",
       "change": "Verified September USDA participation, households and benefits; retained separate October LDH and CBPP statewide headline and original age and parish cutoffs.",

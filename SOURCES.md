@@ -2,6 +2,21 @@
 
 Dashboard development and coding, research, policy analysis and spatial analysis by **Tia Fields**, Safety Net Policy Analyst at Invest in Louisiana. The sources below identify the agencies and publishers responsible for the underlying data.
 
+## Source review of December 17, 2026
+
+**Child participation.** The [CBPP SNAP Tracker](https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-republican-megabill) reports 82,959 fewer children receiving SNAP in Louisiana in October 2026 than in July 2025. The [monthly series](data/child-participation-monthly.csv) uses the archived LDH age report through June 2026 and CBPP’s workbook for July through October.
+
+To check the four monthly counts, we added the 64 parish rows and the “Other” category in [LDH’s state FY2027 age report](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Age.pdf) using text extracted from the PDF. Each total matched the CBPP workbook. Both sources draw on the same state records. The report’s publication date remains unconfirmed.
+
+| Benefit month | 64 parishes | Other | LDH total | CBPP workbook | Difference |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| July 2026 | 275,046 | 147 | 275,193 | 275,193 | 0 |
+| August 2026 | 279,067 | 123 | 279,190 | 279,190 | 0 |
+| September 2026 | 295,588 | 186 | 295,774 | 295,774 | 0 |
+| October 2026 | 280,114 | 92 | 280,206 | 280,206 | 0 |
+
+**Federal participation.** USDA updated its [SNAP Data Tables index](https://www.fna.usda.gov/pd/supplemental-nutrition-assistance-program-snap) on December 16, 2026. It now lists September 2026 as the latest month, consistent with the [December 11 tables](#usda-september-2026-state-tables-verified-december-15-2026). The index update did not change the Louisiana figures.
+
 ## Louisiana SNAP evidence as of December 15, 2026
 
 **How often do eligible households lose SNAP during renewal, and how can Louisiana improve payment accuracy?** The available totals describe separate outcomes. They cannot establish why any household left SNAP.
@@ -43,7 +58,7 @@ The [closure download](data/closure-events-monthly.csv) reproduces the twelve mo
 
 ## USDA September 2026 state tables (verified December 15, 2026)
 
-The three original USDA state tables are dated December 11, 2026. The release index retrieved still showed August. The three PDFs provide September data. USDA now labels August preliminary and September initial. Both months may change substantially and may include disaster assistance. Louisiana's August figures are unchanged.
+The three original USDA state tables are dated December 11, 2026. On December 15, the index still showed August. The [December 17 review](#source-review-of-december-17-2026) documents the subsequent index update. The three PDFs provide September data. USDA now labels August preliminary and September initial. Both months may change substantially and may include disaster assistance. Louisiana's August figures are unchanged.
 
 | Louisiana measure | September 2025 | August 2026 | September 2026 | Monthly change | Annual change |
 |---|---:|---:|---:|---:|---:|

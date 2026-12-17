@@ -45,7 +45,7 @@
 <main id="main-content">
   <section id="overview" class="hero" aria-labelledby="main-title">
     <div class="wrap">
-      <div class="kicker"><p class="eyebrow">Louisiana SNAP Policy Accountability Dashboard</p><p class="reviewed"><svg class="icon i-clock" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg> Reviewed <time datetime="2026-12-16">December 16, 2026</time></p></div>
+      <div class="kicker"><p class="eyebrow">Louisiana SNAP Policy Accountability Dashboard</p><p class="reviewed"><svg class="icon i-clock" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg> Reviewed <time datetime="2026-12-17">December 17, 2026</time></p></div>
       <p class="byline">
         <span class="byline-author">By <strong>Tia Fields</strong><span class="separator">,</span> <span class="role">Safety Net Policy Analyst at Invest in Louisiana</span></span>
         <span class="byline-work" aria-label="Author contributions: Development and coding, Research, Policy analysis, Spatial analysis"><span class="pair"><span>Development and coding</span> · <span>Research</span></span><span class="separator"> · </span><span class="pair"><span>Policy analysis</span> · <span>Spatial analysis</span></span></span>
@@ -165,7 +165,7 @@
     </div>
     <details id="monthly">
       <summary>Monthly participation from July 2025 through October 2026</summary>
-      <p>Children come from the LDH age report through June 2026. From July 2026, CBPP reports Louisiana’s child counts. Adults then equal total participants less children. Each month represents a separate count.</p>
+      <p>The dashboard uses LDH age tables through June 2026 and CBPP’s workbook for July through October. Each of those four child counts matches the <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Age.pdf">LDH age report</a>. For those months, the dashboard calculates adult participation by subtracting children from total participants. Each month represents a separate count.</p>
       <div class="table-wrap " role="region" aria-label="Louisiana participation by benefit month" tabindex="0">
         <table>
           <caption>Louisiana participation by benefit month</caption>
@@ -510,7 +510,7 @@
           </tbody>
         </table>
       </div>
-      <p class="source">USDA Food and Nutrition Service · <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-12.pdf">Participants</a> · <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-12.pdf">Households</a> · <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-12.pdf">Benefits</a>. August 2026 is preliminary. September 2026 is initial. Both can change.</p>
+      <p class="source"><a href="https://www.fna.usda.gov/pd/supplemental-nutrition-assistance-program-snap">USDA SNAP Data Tables</a> updated December 16, 2026 · <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-12.pdf">Participants</a> · <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-12.pdf">Households</a> · <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-12.pdf">Benefits</a>. August 2026 is preliminary. September 2026 is initial. Both can change.</p>
     </div>
     <details>
       <summary>Why the federal and state totals stay separate</summary>
@@ -602,11 +602,11 @@
   <section class="block" id="methodology" aria-labelledby="sources-title">
     <p class="eyebrow">Sources</p>
     <h2 id="sources-title">Evidence and methods</h2>
-    <p class="lede">The dashboard was last reviewed December 16, 2026. The December 15 data evidence review covers different observation periods. Open a source below to check when each series ends and how each comparison was calculated.</p>
+    <p class="lede">The dashboard was last reviewed December 17, 2026. Louisiana participation figures run through October 2026. Federal figures run through September 2026.</p>
     <details>
       <summary>Administrative records and downloads</summary>
       <ul>
-        <li><a href="data/child-participation-monthly.csv" download>Participation by age (CSV)</a> and <a href="data/ldh-snap-recipients-by-age-sfy2026.pdf">LDH age tables (PDF)</a>. The state report ends in June 2026. <a href="https://snaptracker.apps.cbpp.org/data/downloadable_data.xlsx">CBPP’s workbook</a> extends child counts to October.</li>
+        <li><a href="data/child-participation-monthly.csv" download>Participation by age (CSV)</a> and <a href="data/ldh-snap-recipients-by-age-sfy2026.pdf">Archived LDH age tables through June 2026 (PDF)</a>. The <a href="https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-republican-megabill">CBPP SNAP Tracker</a> reports 82,959 fewer children from July 2025 to October 2026. The <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Age.pdf">LDH age tables for July through October 2026 (PDF)</a> confirm all four monthly counts in <a href="https://snaptracker.apps.cbpp.org/data/downloadable_data.xlsx">CBPP’s workbook</a>.</li>
         <li><a href="data/statewide-snap-sfy2027.csv" download>Household and benefit comparison (CSV)</a> for July through October 2026. LDH fiscal totals were reviewed in extracted text. The original page image was unavailable during that check.</li>
         <li><a href="data/closure-events-monthly.csv" download>Closure events by effective month (CSV)</a> through July 2026. Each report month precedes the effective month.</li>
         <li><a href="data/payment-accuracy.json">USDA accuracy data (JSON)</a> · <a href="data/current-snapshot.json">Current evidence and prior observations (JSON)</a>.</li>

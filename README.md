@@ -4,7 +4,7 @@
 
 Dashboard development and coding, research, policy analysis and spatial analysis by **Tia Fields**, Safety Net Policy Analyst at Invest in Louisiana.
 
-Evidence review dated December 15, 2026.
+[Source review dated December 17, 2026](SOURCES.md#source-review-of-december-17-2026). The reporting periods and figures are unchanged.
 
 Louisiana counted **82,959 fewer children receiving SNAP** in October 2026 than in July 2025. Of 322,048 closure events across all ages effective August 2025 through July 2026, 242,560 carried procedural codes. These totals cannot identify which children left because of paperwork, how long households waited for benefits, or whether churn changed payment accuracy.
 
@@ -26,10 +26,10 @@ Louisiana counted **82,959 fewer children receiving SNAP** in October 2026 than 
 
 | Evidence | Period and interpretation |
 | --- | --- |
-| [Statewide participation](data/child-participation-monthly.csv) | July 2025 to October 2026. Children declined from 363,165 to 280,206. LDH published age counts through June 2026. CBPP published state records for the next four months. Adults for those months equal all participants less children. |
+| [Statewide participation](data/child-participation-monthly.csv) | July 2025 to October 2026. Children declined from 363,165 to 280,206. The series uses archived LDH age tables through June 2026. The [LDH age report](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Age.pdf) confirms the four monthly child counts from CBPP for July through October. Adults for those months equal all participants less children. |
 | [State household and benefit data](data/statewide-snap-sfy2027.csv) | Four months through October 2026. State and federal fiscal years begin in different months. |
 | [Closures](data/closure-events-monthly.csv) | Twelve published months. The 75.3% share counts events. December 2025 and February 2026 match in broad categories. Excluding February as a sensitivity check gives 74.8%. Duplication remains unconfirmed. |
-| [Federal data](data/current-snapshot.json) | USDA’s December 11 tables list 648,957 people, 322,798 households and $121,473,598 in benefits for September 2026. The figures are initial and subject to revision. They stay separate from state counts. |
+| [Federal data](data/current-snapshot.json) | The [USDA index](https://www.fna.usda.gov/pd/supplemental-nutrition-assistance-program-snap) updated December 16 lists September as the latest month. The December 11 tables report 648,957 people, 322,798 households and $121,473,598 in benefits for September 2026. The figures are initial and subject to revision. They stay separate from state counts. |
 | [USDA quality control](data/payment-accuracy.json) | Federal FY2025 PER was 8.14%. CAPER was 30.51%. Only PER determines the applicable benefit share. |
 | [School nutrition](data/cep-baseline.json) | FRAC reports 1,205 participating schools out of 1,275 eligible in the 2025 to 2026 school year. [Published bands](data/cep-isp-bands.json) cannot identify individual school losses. |
 | [Child poverty](data/child-poverty-context.json) | The 2025 American Community Survey estimates that 25.2% of Louisiana children lived in poverty. Eligibility cannot be inferred from this measure. |
@@ -67,7 +67,7 @@ Open the repository root index.html directly or serve this directory as a static
 1. Review new primary documents, observation periods, release status and calculation bases. Record discrepancies in [SOURCES.md](SOURCES.md).
 2. Update the relevant files under data and their HTML tables, chart coordinates, narrative and labels together. The page is a reviewed static snapshot. Replacing a CSV alone will leave the public display unchanged.
 3. For congressional changes, verify the measure, motion, vote number and date. Keep the dated log, current snapshot, tracker, calculators and fiscal assumptions consistent. A procedural vote cannot establish final passage. Verify enactment separately.
-4. Run `python3 scripts/check_dashboard.py` from the project root to verify the December 15 snapshot. Update dated assertions when adding a new release. Check both calculators, links, print view and small screens. Use the optional release stamp helper only on files containing its documented markers.
+4. Run `python3 scripts/check_dashboard.py` from the project root to verify the current snapshot. Update dated assertions when adding a new release. Check both calculators, links, print view and small screens. Use the optional release stamp helper only on files containing its documented markers.
 5. Update citation metadata when a version changes. The version reflects the evidence review. Record the release date when published. The [repository metadata file](.github/repository.json) contains suggested GitHub About values. GitHub does not automatically apply those settings.
 
 The [MIT license](LICENSE) covers dashboard code. Source agencies and publishers retain their own terms for data, reports and identity assets.
