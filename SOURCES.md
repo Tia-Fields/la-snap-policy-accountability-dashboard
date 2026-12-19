@@ -2,6 +2,51 @@
 
 Dashboard development and coding, research, policy analysis and spatial analysis by **Tia Fields**, Safety Net Policy Analyst at Invest in Louisiana. The sources below identify the agencies and publishers responsible for the underlying data.
 
+## Source review of December 18, 2026
+
+The [December 17 snapshot](https://github.com/Tia-Fields/la-snap-policy-accountability-dashboard/tree/ff4266e75070f84d0ded916536606956d966d176) preserves the prior display and downloads. Review dates indicate when the dashboard checked the evidence. LDH publication dates were unavailable.
+
+### Congressional passage and the Louisiana delegation
+
+The House passed H.R. 11270 on [December 11, roll call 355](https://clerk.house.gov/Votes/2026355), 376 to 43. Troy Carter, Cleo Fields and Julia Letlow voted yes. Clay Higgins and Steve Scalise voted no. The Clerk recorded no vote for Speaker Mike Johnson.
+
+On [December 17, roll call 315](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.htm), the Senate voted 92 to 7 to limit debate. Both Louisiana senators voted for cloture. On [December 18, roll call 317](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm), the Senate passed the measure by 88 to 9 with three senators not voting. Bill Cassidy voted yes. John Kennedy voted no. The [Senate floor record](https://www.dailypress.senate.gov/friday-december-18-2026/) and [committee announcement](https://www.agriculture.senate.gov/newsroom/rep/press/release/boozman-klobuchar-applaud-senate-passage-of-the-farm-bill) confirm passage. The retrieved Congress.gov action list ended on December 17. This review could not verify a signature or independently compare an enrolled copy.
+
+[Section 4102 in the text received by the Senate](https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-119hr11270rds.htm) would move the general start of SNAP benefit cost sharing from federal FY2028 to FY2030, October 1, 2029. The applicable payment error rate would come from three federal fiscal years earlier, FY2027 for FY2030. The default calculator follows [H.R. 1 as enacted](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm) until enactment is verified. At an assumed 10% share, the $184.1 million benefit amount and $42.3 million additional administrative expense are separate illustrations. Only the benefit share would be delayed. See the [vote log](data/congressional-watch.json).
+
+### State participation and benefits
+
+For July through November 2026, we summed the 64 parish rows and Other in the extracted [LDH age report](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Age.pdf?v=20261218). Virtual rows were zero. We checked that each row's age groups add to its total. Each statewide count matches the separate [fiscal totals](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf?v=20261218#page=1). We now use LDH directly for all five months. The four child counts previously reported through October agree with the earlier CBPP comparison. The [archived age report](data/ldh-snap-recipients-by-age-sfy2026.pdf) supplies July 2025 through June 2026.
+
+| Benefit month | Children | Adults | Recipients | Households | With earnings | Benefits |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| July 2026 | 275,193 | 339,744 | 614,937 | 310,353 | 78,523 | $115,072,303.75 |
+| August 2026 | 279,190 | 340,986 | 620,176 | 311,341 | 77,153 | $116,670,847.00 |
+| September 2026 | 295,774 | 355,769 | 651,543 | 324,244 | 86,690 | $121,397,293.98 |
+| October 2026 | 280,206 | 340,731 | 620,937 | 311,072 | 81,553 | $118,059,452.80 |
+| November 2026 | 286,013 | 344,317 | 630,330 | 314,527 | 84,453 | $117,297,535.25 |
+
+November totals include 285,937 children and 344,220 adults in the 64 parishes, plus 76 children and 97 adults in Other. Compared with [July 2025](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_SFY_Totals.pdf#page=1), 175,303 fewer residents received SNAP. Children accounted for 77,152 of that difference (44.0%). The comparison measures the net difference in participation. It cannot establish which families left or returned, why their benefits changed or how many remained eligible.
+
+LDH reported $588,497,432.78 in benefits over five months, compared with $734,918,727.08 in the same months of 2025. This is a decrease of $146,421,294.30 (19.9%). We retained cents for each month and checked the rounded amounts against the [issuance table](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Ben_FY.pdf?v=20261218#page=1). LDH excludes reinstated and reissued benefits. Dividing the five month sum by five, multiplying by twelve and applying 10% yields an illustrative $141.24 million annual benefit share. This calculation excludes administrative expenses. The [USDA index](https://www.fna.usda.gov/pd/supplemental-nutrition-assistance-program-snap) still identifies September as its latest month.
+
+### State closure and renewal records
+
+[LDH closure reports](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Closures.pdf?v=20261218) for July through November 2026 correspond to closures effective the following month. The extracted report labels follow their data blocks. We matched each block to its effective month and reconciled all five broad categories to its state total. The income column combines earned and unearned income reasons.
+
+| Report | Effective | Procedural | Other eligibility | Income | Client request | Sanctions | Total |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| July 2026 | August 2026 | 18,657 | 4,936 | 1,322 | 530 | 7 | 25,452 |
+| August 2026 | September 2026 | 4,996 | 4,298 | 998 | 566 | 4 | 10,862 |
+| September 2026 | October 2026 | 24,126 | 4,589 | 1,656 | 525 | 3 | 30,899 |
+| October 2026 | November 2026 | 12,758 | 4,016 | 1,827 | 480 | 10 | 19,091 |
+| November 2026 | December 2026 | 11,814 | 3,679 | 1,606 | 362 | 8 | 17,469 |
+| **Total** | | **72,351** | **21,518** | **7,409** | **2,463** | **32** | **103,773** |
+
+The procedural share equals 72,351 divided by 103,773 (69.7%). The [download](data/closure-events-monthly.csv) includes the earlier twelve months as a separate comparison. Repeated closure events can involve the same household. The earlier period includes two months with matching category counts as documented below. The five month figure excludes both.
+
+The [November redetermination report](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Redets.pdf?v=20261218) shows 2,927 certifications and 4,212 rejections, or 41% and 59% of 7,139 decisions. The reports note an extension of August renewals and simplified reports by one month due to Tropical Storm Arthur. Timing affects monthly comparisons. Renewal decisions and closure events can overlap. Neither series identifies the number of children who lost benefits or the reasons for the statewide participation change.
+
 ## Source review of December 17, 2026
 
 **Child participation.** The [CBPP SNAP Tracker](https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-republican-megabill) reports 82,959 fewer children receiving SNAP in Louisiana in October 2026 than in July 2025. The [monthly series](data/child-participation-monthly.csv) uses the archived LDH age report through June 2026 and CBPP’s workbook for July through October.

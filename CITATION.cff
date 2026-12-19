@@ -10,14 +10,15 @@ authors:
   - given-names: Tia
     family-names: Fields
     affiliation: Invest in Louisiana
-version: "2026.12.17"
+version: "2026.12.18"
+date-released: 2026-12-18
 abstract: >-
-  A statewide policy dashboard reviewed December 17, 2026. It documents
-  Louisiana SNAP participation from July 2025 through October 2026,
-  closure events effective August 2025 through July 2026, September 2026
-  federal observations and USDA quality control results. It distinguishes
-  state fiscal scenarios, a proposed Louisiana House study, enacted law,
-  pending federal action and school nutrition estimates.
+  A statewide policy dashboard reviewed December 18, 2026. It documents
+  Louisiana SNAP participation from July 2025 through November 2026,
+  closures effective through December 2026, USDA data through September
+  2026 and congressional passage of the Farm Bill. It distinguishes
+  current law from a conditional delay in benefit cost sharing, a
+  proposed state study and school nutrition estimates.
 keywords:
   - Louisiana
   - SNAP
