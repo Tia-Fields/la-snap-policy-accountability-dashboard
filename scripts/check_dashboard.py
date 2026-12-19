@@ -1,5 +1,6 @@
 """Check this dated dashboard and its archives offline with standard Python 3."""
 import csv
+from decimal import Decimal
 import json
 import re
 from collections import Counter
@@ -52,7 +53,7 @@ class Dashboard(HTMLParser):
             self.controls.append(a['id'])
         if tag == 'label':
             self.labels.append(a['for'])
-        if tag == 'circle' and 'data-point' not in a:
+        if tag == 'circle' and self.sections == ['overview']:
             self.dots.append((float(a['cx']), float(a['cy'])))
         if tag == 'table':
             self.in_table = True
@@ -121,32 +122,67 @@ def main():
 
     participants = rows('child-participation-monthly.csv')
     state = rows('statewide-snap-sfy2027.csv')
-    assert len(participants) == 16 and len(state) == 4
+    assert len(participants) == len(doc.dots) == len(doc.tables[1])-1 == 17
+    assert len(state) == len(doc.tables[2])-1 == 5
+    assert participants[-1]['month'] == state[-1]['month'] == '2026-11'
+    assert [int(v) for v in list(participants[-1].values())[1:4]] == [286013, 344317, 630330]
+    assert [int(r) for r in re.findall(r'<rect data-point="(\d+)"', source)] == list(range(len(participants)))
     assert participants[5]['month'] == '2025-12' and participants[5]['total_recipients'] == '756072'
     for i, item in enumerate(participants):
         n = [int(item[key]) for key in ['children_under_18', 'adults', 'total_recipients']]
         assert n[0] + n[1] == n[2]
         assert doc.tables[1][i+1][1:4] == [f'{v:,}' for v in n]
         x, y = doc.dots[i]
-        assert x == 34 + i*29 and abs(y - (46+(365000-n[0])*0.00153)) < 0.006
+        assert abs(x - (34 + i*435/(len(participants)-1))) < 0.001 and abs(y - (46+(365000-n[0])*0.00153)) < 0.006
     for i, item in enumerate(state):
+        assert item['month'] == participants[i+12]['month']
         assert item['recipients'] == participants[i+12]['total_recipients']
+        assert doc.tables[1][i+13][4] == f"{int(item['households']):,}"
         assert doc.tables[2][i+1][1:] == [f"{int(item['households']):,}",
             f"{int(item['households_with_earned_income']):,}", f"${float(item['benefits_usd']):,.0f}"]
     for _, start, end, delta, pct in doc.tables[0][1:]:
         a, b, c = (int(v.replace(',', '')) for v in [start, end, delta])
         assert a-b == c and pct == f'{100*c/a:.1f}%'
-    assert round(82959/184696*100, 1) == 44.9
+    assert round(77152/175303*100, 1) == 44.0
+    assert '77,152' in source and '44% of the decline' in source
+    assert sum(Decimal(row['benefits_usd']) for row in state) == Decimal('588497432.78')
+    assert sum(Decimal(row['comparison_benefits_usd']) for row in state) == Decimal('734918727.08')
     closures = rows('closure-events-monthly.csv')
-    assert len(closures) == 12
+    assert len(closures) == 17
+    assert closures[-1]['effective_month'] == '2026-12'
+    assert len(set(r['effective_month'] for r in closures)) == len(closures)
     for row in closures:
         assert sum(int(row[k]) for k in list(row)[2:-1]) == int(row['total'])
-    a, b = [sum(int(row[k]) for row in closures) for k in ('procedural', 'total')]
+    a, b = [sum(int(row[k]) for row in closures[:12]) for k in ('procedural', 'total')]
     assert (a, b) == (242560, 322048) and round(a*100/b, 1) == 75.3
     assert round((a-22448)*100/(b-27643), 1) == 74.8
     print('Checked all monthly participation points, household rows, comparisons and closure counts.')
 
     snap = facts('data/current-snapshot.json')
+    assert snap['review_date'] == snap['dashboard_updated_at'] == '2026-12-18'
+    assert 'Reviewed <time datetime="2026-12-18">December 18, 2026</time>' in source
+    assert 'Last reviewed December 18, 2026' in source
+    assert 'version: "2026.12.18"' in read('CITATION.cff')
+    assert 'Source review of December 18, 2026' in read('SOURCES.md')
+    current = snap['statewide_sfy2027']
+    for key in ('recipients', 'households', 'households_with_earned_income'):
+        assert int(state[-1][key]) == current['november'][key]
+    for key, delta in current['baseline_change'].items():
+        assert current['november'][key] - current['july_2025_baseline'][key] == delta
+    assert len(state) == len(snap['ldh_benefit_issuance']['records'])
+    for item, record in zip(state, snap['ldh_benefit_issuance']['records']):
+        assert item['month'] == record['month']
+        assert Decimal(item['benefits_usd']) == Decimal(str(record['benefits_usd']))
+    for window, record in [(closures[:12], snap['closure_events_history'][0]), (closures[12:], snap['closure_events'])]:
+        assert window[0]['effective_month'] == record['first_effective_month']
+        assert window[-1]['effective_month'] == record['last_effective_month']
+        for key in ('procedural', 'total'):
+            assert record[key] == sum(int(r[key]) for r in window)
+            assert f"{record[key]:,}" in source
+        assert record['share_percent'] == round(100*record['procedural']/record['total'], 1)
+    assert snap['closure_events']['share_percent'] == 69.7
+    decisions = snap['redeterminations']
+    assert decisions['certified'] + decisions['rejected'] == decisions['total'] == 7139
     federal = snap['usda_published_snapshot']['records']
     for i, key in enumerate(['persons', 'households', 'benefits_usd']):
         values = [r[key] for r in federal]
@@ -157,11 +193,25 @@ def main():
     assert snap['study_option']['report_requested_by'] == '2028-02-01'
     watch = facts('data/congressional-watch.json')
     assert snap['congressional_watch']['status'] == watch['status']
-    assert watch['latest_vote']['roll_call'] == 307 and watch['latest_vote']['date'] == '2026-12-14'
-    assert watch['verification']['senate_passage'].startswith('Pending')
-    assert watch['verification']['enactment'].startswith('Pending')
-    assert 'Interim step' in source and 'Final Senate passage and enactment pending verification' in source
-    for key in ['senate','senate_cloture_log','house_passage_vote','senate_received_text','enacted_law']:
+    policy = snap['policy_legislative_review']
+    assert watch['reviewed_at'] == policy['reviewed_at'] == snap['review_date']
+    assert watch['latest_vote'] == policy['senate_passage'] == snap['congressional_watch']['latest_vote']
+    for key, number, day, counts, kennedy in [
+        ('senate_bill_cloture', 315, '2026-12-17', (92, 7, 1), 'Yea'),
+        ('senate_passage', 317, '2026-12-18', (88, 9, 3), 'Nay')
+    ]:
+        vote = policy[key]
+        assert vote in watch['events'] and vote['roll_call'] == number and vote['date'] == day
+        assert tuple(vote[k] for k in ('yeas','nays','not_voting')) == counts
+        assert vote['louisiana'] == {'Bill Cassidy':'Yea', 'John Kennedy':kennedy}
+        assert vote['source'] in source
+    assert watch['verification']['senate_passage'].startswith('Verified')
+    assert watch['verification']['enactment'].startswith('Unconfirmed')
+    assert 'Passed Congress' in source and 'Final Senate passage pending' not in source
+    assert policy['current_general_benefit_start'] == '2027-10-01'
+    assert policy['proposed_general_benefit_start'] == '2029-10-01'
+    assert 'value="current" selected' in source
+    for key in ['senate','senate_cloture_log','house_passage_vote','senate_received_text','enacted_law','senate_agriculture_passage']:
         assert watch['sources'][key] in source
     for row in facts('data/payment-accuracy.json')['rows'][1:]:
         assert round(row['louisiana_overpayment_pct'] + row['louisiana_underpayment_pct'],2) == row['louisiana_per_pct']

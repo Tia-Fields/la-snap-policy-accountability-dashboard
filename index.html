@@ -11,7 +11,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Invest in Louisiana">
   <meta property="og:title" content="Louisiana SNAP Policy Accountability Dashboard">
-  <meta property="og:description" content="82,959 fewer Louisiana children received SNAP in October 2026 than in July 2025. Development and coding, research, policy analysis and spatial analysis by Tia Fields of Invest in Louisiana.">
+  <meta property="og:description" content="77,152 fewer Louisiana children received SNAP in November 2026 than in July 2025. Development and coding, research, policy analysis and spatial analysis by Tia Fields of Invest in Louisiana.">
   <meta property="og:url" content="https://tia-fields.github.io/la-snap-policy-accountability-dashboard/">
   <meta property="og:image" content="https://tia-fields.github.io/la-snap-policy-accountability-dashboard/IIL-Logo-Secondary-FullColor-SM.png">
   <meta property="og:image:alt" content="Invest in Louisiana">
@@ -21,7 +21,7 @@
   <link rel="preload" href="fonts/hind-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="dashboard.css?v=2b4922006b">
   <script src="dashboard.js" defer></script>
-  <script src="fiscal-simulator.js" defer></script>
+  <script src="fiscal-simulator.js?v=20261218" defer></script>
   <script src="cep-exposure.js" defer></script>
 </head>
 <body>
@@ -45,68 +45,70 @@
 <main id="main-content">
   <section id="overview" class="hero" aria-labelledby="main-title">
     <div class="wrap">
-      <div class="kicker"><p class="eyebrow">Louisiana SNAP Policy Accountability Dashboard</p><p class="reviewed"><svg class="icon i-clock" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg> Reviewed <time datetime="2026-12-17">December 17, 2026</time></p></div>
+      <div class="kicker"><p class="eyebrow">Louisiana SNAP Policy Accountability Dashboard</p><p class="reviewed"><svg class="icon i-clock" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg> Reviewed <time datetime="2026-12-18">December 18, 2026</time></p></div>
       <p class="byline">
         <span class="byline-author">By <strong>Tia Fields</strong><span class="separator">,</span> <span class="role">Safety Net Policy Analyst at Invest in Louisiana</span></span>
         <span class="byline-work" aria-label="Author contributions: Development and coding, Research, Policy analysis, Spatial analysis"><span class="pair"><span>Development and coding</span> · <span>Research</span></span><span class="separator"> · </span><span class="pair"><span>Policy analysis</span> · <span>Spatial analysis</span></span></span>
       </p>
       <div class="hero-grid">
         <div class="headline">
-          <h1 id="main-title"><span>82,959</span> fewer Louisiana children are receiving SNAP</h1>
-          <p>Child participation fell <strong>22.8%</strong> from July 2025 to October 2026. In October, <strong>280,206 children</strong> received SNAP. Across all ages, participation fell by 184,696 over the same period.</p>
+          <h1 id="main-title"><span>77,152</span> fewer Louisiana children are receiving SNAP</h1>
+          <p>In November 2026, <strong>286,013 children</strong> received SNAP in Louisiana, down <strong>21.2%</strong> since July 2025. Across all ages, participation fell from 805,633 to <strong>630,330</strong> over that period.</p>
         </div>
         <figure class="trend">
           <figcaption><strong>Children receiving SNAP</strong><a href="#monthly">Monthly data <svg class="icon i-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></figcaption>
           <svg class="series" viewBox="0 0 506 238" role="img" aria-labelledby="trend-name trend-desc">
           <title id="trend-name">Monthly Louisiana SNAP participation among children under 18</title>
-          <desc id="trend-desc">363,165 in July 2025 and 280,206 in October 2026. The full data table follows under Child impact.</desc>
+          <desc id="trend-desc">Participation fell from 363,165 children in July 2025 to 286,013 in November 2026. The November count was up 5,807 from October. Monthly counts follow under Child impact.</desc>
           <defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#6bc4a6" stop-opacity=".34"/><stop offset="1" stop-color="#6bc4a6" stop-opacity=".01"/></linearGradient></defs>
           <path class="guide" d="M34 46H469"/>
           <path class="guide" d="M34 97H469"/>
           <path class="guide" d="M34 148H469"/>
           <path class="guide" d="M34 199H469"/>
-          <polygon points="34,201 34.00,48.81 63.00,54.11 92.00,58.51 121.00,62.12 150.00,113.18 179.00,81.72 208.00,107.28 237.00,136.98 266.00,161.52 295.00,169.90 324.00,175.94 353.00,174.37 382.00,183.40 411.00,177.29 440.00,151.92 469.00,175.73 469,201" fill="url(#fill)"/>
-          <polyline class="series-line" points="34.00,48.81 63.00,54.11 92.00,58.51 121.00,62.12 150.00,113.18 179.00,81.72 208.00,107.28 237.00,136.98 266.00,161.52 295.00,169.90 324.00,175.94 353.00,174.37"/><polyline class="series-line alt" points="353.00,174.37 382.00,183.40 411.00,177.29 440.00,151.92 469.00,175.73"/>
-          <circle class="dot" cx="34" cy="48.81" r="5"/>
-          <circle class="dot" cx="63" cy="54.11" r="3.6"/>
-          <circle class="dot" cx="92" cy="58.51" r="3.6"/>
-          <circle class="dot" cx="121" cy="62.12" r="3.6"/>
-          <circle class="dot" cx="150" cy="113.18" r="3.6"/>
-          <circle class="dot" cx="179" cy="81.72" r="3.6"/>
-          <circle class="dot" cx="208" cy="107.28" r="3.6"/>
-          <circle class="dot" cx="237" cy="136.98" r="3.6"/>
-          <circle class="dot" cx="266" cy="161.52" r="3.6"/>
-          <circle class="dot" cx="295" cy="169.90" r="3.6"/>
-          <circle class="dot" cx="324" cy="175.94" r="3.6"/>
-          <circle class="dot" cx="353" cy="174.37" r="3.6"/>
-          <circle class="dot later" cx="382" cy="183.40" r="3.6"/>
-          <circle class="dot later" cx="411" cy="177.29" r="3.6"/>
-          <circle class="dot later" cx="440" cy="151.92" r="3.6"/>
-          <circle class="dot later" cx="469" cy="175.73" r="5"/>
+          <polygon points="34,201 34.0000,48.81 61.1875,54.11 88.3750,58.51 115.5625,62.12 142.7500,113.18 169.9375,81.72 197.1250,107.28 224.3125,136.98 251.5000,161.52 278.6875,169.90 305.8750,175.94 333.0625,174.37 360.2500,183.40 387.4375,177.29 414.6250,151.92 441.8125,175.73 469.0000,166.85 469,201" fill="url(#fill)"/>
+          <polyline class="series-line" points="34.0000,48.81 61.1875,54.11 88.3750,58.51 115.5625,62.12 142.7500,113.18 169.9375,81.72 197.1250,107.28 224.3125,136.98 251.5000,161.52 278.6875,169.90 305.8750,175.94 333.0625,174.37"/><polyline class="series-line alt" points="333.0625,174.37 360.2500,183.40 387.4375,177.29 414.6250,151.92 441.8125,175.73 469.0000,166.85"/>
+          <circle class="dot" cx="34.0000" cy="48.81" r="5"/>
+          <circle class="dot" cx="61.1875" cy="54.11" r="3.6"/>
+          <circle class="dot" cx="88.3750" cy="58.51" r="3.6"/>
+          <circle class="dot" cx="115.5625" cy="62.12" r="3.6"/>
+          <circle class="dot" cx="142.7500" cy="113.18" r="3.6"/>
+          <circle class="dot" cx="169.9375" cy="81.72" r="3.6"/>
+          <circle class="dot" cx="197.1250" cy="107.28" r="3.6"/>
+          <circle class="dot" cx="224.3125" cy="136.98" r="3.6"/>
+          <circle class="dot" cx="251.5000" cy="161.52" r="3.6"/>
+          <circle class="dot" cx="278.6875" cy="169.90" r="3.6"/>
+          <circle class="dot" cx="305.8750" cy="175.94" r="3.6"/>
+          <circle class="dot" cx="333.0625" cy="174.37" r="3.6"/>
+          <circle class="dot later" cx="360.2500" cy="183.40" r="3.6"/>
+          <circle class="dot later" cx="387.4375" cy="177.29" r="3.6"/>
+          <circle class="dot later" cx="414.6250" cy="151.92" r="3.6"/>
+          <circle class="dot later" cx="441.8125" cy="175.73" r="3.6"/>
+          <circle class="dot later" cx="469.0000" cy="166.85" r="5"/>
           <text x="17" y="30" class="endpoint">363,165</text>
-          <text x="497" y="132" text-anchor="end" class="endpoint last">280,206</text>
-          <text x="34" y="226" text-anchor="middle">Jul 2025</text>
-          <text x="179" y="226" text-anchor="middle">Dec 2025</text>
-          <text x="324" y="226" text-anchor="middle">May 2026</text>
-          <text x="469" y="226" text-anchor="middle">Oct 2026</text>
-          <rect data-point="0" x="19.5" y="34" width="29" height="172" fill="transparent"/>
-          <rect data-point="1" x="48.5" y="34" width="29" height="172" fill="transparent"/>
-          <rect data-point="2" x="77.5" y="34" width="29" height="172" fill="transparent"/>
-          <rect data-point="3" x="106.5" y="34" width="29" height="172" fill="transparent"/>
-          <rect data-point="4" x="135.5" y="34" width="29" height="172" fill="transparent"/>
-          <rect data-point="5" x="164.5" y="34" width="29" height="172" fill="transparent"/>
-          <rect data-point="6" x="193.5" y="34" width="29" height="172" fill="transparent"/>
-          <rect data-point="7" x="222.5" y="34" width="29" height="172" fill="transparent"/>
-          <rect data-point="8" x="251.5" y="34" width="29" height="172" fill="transparent"/>
-          <rect data-point="9" x="280.5" y="34" width="29" height="172" fill="transparent"/>
-          <rect data-point="10" x="309.5" y="34" width="29" height="172" fill="transparent"/>
-          <rect data-point="11" x="338.5" y="34" width="29" height="172" fill="transparent"/>
-          <rect data-point="12" x="367.5" y="34" width="29" height="172" fill="transparent"/>
-          <rect data-point="13" x="396.5" y="34" width="29" height="172" fill="transparent"/>
-          <rect data-point="14" x="425.5" y="34" width="29" height="172" fill="transparent"/>
-          <rect data-point="15" x="454.5" y="34" width="29" height="172" fill="transparent"/>
+          <text x="497" y="129" text-anchor="end" class="endpoint last">286,013</text>
+          <text x="34.0000" y="226" text-anchor="middle">Jul 2025</text>
+          <text x="169.9375" y="226" text-anchor="middle">Dec 2025</text>
+          <text x="333.0625" y="226" text-anchor="middle">Jun 2026</text>
+          <text x="469.0000" y="226" text-anchor="middle">Nov 2026</text>
+          <rect data-point="0" x="20.40625" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="1" x="47.59375" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="2" x="74.78125" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="3" x="101.96875" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="4" x="129.15625" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="5" x="156.34375" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="6" x="183.53125" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="7" x="210.71875" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="8" x="237.90625" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="9" x="265.09375" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="10" x="292.28125" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="11" x="319.46875" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="12" x="346.65625" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="13" x="373.84375" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="14" x="401.03125" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="15" x="428.21875" y="34" width="27.1875" height="172" fill="transparent"/>
+          <rect data-point="16" x="455.40625" y="34" width="27.1875" height="172" fill="transparent"/>
           </svg>
-          <div class="legend"><span>LDH age reports</span><span>State data via CBPP</span></div>
+          <div class="legend"><span>LDH state FY2026</span><span>LDH state FY2027</span></div>
           <div class="tip" hidden></div>
         </figure>
       </div>
@@ -120,20 +122,20 @@
     <section id="policy" class="pillars grid-3" aria-label="Three policy questions">
       <article>
         <h2><span class="badge"><svg class="icon i-state" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9 12 3l10 6H2Zm2 10h16M2 22h20M5 12v4m5-4v4m4-4v4m5-4v4"/></svg></span>State oversight</h2>
-        <p class="big">75.3% <span>procedural</span></p>
-        <p>Share of recorded closures across all ages from August 2025 through July 2026. A 2027 House study could track what happens next.</p>
+        <p class="big">69.7% <span>procedural</span></p>
+        <p>Share of SNAP closures with a procedural reason, effective August through December 2026. How often did families get benefits back?</p>
         <a href="#action">Review the study proposal <svg class="icon i-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
       </article>
       <article>
         <h2><span class="badge"><svg class="icon i-fiscal" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M7 17v-4m5 4v-7m5 7V7M6 8l4-3 4 1 6-4"/></svg></span>State fiscal exposure</h2>
         <p class="big">$226.4 <span>million</span></p>
-        <p>Projected annual state costs at a 10% benefit share, including the separate increase in administrative costs.</p>
+        <p>Illustrative annual increase at a 10% benefit share. The Farm Bill would defer $184.1 million in this example. The $42.3 million for administration would remain.</p>
         <a href="#error-rate">Explore fiscal exposure <svg class="icon i-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
       </article>
       <article>
         <h2><span class="badge"><svg class="icon i-federal" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 21h16M3 18h18M6 18v-5m4 5v-5m4 5v-5m4 5v-5M4 11h16M6 11a6 6 0 0 1 12 0M12 5V2h4"/></svg></span>Federal developments</h2>
         <p class="big">Section 4102</p>
-        <p>The Farm Bill would delay benefit cost sharing under H.R. 1 by two years. Final Senate passage and enactment remain pending.</p>
+        <p>Congress passed the Farm Bill on December 18. If enacted, it would delay SNAP benefit cost sharing until October 1, 2029.</p>
         <a href="#legislative-intelligence">Track federal action <svg class="icon i-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
       </article>
     </section>
@@ -142,30 +144,30 @@
   <div class="wrap content">
   <section class="block" id="children" aria-labelledby="children-title">
     <p class="eyebrow">Child impact</p>
-    <h2 id="children-title">Children accounted for 44.9% of the decline</h2>
-    <p class="lede">In October 2026, 280,206 children under 18 received SNAP in Louisiana. That was 15,568 fewer than in September. The monthly totals cannot identify who returned or who remained eligible.</p>
+    <h2 id="children-title">Children accounted for 44% of the decline since July 2025</h2>
+    <p class="lede">In November, 9,393 more Louisianans received SNAP than in October, including 5,807 more children. Overall participation was still 175,303 below July 2025. Monthly counts cannot tell us which families returned or why others left.</p>
     <div class="panel" id="latest-data">
       <div class="split"><h3>Participation and household stability</h3><span class="status actual">Verified actuals</span></div>
       <div class="table-wrap compare" role="region" aria-label="Statewide change in Louisiana SNAP participation" tabindex="0">
         <table>
           <caption>Statewide change in Louisiana SNAP participation</caption>
           <thead>
-          <tr><th scope="col">Group</th><th scope="col">Jul 2025</th><th scope="col">Oct 2026</th><th scope="col">Fewer</th><th scope="col">Decline</th></tr>
+          <tr><th scope="col">Group</th><th scope="col">Jul 2025</th><th scope="col">Nov 2026</th><th scope="col">Fewer</th><th scope="col">Decline</th></tr>
           </thead>
           <tbody>
-          <tr><th scope="row">Children under 18</th><td>363,165</td><td>280,206</td><td>82,959</td><td>22.8%</td></tr>
-          <tr><th scope="row">Adults</th><td>442,468</td><td>340,731</td><td>101,737</td><td>23.0%</td></tr>
-          <tr><th scope="row">All participants</th><td>805,633</td><td>620,937</td><td>184,696</td><td>22.9%</td></tr>
-          <tr><th scope="row">All households</th><td>396,857</td><td>311,072</td><td>85,785</td><td>21.6%</td></tr>
-          <tr><th scope="row">Households with earnings</th><td>116,054</td><td>81,553</td><td>34,501</td><td>29.7%</td></tr>
+          <tr><th scope="row">Children under 18</th><td>363,165</td><td>286,013</td><td>77,152</td><td>21.2%</td></tr>
+          <tr><th scope="row">Adults</th><td>442,468</td><td>344,317</td><td>98,151</td><td>22.2%</td></tr>
+          <tr><th scope="row">All participants</th><td>805,633</td><td>630,330</td><td>175,303</td><td>21.8%</td></tr>
+          <tr><th scope="row">All households</th><td>396,857</td><td>314,527</td><td>82,330</td><td>20.7%</td></tr>
+          <tr><th scope="row">Households with earnings</th><td>116,054</td><td>84,453</td><td>31,601</td><td>27.2%</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="source">Louisiana Department of Health (LDH) <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Age.pdf">age report</a>, <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_HH_Earned_Income.pdf">earnings</a> and <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf#page=1">statewide totals</a> · State records published by the Center on Budget and Policy Priorities (CBPP) in its <a href="https://snaptracker.apps.cbpp.org/data/downloadable_data.xlsx">workbook</a>.</p>
+      <p class="source">Louisiana Department of Health (LDH) · <a href="data/ldh-snap-recipients-by-age-sfy2026.pdf">Earlier age counts</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Age.pdf?v=20261218">Current age counts</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_SFY_Totals.pdf#page=1">July 2025 baseline</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf?v=20261218#page=1">November 2026 totals</a></p>
     </div>
     <details id="monthly">
-      <summary>Monthly participation from July 2025 through October 2026</summary>
-      <p>The dashboard uses LDH age tables through June 2026 and CBPP’s workbook for July through October. Each of those four child counts matches the <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Age.pdf">LDH age report</a>. For those months, the dashboard calculates adult participation by subtracting children from total participants. Each month represents a separate count.</p>
+      <summary>Monthly participation from July 2025 through November 2026</summary>
+      <p>Each row counts everyone who received SNAP that month. From July through November 2026, the totals from <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Age.pdf?v=20261218">LDH’s age report</a> match its separate statewide totals. A person can appear in more than one month.</p>
       <div class="table-wrap " role="region" aria-label="Louisiana participation by benefit month" tabindex="0">
         <table>
           <caption>Louisiana participation by benefit month</caption>
@@ -189,17 +191,18 @@
           <tr><th scope="row">Aug 2026</th><td>279,190</td><td>340,986</td><td>620,176</td><td>311,341</td></tr>
           <tr><th scope="row">Sep 2026</th><td>295,774</td><td>355,769</td><td>651,543</td><td>324,244</td></tr>
           <tr><th scope="row">Oct 2026</th><td>280,206</td><td>340,731</td><td>620,937</td><td>311,072</td></tr>
+          <tr><th scope="row">Nov 2026</th><td>286,013</td><td>344,317</td><td>630,330</td><td>314,527</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="source"><a href="data/child-participation-monthly.csv" download>Download counts by age with sources (CSV)</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Cases_Rec.pdf">LDH cases and recipients</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf#page=1">LDH fiscal totals</a></p>
+      <p class="source"><a href="data/child-participation-monthly.csv" download>Download counts by age with sources (CSV)</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Cases_Rec.pdf">LDH cases and recipients</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf?v=20261218#page=1">LDH fiscal totals</a></p>
     </details>
     <details>
       <summary>Households with earnings and benefits issued in 2026</summary>
-      <p>Of the 311,072 households receiving SNAP in October, 81,553 reported earnings. A household can include more than one participant.</p>
-      <div class="table-wrap " role="region" aria-label="First four months of state FY2027" tabindex="0">
+      <p>In November, 84,453 of the 314,527 households receiving SNAP reported earnings. That was 2,900 more households with earnings than in October.</p>
+      <div class="table-wrap " role="region" aria-label="First five months of state FY2027" tabindex="0">
         <table>
-          <caption>First four months of state FY2027</caption>
+          <caption>First five months of state FY2027</caption>
           <thead>
           <tr><th scope="col">Month</th><th scope="col">Households</th><th scope="col">With earnings</th><th scope="col">Benefits</th></tr>
           </thead>
@@ -208,10 +211,11 @@
           <tr><th scope="row">Aug 2026</th><td>311,341</td><td>77,153</td><td>$116,670,847</td></tr>
           <tr><th scope="row">Sep 2026</th><td>324,244</td><td>86,690</td><td>$121,397,294</td></tr>
           <tr><th scope="row">Oct 2026</th><td>311,072</td><td>81,553</td><td>$118,059,453</td></tr>
+          <tr><th scope="row">Nov 2026</th><td>314,527</td><td>84,453</td><td>$117,297,535</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="source">Amounts rounded to the nearest dollar. <a href="data/statewide-snap-sfy2027.csv" download>Download the full comparison (CSV)</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf#page=1">LDH statewide totals</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Ben_FY.pdf#page=1">LDH benefits issued</a></p>
+      <p class="source">Amounts rounded to the nearest dollar. <a href="data/statewide-snap-sfy2027.csv" download>Download the full comparison (CSV)</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf?v=20261218#page=1">LDH statewide totals</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Ben_FY.pdf?v=20261218#page=1">LDH benefits issued</a></p>
     </details>
     <details id="poverty">
       <summary>Child poverty in Louisiana and the United States</summary>
@@ -222,19 +226,19 @@
 
   <section class="block" id="drivers" aria-labelledby="closures-title">
     <p class="eyebrow">State oversight</p>
-    <h2 id="closures-title">Three in four recorded closures were procedural</h2>
-    <p class="lede">LDH recorded 242,560 procedural closures among 322,048 closure events effective August 2025 through July 2026. A household can appear more than once. A procedural code alone cannot establish an error or a loss of eligibility.</p>
+    <h2 id="closures-title">About 7 in 10 closures were procedural</h2>
+    <p class="lede">LDH recorded 72,351 procedural closures among 103,773 SNAP closure events effective August through December 2026. These include missed interviews and incomplete paperwork. A household can appear more than once. A procedural code alone cannot establish whether a family remained eligible.</p>
     <div class="grid-2 oversight">
       <figure class="panel">
-        <figcaption><h3>Recorded reasons for closure</h3>All ages · August 2025 through July 2026</figcaption>
+        <figcaption><h3>Recorded reasons for closure</h3>All ages · August through December 2026</figcaption>
         <ul class="bars">
-          <li><div><strong>Procedural</strong><span>242,560 <b>75.3%</b></span></div><div class="rail" aria-hidden="true"><div style="width:75.3180%"></div></div></li>
-          <li><div><strong>Other eligibility</strong><span>55,412 <b>17.2%</b></span></div><div class="rail" aria-hidden="true"><div style="width:17.2061%"></div></div></li>
-          <li><div><strong>Income</strong><span>16,017 <b>5.0%</b></span></div><div class="rail" aria-hidden="true"><div style="width:4.9735%"></div></div></li>
-          <li><div><strong>Client request</strong><span>7,963 <b>2.5%</b></span></div><div class="rail" aria-hidden="true"><div style="width:2.4726%"></div></div></li>
-          <li><div><strong>Sanctions</strong><span>96 <b>&lt;0.1%</b></span></div><div class="rail" aria-hidden="true"><div style="width:0.0298%"></div></div></li>
+          <li><div><strong>Procedural</strong><span>72,351 <b>69.7%</b></span></div><div class="rail" aria-hidden="true"><div style="width:69.7204%"></div></div></li>
+          <li><div><strong>Other eligibility</strong><span>21,518 <b>20.7%</b></span></div><div class="rail" aria-hidden="true"><div style="width:20.7356%"></div></div></li>
+          <li><div><strong>Income</strong><span>7,409 <b>7.1%</b></span></div><div class="rail" aria-hidden="true"><div style="width:7.1396%"></div></div></li>
+          <li><div><strong>Client request</strong><span>2,463 <b>2.4%</b></span></div><div class="rail" aria-hidden="true"><div style="width:2.3734%"></div></div></li>
+          <li><div><strong>Sanctions</strong><span>32 <b>&lt;0.1%</b></span></div><div class="rail" aria-hidden="true"><div style="width:0.0308%"></div></div></li>
         </ul>
-        <p class="source">Calculated from <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Closures.pdf">LDH monthly closure reports</a> · <a href="data/closure-events-monthly.csv" download>Monthly events (CSV)</a></p>
+        <p class="source"><a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Closures.pdf?v=20261218">LDH closure reports</a> · <a href="data/closure-events-monthly.csv" download>Monthly events (CSV)</a></p>
       </figure>
       <article id="action" class="panel study">
         <span class="status model">Policy option · Proposed</span>
@@ -248,27 +252,34 @@
         <p class="deadline">Request one public report by <strong>February 1, 2028</strong>, before the 2028 Regular Session, to the House Committees on Health and Welfare and Appropriations.</p>
       </article>
     </div>
-    <p class="note warning"><span class="status gap">Data gap</span> December 2025 and February 2026 have matching category totals but different detailed codes. Both months remain in the calculation. Excluding February as a sensitivity check yields 74.8%. The available reports do not establish duplication.</p>
+    <p class="note">LDH extended August renewals and simplified reports by one month because of Tropical Storm Arthur. That shifted deadlines between months. The November closure report covers cases with a December effective date.</p>
+    <details>
+      <summary>November renewals and earlier closure records</summary>
+      <p>LDH certified 2,927 of 7,139 SNAP redeterminations in November 2026 (41%) and rejected 4,212 (59%). These are renewal decisions. Adding them to closures could count the same case twice.</p>
+      <p>In the earlier twelve months, August 2025 through July 2026, 242,560 of 322,048 closure events were procedural (75.3%). The two periods cover different numbers of months.</p>
+      <p class="note warning"><span class="status gap">Data gap</span> December 2025 and February 2026 have matching category totals but different detailed codes. The earlier figure includes both months. Excluding February gives 74.8%. The records do not establish duplication.</p>
+      <p class="source"><a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Redets.pdf?v=20261218">LDH renewal decisions</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Closures.pdf">Earlier closure records</a></p>
+    </details>
     <details>
       <summary>What the records can tell us about churn</summary>
       <p>Churn occurs when a case closes and the household returns soon afterward. The Louisiana Legislative Auditor found that 59.5% of cases closed from January 2019 through February 2020 reopened within 90 days. This historical finding covers closures across reasons. Applying it to today’s procedural events would give an unreliable estimate.</p>
       <p>LDH would need to link closure reasons, notices, child counts, subsequent approvals and benefit dates. The study should distinguish a reopened case from the restoration of benefits and report gaps among households with and without children.</p>
-      <p>Detailed records also contain 34,305 events coded “Other.” They are already counted and cannot be assigned a more specific cause. The broader “Other eligibility” category combines several codes.</p>
+      <p>The August 2025 through July 2026 records contain 34,305 events coded “Other.” They are already counted and cannot be assigned a more specific cause. The broader “Other eligibility” category combines several codes.</p>
       <p class="source"><a href="https://app.lla.state.la.us/publicreports.nsf/0/81a8cf9a2ac671bb86258965005b5181/%24file/00000d26a.pdf?.7773098=&amp;openelement=#page=3">Louisiana Legislative Auditor review</a> · <a href="https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1220707">Example of a House request for an agency study</a> · <a href="https://github.com/Tia-Fields/la-snap-policy-accountability-dashboard/blob/main/SOURCES.md#verified-monthly-closure-events">Monthly calculation</a></p>
     </details>
   </section>
   <section class="block" id="error-rate" aria-labelledby="fiscal-title">
     <p class="eyebrow">State fiscal exposure</p>
     <h2 id="fiscal-title">What could Louisiana owe under H.R. 1?</h2>
-    <p class="lede">Louisiana’s share of SNAP administrative expenses rose from 50% to 75% on October 1, 2026. A separate share of benefit costs generally starts October 1, 2027. The payment error rate determines the benefit share.</p>
+    <p class="lede">Louisiana began paying 75% of SNAP administrative expenses on October 1, 2026. Under current law, states generally begin sharing benefit costs on October 1, 2027. If enacted, the Farm Bill would move that date to October 1, 2029. The payment error rate determines the state share.</p>
     <div class="panel">
       <div class="split"><h3>Additional state costs in federal FY2028</h3><span class="status model">Projected scenario</span></div>
-      <p>At a 10% benefit share, the estimated increase totals <strong>$226.4 million</strong>. Section 4102 would delay the benefit portion alone.</p>
+      <p>At a 10% benefit share, Louisiana’s additional costs would total <strong>$226.4 million</strong> in this example. Section 4102 would defer the benefit costs. The state would still pay an estimated <strong>$42.3 million</strong> more for administration.</p>
       <div class="table-wrap total" role="region" aria-label="Illustrative costs using federal FY2025 benefit issuance" tabindex="0">
         <table>
           <caption>Illustrative costs using federal FY2025 benefit issuance</caption>
           <thead>
-          <tr><th scope="col">FY2028</th><th scope="col">Current law</th><th scope="col">Proposed delay</th></tr>
+          <tr><th scope="col">FY2028</th><th scope="col">Current law</th><th scope="col">If enacted</th></tr>
           </thead>
           <tbody>
           <tr><th scope="row">General start</th><td>Oct 1, 2027</td><td>Oct 1, 2029</td></tr>
@@ -278,7 +289,7 @@
           </tbody>
         </table>
       </div>
-      <p class="source">Food Research &amp; Action Center (FRAC) <a href="https://frac.org/wp-content/uploads/2026/10/SNAP-Cost-Shift-Table-1.pdf">cost estimates</a> · <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm">H.R. 1, sections 10105 and 10106</a> · <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-119hr11270rds.htm">Proposed Section 4102</a></p>
+      <p class="source">Food Research &amp; Action Center (FRAC) <a href="https://frac.org/wp-content/uploads/2026/10/SNAP-Cost-Shift-Table-1.pdf">cost estimates</a> · <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm">H.R. 1, sections 10105 and 10106</a> · <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-119hr11270rds.htm">Farm Bill Section 4102</a></p>
     </div>
     <div class="grid-2 definitions">
       <article>
@@ -391,7 +402,7 @@
       <summary>Compare fiscal assumptions and benefit spending</summary>
       <p>FRAC used $1,840,754,476 issued in federal FY2025. At 10%, that implies $184.1 million in benefit costs. The additional $42.3 million for administration is an estimate of the state increase above its prior share.</p>
       <p><strong>Alternative state reference.</strong> Applying 10% to LDH’s $1,622,294,094 in state FY2026 benefits gives $162.2 million. The state and federal fiscal years cover different months. Use one spending base at a time.</p>
-      <p><strong>Recent spending.</strong> Louisiana issued about $471.2 million from July through October 2026, down $119.9 million or 20.3% from $591.1 million one year earlier. Extending the four month average over a year at a 10% share would imply $141.36 million in benefit costs alone. Seasonal variation limits that illustration.</p>
+      <p><strong>Recent spending.</strong> Louisiana issued $588.5 million from July through November 2026, down $146.4 million (19.9%) from $734.9 million in the same months of 2025. At that monthly average, a 10% share would cost $141.24 million over a year. Seasonal changes can affect this estimate.</p>
       <p class="source"><a href="https://frac.org/wp-content/uploads/2026/10/SNAP-Cost-Shift-Table-1.pdf">FRAC reference</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_SFY_Totals.pdf#page=1">LDH state FY2026</a> · <a href="data/statewide-snap-sfy2027.csv">Monthly benefits (CSV)</a></p>
     </details>
     <details id="model">
@@ -406,7 +417,7 @@
       <label for="fs-scenario">Benefit cost sharing</label>
       <select id="fs-scenario" aria-describedby="fs-timing">
         <option value="current" selected>Current law · General start in FY2028</option>
-        <option value="delay">Proposed Farm Bill delay · Start in FY2030 if enacted</option>
+        <option value="delay">Farm Bill if enacted · Start in FY2030</option>
       </select>
     </div>
     <p class="note" id="fs-timing"></p>
@@ -457,16 +468,17 @@
     </details>
   </section>
   <section class="block" id="legislative-intelligence" aria-labelledby="federal-title">
-    <p class="eyebrow">Federal tracker · December 16, 2026</p>
-    <h2 id="federal-title">The Farm Bill could delay benefit cost sharing</h2>
-    <p class="lede">Section 4102 of H.R. 11270 would move the general start from federal FY2028 to FY2030, beginning October 1, 2029. It would use the FY2027 payment error rate for that first year. The 75% state administrative share would remain in effect.</p>
+    <p class="eyebrow">Federal tracker · December 18, 2026</p>
+    <h2 id="federal-title">Congress passes Farm Bill to delay state SNAP benefit costs by two years</h2>
+    <p class="lede">If enacted, Section 4102 would move the general start of benefit cost sharing from October 1, 2027 to October 1, 2029. Louisiana’s first share would depend on its federal FY2027 payment error rate. The state would continue paying 75% of administrative costs.</p>
     <div class="panel tracker">
-      <div class="split"><h3>H.R. 11270 · Farm Bill</h3><span class="status model">Final Senate passage pending</span></div>
+      <div class="split"><h3>H.R. 11270 · Farm Bill</h3><span class="status model">Passed Congress · Signature unconfirmed</span></div>
       <ol class="votes">
-        <li><time datetime="2026-12-11">Dec 11, 2026</time><div><strong>House passage</strong><p>The House passed the bill 376 to 43. The Senate received it with Section 4102 intact.</p><a href="https://clerk.house.gov/Votes/2026355?Page=1">House roll call 355</a> · <a href="https://www.senate.gov/legislative/LIS/floor_activity/12_11_2026_Senate_Floor.htm">Senate receipt</a> · <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-119hr11270rds.htm">Text received by the Senate</a></div></li>
-        <li><time datetime="2026-12-14">Dec 14, 2026</time><div><strong>Senate procedural vote · Interim step</strong><p>Senators voted 83 to 6 to limit debate on whether to take up the bill. This was cloture on the motion to proceed. Final passage requires a separate vote.</p><a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm">Senate vote list, roll call 307</a> · <a href="https://www.dailypress.senate.gov/monday-december-14-2026/">Senate floor record</a></div></li>
-        <li><time datetime="2026-12-15">Dec 15, 2026</time><div><strong>Senate takes up Farm Bill</strong><p>The motion to proceed passed by voice vote. Majority Leader Thune filed cloture on the legislation itself. Neither action constitutes final passage.</p><a href="https://www.periodicalpress.senate.gov/tuesday-december-15-2026-2/">Senate floor record</a></div></li>
-        <li><time datetime="2026-12-16">Dec 16, 2026</time><div><strong>Final Senate passage and enactment pending verification</strong><p>Section 4102 remains in the Senate received text. Individual amendments remain unverified. Until a change becomes law, the dashboard uses the October 1, 2027 general start under H.R. 1.</p><a href="https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm">Enacted law</a> · <a href="data/congressional-watch.json">Dated action log (JSON)</a></div></li>
+        <li><time datetime="2026-12-18">Dec 18, 2026</time><div><strong>Senate passes the Farm Bill 88 to 9</strong><p>Bill Cassidy voted yes. John Kennedy voted no. Three senators did not vote. The Senate Agriculture Committee reported that the bill would go to the president.</p><a href="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm">Senate roll call 317</a> · <a href="https://www.agriculture.senate.gov/newsroom/rep/press/release/boozman-klobuchar-applaud-senate-passage-of-the-farm-bill">Committee statement</a></div></li>
+        <li><time datetime="2026-12-17">Dec 17, 2026</time><div><strong>Senate limits debate on the bill</strong><p>Both Louisiana senators voted for cloture. The vote was 92 to 7 with one senator not voting.</p><a href="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.htm">Senate roll call 315</a></div></li>
+        <li><time datetime="2026-12-15">Dec 15, 2026</time><div><strong>Senate takes up the bill</strong><p>The Senate agreed by voice vote to consider H.R. 11270. Majority Leader John Thune filed for cloture on the bill.</p><a href="https://www.periodicalpress.senate.gov/tuesday-december-15-2026-2/">Senate floor record</a></div></li>
+        <li><time datetime="2026-12-14">Dec 14, 2026</time><div><strong>Senate limits debate on whether to take up the bill</strong><p>The Senate voted 83 to 6 for cloture on the motion to proceed.</p><a href="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00307.htm">Senate roll call 307</a> · <a href="https://www.dailypress.senate.gov/monday-december-14-2026/">Senate floor record</a></div></li>
+        <li><time datetime="2026-12-11">Dec 11, 2026</time><div><strong>House passes the Farm Bill 376 to 43</strong><p>Troy Carter, Cleo Fields and Julia Letlow voted yes. Clay Higgins and Steve Scalise voted no. The Clerk recorded no vote for Speaker Mike Johnson.</p><a href="https://clerk.house.gov/Votes/2026355">House roll call 355</a> · <a href="https://www.senate.gov/legislative/LIS/floor_activity/12_11_2026_Senate_Floor.htm">Senate receipt</a> · <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-119hr11270rds.htm">Text received by the Senate</a></div></li>
       </ol>
     </div>
     <details id="timeline">
@@ -478,9 +490,10 @@
         <li><strong>April 1, 2026</strong> · A new <a href="https://www.ldh.la.gov/page/abawd">36 month period for the SNAP time limit</a> began.</li>
         <li><strong>October 1, 2026</strong> · The <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm">state administrative share</a> rose to 75%.</li>
         <li><strong>November 10, 2026</strong> · USDA published its <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22936.htm">proposed categorical eligibility rule</a>.</li>
-        <li><strong>December 2026</strong> · The House passed <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-119hr11270rds.htm">H.R. 11270</a>. The Senate’s December 14 vote was procedural. Final passage remains pending verification.</li>
+        <li><strong>December 18, 2026</strong> · The <a href="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm">Senate passed H.R. 11270</a> after the House approved it on December 11. A presidential signature was unconfirmed at review.</li>
         <li><strong>June 30, 2027</strong> · Usual <a href="https://www.ecfr.gov/current/title-7/subtitle-B/chapter-II/subchapter-C/part-275/section-275.23">FY2026 payment error reporting deadline</a>, subject to late data.</li>
         <li><strong>October 1, 2027</strong> · General start for <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm">state benefit cost sharing</a> under current law, subject to exceptions.</li>
+        <li><strong>October 1, 2029</strong> · If enacted, <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-119hr11270rds.htm">Section 4102</a> would begin benefit cost sharing in federal FY2030 using the FY2027 payment error rate.</li>
       </ol>
     </details>
     <details id="bbce">
@@ -528,7 +541,7 @@
         </table>
       </div>
       <p>LDH recorded 2,586 more participants and 1,446 more households. USDA reported $76,304 more in benefits. Federal totals may include disaster assistance, and LDH excludes reinstated or reissued benefits from this series. The records do not establish the cause of the differences.</p>
-      <p class="source"><a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf#page=1">LDH totals</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Ben_FY.pdf#page=1">LDH issuance</a> · <a href="data/current-snapshot.json">Federal observations and changes (JSON)</a></p>
+      <p class="source"><a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf?v=20261218#page=1">LDH totals</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Ben_FY.pdf?v=20261218#page=1">LDH issuance</a> · <a href="data/current-snapshot.json">Federal observations and changes (JSON)</a></p>
     </details>
   </section>
   <section class="block" id="school-nutrition" aria-labelledby="schools-title">
@@ -602,13 +615,13 @@
   <section class="block" id="methodology" aria-labelledby="sources-title">
     <p class="eyebrow">Sources</p>
     <h2 id="sources-title">Evidence and methods</h2>
-    <p class="lede">The dashboard was last reviewed December 17, 2026. Louisiana participation figures run through October 2026. Federal figures run through September 2026.</p>
+    <p class="lede">Last reviewed December 18, 2026. Louisiana participation and renewals run through November 2026. Closures are effective through December 2026. Federal participation figures run through September 2026.</p>
     <details>
       <summary>Administrative records and downloads</summary>
       <ul>
-        <li><a href="data/child-participation-monthly.csv" download>Participation by age (CSV)</a> and <a href="data/ldh-snap-recipients-by-age-sfy2026.pdf">Archived LDH age tables through June 2026 (PDF)</a>. The <a href="https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-republican-megabill">CBPP SNAP Tracker</a> reports 82,959 fewer children from July 2025 to October 2026. The <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Age.pdf">LDH age tables for July through October 2026 (PDF)</a> confirm all four monthly counts in <a href="https://snaptracker.apps.cbpp.org/data/downloadable_data.xlsx">CBPP’s workbook</a>.</li>
-        <li><a href="data/statewide-snap-sfy2027.csv" download>Household and benefit comparison (CSV)</a> for July through October 2026. LDH fiscal totals were reviewed in extracted text. The original page image was unavailable during that check.</li>
-        <li><a href="data/closure-events-monthly.csv" download>Closure events by effective month (CSV)</a> through July 2026. Each report month precedes the effective month.</li>
+        <li><a href="data/child-participation-monthly.csv" download>Participation by age (CSV)</a> · <a href="data/ldh-snap-recipients-by-age-sfy2026.pdf">LDH age tables through June 2026 (PDF)</a> · <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Age.pdf?v=20261218">LDH age tables for July through November 2026 (PDF)</a>. The July through October child counts also match the <a href="https://snaptracker.apps.cbpp.org/data/downloadable_data.xlsx">CBPP workbook</a>.</li>
+        <li><a href="data/statewide-snap-sfy2027.csv" download>Households and benefits (CSV)</a> for July through November 2026. LDH reports benefits to the cent. The dashboard displays whole dollars.</li>
+        <li><a href="data/closure-events-monthly.csv" download>Closure events (CSV)</a> effective August 2025 through December 2026. Each report month precedes the effective month. <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Redets.pdf?v=20261218">Renewal decisions</a> are counted separately.</li>
         <li><a href="data/payment-accuracy.json">USDA accuracy data (JSON)</a> · <a href="data/current-snapshot.json">Current evidence and prior observations (JSON)</a>.</li>
       </ul>
     </details>
@@ -624,7 +637,7 @@
     </details>
     <details>
       <summary>State and federal policy records</summary>
-      <p>The <a href="#action">House study</a> is a proposal for legislative consideration. The <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm">enacted law</a>, <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-119hr11270rds.htm">pending Farm Bill text</a>, <a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm">Senate roll calls</a> and <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22936.htm">proposed USDA rule</a> have separate legal effects. See the <a href="data/congressional-watch.json">full congressional record (JSON)</a>.</p>
+      <p>The <a href="#action">House study</a> is a proposal for legislative consideration. The <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm">enacted law</a>, <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-119hr11270rds.htm">Farm Bill text received by the Senate</a>, <a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm">Senate roll calls</a> and <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22936.htm">proposed USDA rule</a> have separate legal effects. See the <a href="data/congressional-watch.json">full congressional record (JSON)</a>.</p>
     </details>
     <details id="research-hub">
       <summary>Historical releases, research and citation</summary>

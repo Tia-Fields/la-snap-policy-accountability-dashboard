@@ -1,6 +1,6 @@
 {
-  "review_date": "2026-12-17",
-  "dashboard_updated_at": "2026-12-17",
+  "review_date": "2026-12-18",
+  "dashboard_updated_at": "2026-12-18",
   "time_zone": "America/Chicago",
   "baseline_month": "2025-07",
   "implementation": "One reviewed GitHub release updates the display, downloads and evidence. Timestamps are set at release preparation. The reporting period and agency publication date are separate.",
@@ -45,7 +45,8 @@
       "total_change": -30606,
       "child_percent_change_1dp": -5.3,
       "total_percent_change_1dp": -4.7
-    }
+    },
+    "scope": "Historical crosscheck through October. The latest dashboard figures use LDH reports directly."
   },
   "usda_published_snapshot": {
     "source_type": "primary federal administrative tables",
@@ -123,32 +124,30 @@
       }
     },
     "verification_updated_at": "2026-12-17",
-    "index_note": "The December 16 index lists September 2026 as the latest month. The Louisiana figures match the December 11 tables."
+    "index_note": "The December 16 index lists September 2026 as the latest month. The Louisiana figures match the December 11 tables.",
+    "index_checked_on": "2026-12-18"
   },
   "original_ldh_cutoffs": {
-    "participation": "2026-10",
-    "renewals": "2026-06",
-    "earned_income_households": "2026-10",
-    "benefits": "2026-10",
-    "closures_report_month": "2026-06",
-    "closures_effective_month": "2026-07",
+    "participation": "2026-11",
+    "renewals": "2026-11",
+    "earned_income_households": "2026-11",
+    "benefits": "2026-11",
+    "closures_report_month": "2026-11",
+    "closures_effective_month": "2026-12",
     "district_benefit_month": "2025-12",
-    "statewide_child_age_report": "2026-06",
+    "statewide_child_age_report": "2026-11",
     "parish_children": "2026-06",
-    "households": "2026-10"
+    "households": "2026-11"
   },
   "access_gap": {
     "source_index": "https://ldh.la.gov/page/program-statistics-2026-2027",
-    "observed_response": "The December 8 check recovered text from the state fiscal year totals report. The page image, newer age table and closure detail were unavailable at that time. On December 17, the extracted LDH age report confirmed the July through October child counts.",
-    "interpretation": "The archived LDH age series ends in June 2026. The dashboard uses CBPP’s workbook for July through October 2026. The LDH age report confirms the child counts. The separate fiscal totals report supplies statewide participation, household, earnings and benefit figures without an age breakdown.",
-    "needed_original_reports": [
-      "FY2027 SNAP Cases Closed by Reason",
-      "FY2027 SNAP redetermination outcomes"
-    ]
+    "observed_response": "LDH published age, fiscal, closure and redetermination records for July through November 2026. Review used text extracted from the agency PDFs. Release dates were unavailable.",
+    "interpretation": "Each of five monthly age totals matched statewide participation. Archived geographic files remain at their original dates.",
+    "needed_original_reports": []
   },
   "presentation": {
     "main_focus": "Statewide child participation, procedural closures, state oversight, fiscal exposure and federal policy.",
-    "statewide_period": "2025-07 through 2026-10 inclusive",
+    "statewide_period": "2025-07 through 2026-11 inclusive",
     "usda_all_age_snapshot_position": "Separate from the state series. September 2026 is initial.",
     "closure_uncertainty_location": "SOURCES.md#important-closure-data-caveat",
     "historical_geographies": "Archive only. No public geographic tools.",
@@ -177,7 +176,7 @@
     "parishes_with_child_decline": 64,
     "parishes_checked": 64,
     "definition": "Children under 18. Counts are monthly participation observations, not longitudinal counts of unique exits.",
-    "published_rows_in_monthly_file": "2025-07 through 2026-06; the four later rows identify their own sources."
+    "published_rows_in_monthly_file": "July 2025 through June 2026. The next five rows use the state FY2027 LDH age report."
   },
   "child_poverty_context_file": "child-poverty-context.json",
   "payment_accuracy_file": "payment-accuracy.json",
@@ -325,68 +324,78 @@
   "ldh_benefit_issuance": {
     "source_type": "primary state administrative table",
     "source_title": "LDH statewide fiscal year totals and benefits issued by fiscal year",
-    "source_url": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf#page=1",
+    "source_url": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf?v=20261218#page=1",
     "source_page": 1,
     "source_publication_date": null,
-    "verified_on": "2026-12-08",
-    "verification_method": "July to September whole dollar values from the benefits report agree with the recovered fiscal year totals at their displayed precision. October is from the fiscal year totals report. The archived earlier display left October blank.",
+    "verified_on": "2026-12-18",
+    "verification_method": "Summed LDH fiscal totals at cent precision and checked all five months against the whole dollar benefits report.",
     "scope": "Statewide dollars issued. LDH excludes reinstated or reissued benefits.",
     "period": {
       "state_fiscal_year_ending": 2027,
       "start_month": "2026-07",
-      "end_month": "2026-10"
+      "end_month": "2026-11"
     },
     "records": [
       {
         "month": "2026-07",
-        "benefits_usd": 115072304,
+        "benefits_usd": 115072303.75,
         "comparison_month": "2025-07",
         "comparison_benefits_usd": 148695358.8,
-        "year_over_year_change_usd": -33623055,
+        "year_over_year_change_usd": -33623055.05,
         "year_over_year_percent_change": -22.6,
-        "benefits_precision": "whole dollars",
-        "year_over_year_change_precision": "approximate whole dollars"
+        "benefits_precision": "cents",
+        "year_over_year_change_precision": "cents"
       },
       {
         "month": "2026-08",
-        "benefits_usd": 116670847,
+        "benefits_usd": 116670847.0,
         "comparison_month": "2025-08",
-        "comparison_benefits_usd": 148179826,
-        "year_over_year_change_usd": -31508979,
+        "comparison_benefits_usd": 148179826.0,
+        "year_over_year_change_usd": -31508979.0,
         "year_over_year_percent_change": -21.3,
-        "benefits_precision": "whole dollars",
-        "year_over_year_change_precision": "approximate whole dollars"
+        "benefits_precision": "cents",
+        "year_over_year_change_precision": "cents"
       },
       {
         "month": "2026-09",
-        "benefits_usd": 121397294,
+        "benefits_usd": 121397293.98,
         "comparison_month": "2025-09",
         "comparison_benefits_usd": 144879155.28,
-        "year_over_year_change_usd": -23481861,
+        "year_over_year_change_usd": -23481861.3,
         "year_over_year_percent_change": -16.2,
-        "benefits_precision": "whole dollars",
-        "year_over_year_change_precision": "approximate whole dollars"
+        "benefits_precision": "cents",
+        "year_over_year_change_precision": "cents"
       },
       {
         "month": "2026-10",
         "benefits_usd": 118059452.8,
         "comparison_month": "2025-10",
-        "comparison_benefits_usd": 149373659,
+        "comparison_benefits_usd": 149373659.0,
         "year_over_year_change_usd": -31314206.2,
-        "year_over_year_percent_change": -21,
+        "year_over_year_percent_change": -21.0,
+        "benefits_precision": "cents",
+        "year_over_year_change_precision": "cents"
+      },
+      {
+        "month": "2026-11",
+        "benefits_usd": 117297535.25,
+        "comparison_month": "2025-11",
+        "comparison_benefits_usd": 143790728.0,
+        "year_over_year_change_usd": -26493192.75,
+        "year_over_year_percent_change": -18.4,
         "benefits_precision": "cents",
         "year_over_year_change_precision": "cents"
       }
     ],
     "annualized_benefit_share_illustration": {
-      "base_period": "2026-07 through 2026-10",
-      "periods_per_year": 3,
+      "base_period": "2026-07 through 2026-11",
+      "periods_per_year": 2.4,
       "assumed_state_share_percent": 10,
-      "annualized_benefit_share_millions_approximate": 141.36,
-      "interpretation": "Illustration if the four month average continues for twelve months. This excludes administrative costs. The actual FY2028 benefit assessment depends on the applicable certified rate and issuance.",
-      "annualized_issuance_usd": 1413599693,
-      "annualized_benefit_share_usd": 141359969,
-      "precision": "Approximate whole dollars based on the four published monthly inputs."
+      "annualized_benefit_share_millions_approximate": 141.24,
+      "interpretation": "Five month average extended over twelve months at a 10% share. Actual costs depend on issuance, the applicable payment error rate and the law in effect. Administration is separate.",
+      "annualized_issuance_usd": 1412393839,
+      "annualized_benefit_share_usd": 141239384,
+      "precision": "Full monthly amounts in cents, rounded after annualizing."
     },
     "federal_state_issuance_comparison": {
       "difference_definition": "USDA benefits less LDH benefits issued for the same calendar month, in dollars.",
@@ -410,10 +419,11 @@
           "usda_minus_ldh_usd": 76304
         }
       ],
-      "interpretation": "Published scopes differ. Federal tables may include disaster assistance and LDH excludes reinstated or reissued benefits. The source tables do not explain the dollar gaps."
+      "interpretation": "Published scopes differ. Federal tables may include disaster assistance and LDH excludes reinstated or reissued benefits. The source tables do not explain the dollar gaps.",
+      "precision": "Rounded to whole dollars for consistency with USDA."
     },
-    "dashboard_updated_at": "2026-12-08T08:03:34-06:00",
-    "overlap_source_url": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Ben_FY.pdf#page=1",
+    "dashboard_updated_at": "2026-12-18",
+    "overlap_source_url": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Ben_FY.pdf?v=20261218#page=1",
     "matched_four_month_comparison": {
       "months": "July through October",
       "current_year": 2026,
@@ -422,7 +432,8 @@
       "previous_usd": 591127999.08,
       "change_usd_approximate": -119928101,
       "percent_change_1dp": -20.3,
-      "precision": "The first three 2026 figures are whole dollars. The four month current sum and difference are approximate."
+      "precision": "The first three 2026 figures are whole dollars. The four month current sum and difference are approximate.",
+      "scope": "Prior comparison through October 2026 retained for reference."
     },
     "same_quarter_comparison": {
       "current_period": "July through September 2026",
@@ -431,11 +442,26 @@
       "previous_benefits_usd": 441754340,
       "change_usd": -88613895,
       "percent_change": -20.1,
-      "calculation": "Both quarters sum the same three calendar months from adjacent columns of the same LDH table. The current quarter sum agrees with the printed fiscal year to date actual total.",
-      "period_note": "Historical first quarter, July to September. The current four month comparison includes October."
+      "calculation": "Same three calendar months in adjoining fiscal years, summed from the whole dollar table.",
+      "period_note": "First quarter only. Current comparison covers July through November."
+    },
+    "matched_five_month_comparison": {
+      "months": "July through November",
+      "current_year": 2026,
+      "previous_year": 2025,
+      "current_usd": 588497432.78,
+      "previous_usd": 734918727.08,
+      "change_usd": -146421294.3,
+      "percent_change_1dp": -19.9
     }
   },
   "release_history": [
+    {
+      "updated_at": "2026-12-18",
+      "change": "Updated November LDH participation, benefits and renewals, closure events effective through December, and congressional passage of H.R. 11270. Enactment unconfirmed.",
+      "period": "State through November 2026, closures effective through December, USDA through September 2026.",
+      "previous_commit": "ff4266e75070f84d0ded916536606956d966d176"
+    },
     {
       "updated_at": "2026-12-17",
       "change": "Checked the USDA index and corroborated four child counts against LDH. All displayed figures and reporting periods remain unchanged.",
@@ -477,15 +503,15 @@
     }
   ],
   "statewide_sfy2027": {
-    "dashboard_updated_at": "2026-12-08T08:03:34-06:00",
+    "dashboard_updated_at": "2026-12-18",
     "source_title": "LDH SNAP State Fiscal Year 2026/2027 Totals",
-    "source_url": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf#page=1",
+    "source_url": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf?v=20261218#page=1",
     "source_publication_date": null,
-    "retrieval_date": "2026-12-08",
-    "source_check": "December 8 source review read the original extracted PDF text. Page image and repeat PDF retrieval were unavailable at publication. All four recipient values also agree with the CBPP state agency worksheet.",
+    "retrieval_date": "2026-12-18",
+    "source_check": "All five age totals reconcile with the fiscal report. Benefit amounts agree with the LDH issuance series when rounded to whole dollars.",
     "data_file": "data/statewide-snap-sfy2027.csv",
     "period_start": "2026-07",
-    "period_end": "2026-10",
+    "period_end": "2026-11",
     "source_revision_status": "unspecified",
     "geography": "Louisiana statewide",
     "october": {
@@ -499,17 +525,40 @@
       "recipients": 805633,
       "households": 396857,
       "households_with_earned_income": 116054,
-      "benefits_usd": 148695358.8
+      "benefits_usd": 148695358.8,
+      "children_under_18": 363165,
+      "adults": 442468
     },
     "baseline_change": {
-      "recipients": -184696,
-      "households": -85785,
-      "households_with_earned_income": -34501
-    }
+      "children_under_18": -77152,
+      "adults": -98151,
+      "recipients": -175303,
+      "households": -82330,
+      "households_with_earned_income": -31601
+    },
+    "november": {
+      "children_under_18": 286013,
+      "adults": 344317,
+      "recipients": 630330,
+      "households": 314527,
+      "households_with_earned_income": 84453,
+      "benefits_usd": 117297535.25
+    },
+    "child_share_of_decline_percent": 44.0,
+    "change_since_october": {
+      "children_under_18": 5807,
+      "adults": 3586,
+      "recipients": 9393,
+      "households": 3455,
+      "households_with_earned_income": 2900
+    },
+    "age_source": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Age.pdf?v=20261218",
+    "age_method": "Summed 64 parish rows and Other for each month. Virtual rows were zero.",
+    "age_file": "data/child-participation-monthly.csv"
   },
   "policy_legislative_review": {
-    "reviewed_at": "2026-12-16",
-    "status": "Senate considering bill; cloture filed on legislation. Final Senate passage and enactment pending verification.",
+    "reviewed_at": "2026-12-18",
+    "status": "Passed Congress. Enactment unconfirmed.",
     "agreement_released": "2026-12-06",
     "technical_corrections": "2026-12-08",
     "house_vote": {
@@ -518,23 +567,32 @@
       "event_at": "2026-12-11T09:54:22-06:00",
       "time_basis": "House Clerk floor event time converted from Eastern",
       "title": "House passes Farm Bill",
-      "detail": "Roll call 355: 376 yeas, 43 nays. Senate passage and enactment remain pending.",
-      "source": "https://clerk.house.gov/FloorSummary/ViewFloorActions",
+      "detail": "The House passed H.R. 11270 by 376 to 43 on December 11.",
+      "source": "https://clerk.house.gov/Votes/2026355",
       "roll_call": 355,
       "yeas": 376,
       "nays": 43,
       "measure": "H.R. 11270",
-      "stage": "House passage"
+      "stage": "House passage",
+      "not_voting": 12,
+      "louisiana": {
+        "Troy Carter": "Yea",
+        "Cleo Fields": "Yea",
+        "Clay Higgins": "Nay",
+        "Mike Johnson": "No recorded vote",
+        "Julia Letlow": "Yea",
+        "Steve Scalise": "Nay"
+      }
     },
     "current_general_benefit_start": "2027-10-01",
     "proposed_general_benefit_start": "2029-10-01",
     "administrative_state_share": 0.75,
     "administrative_share_effective": "2026-10-01",
-    "summary": "The House passed H.R. 11270 by 376 to 43 on December 11. The Senate invoked cloture on the motion to proceed by 83 to 6 on December 14, approved the motion to proceed by voice vote on December 15, and Majority Leader Thune filed cloture on the bill itself. Final Senate passage and enactment remain pending verification. Section 4102 in the Senate received text would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029. The separate 75% state administrative share remains in effect.",
+    "summary": "The House passed H.R. 11270 by 376 to 43 on December 11. The Senate voted 92 to 7 for cloture on December 17 and 88 to 9 for passage on December 18. Enactment was unconfirmed at review. If enacted, Section 4102 would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029. The 75% state administrative share would continue.",
     "sources": {
       "agreement": "https://www.agriculture.senate.gov/farm-bill",
       "text": "https://www.agriculture.senate.gov/agricultural-act-of-2026-farm-bill-20",
-      "vote": "https://clerk.house.gov/Votes/2026353?Page=2",
+      "vote": "https://clerk.house.gov/Votes/2026355",
       "commitment": "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8301",
       "crs": "https://www.everycrsreport.com/files/2026-12-08_IN12723_552f7cbe64c5b1864cf2a455e0d44a7886690646.html",
       "funding": "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
@@ -546,7 +604,7 @@
       "section_4102": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-119hr11270rds.htm",
       "senate_committee": "https://www.agriculture.senate.gov/farm-bill",
       "governors_letter": "https://governor.nc.gov/december-10-2026-joint-letter-led-governor-stein-letter-us-department-agriculture",
-      "house_passage_vote": "https://clerk.house.gov/Votes/2026355?Page=1",
+      "house_passage_vote": "https://clerk.house.gov/Votes/2026355",
       "senate_floor_log": "https://www.periodicalpress.senate.gov/",
       "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "independent_corroboration": "https://apnews.com/article/776d9ada83725235ce650b4cb83e5e43",
@@ -565,7 +623,12 @@
       "senate_december_15_log": "https://www.periodicalpress.senate.gov/tuesday-december-15-2026-2/",
       "senate_december_15_schedule": "https://www.democrats.senate.gov/2026/12/14/schedule-for-tuesday-december-15-2026",
       "bbce_proposed_rule": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22936.htm",
-      "senate_december_16_schedule": "https://www.democrats.senate.gov/2026/12/15/schedule-for-wednesday-december-16-2026"
+      "senate_december_16_schedule": "https://www.democrats.senate.gov/2026/12/15/schedule-for-wednesday-december-16-2026",
+      "senate_bill_cloture_vote": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.htm",
+      "senate_passage_vote": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+      "senate_passage_log": "https://www.dailypress.senate.gov/friday-december-18-2026/",
+      "senate_agriculture_passage": "https://www.agriculture.senate.gov/newsroom/rep/press/release/boozman-klobuchar-applaud-senate-passage-of-the-farm-bill",
+      "white_house_statements": "https://www.whitehouse.gov/briefings-statements/"
     },
     "rule_votes": [
       {
@@ -599,27 +662,36 @@
       "event_at": "2026-12-11T09:54:22-06:00",
       "time_basis": "House Clerk floor event time converted from Eastern",
       "title": "House passes Farm Bill",
-      "detail": "Roll call 355: 376 yeas, 43 nays. Senate passage and enactment remain pending.",
-      "source": "https://clerk.house.gov/FloorSummary/ViewFloorActions",
+      "detail": "The House passed H.R. 11270 by 376 to 43 on December 11.",
+      "source": "https://clerk.house.gov/Votes/2026355",
       "roll_call": 355,
       "yeas": 376,
       "nays": 43,
       "measure": "H.R. 11270",
-      "stage": "House passage"
+      "stage": "House passage",
+      "not_voting": 12,
+      "louisiana": {
+        "Troy Carter": "Yea",
+        "Cleo Fields": "Yea",
+        "Clay Higgins": "Nay",
+        "Mike Johnson": "No recorded vote",
+        "Julia Letlow": "Yea",
+        "Steve Scalise": "Nay"
+      }
     },
     "verification": {
       "house_passage": "December 11, 2026. The House Clerk reports 376 yeas and 43 nays on vote 355.",
-      "roll_call_detail": "House roll call 355 and Senate roll call 307 verified directly.",
+      "roll_call_detail": "Verified House vote 355 and Senate votes 307, 315 and 317.",
       "engrossed_text": "Section 4102 verified in the House engrossed text.",
       "senate_receipt": "The Senate received H.R. 11270 and read it twice on December 11, 2026.",
       "senate_received_text": "Section 4102 verified in the text received by the Senate on December 11, 2026.",
       "senate_cloture": "On December 14 the Senate invoked cloture on the motion to proceed by 83 to 6. The vote limited debate on taking up the bill.",
-      "senate_passage": "Pending at the December 16 review.",
-      "enactment": "Pending at the December 16 review.",
-      "congress_gov": "Direct retrieval unavailable. Verification used the House Clerk, Senate floor records, Senate votes and GovInfo.",
+      "senate_passage": "Verified December 18, 2026. Senate vote 317 passed 88 to 9 with three senators not voting.",
+      "enactment": "Unconfirmed as of December 18, 2026. The calculator keeps the existing statute as its default.",
+      "congress_gov": "The retrieved Congress.gov record ended December 17. The Senate roll call and committee statement establish final passage on December 18.",
       "senate_motion_to_proceed": "Approved by voice vote December 15, 2026.",
-      "senate_bill_cloture": "Filed December 15, 2026; vote pending verification.",
-      "amendment_verification": "Individual amendment texts and December 16 filing deadline not independently retrieved during this update."
+      "senate_bill_cloture": "The Senate invoked cloture on the bill on December 17 by 92 to 7 in roll call 315.",
+      "amendment_verification": "The committee confirmed the bill advances to the president. Section 4102 was checked in the text received by the Senate. No enrolled copy was available for a separate comparison."
     },
     "related_senate_proceedings": {
       "date": "2026-12-11",
@@ -636,7 +708,7 @@
       "time": "16:22 CST",
       "time_basis": "The Senate roll call record lists 5:22 p.m. Eastern. The Senate Press Gallery logged the result at 6:33 p.m. Eastern.",
       "title": "Senate limits debate on taking up the Farm Bill",
-      "detail": "The Senate voted 83 to 6 to invoke cloture on the motion to proceed to H.R. 11270. Final passage requires separate Senate action.",
+      "detail": "The Senate voted 83 to 6 to limit debate on taking up H.R. 11270.",
       "measure": "H.R. 11270",
       "stage": "Senate invoked cloture on the motion to proceed",
       "roll_call": 307,
@@ -665,12 +737,51 @@
       "source": "https://www.periodicalpress.senate.gov/tuesday-december-15-2026-2/"
     },
     "senate_bill_cloture": {
+      "date": "2026-12-17",
+      "time": "10:00 CST",
+      "time_basis": "Senate roll call time converted from Eastern",
+      "event_at": "2026-12-17T10:00-06:00",
+      "title": "Senate limits debate on the Farm Bill",
+      "detail": "Both Louisiana senators supported cloture. The Senate held a separate vote on passage on December 18.",
+      "measure": "H.R. 11270",
+      "stage": "Cloture on the bill",
+      "roll_call": 315,
+      "yeas": 92,
+      "nays": 7,
+      "not_voting": 1,
+      "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.htm",
+      "louisiana": {
+        "Bill Cassidy": "Yea",
+        "John Kennedy": "Yea"
+      }
+    },
+    "senate_bill_cloture_filing": {
       "date": "2026-12-15",
       "title": "Cloture filed on Farm Bill",
-      "detail": "Majority Leader Thune filed cloture on H.R. 11270 itself. Cloture vote and final passage pending verification.",
+      "detail": "Cloture was filed on the bill on December 15.",
       "measure": "H.R. 11270",
       "stage": "Senate considering bill; cloture filed on legislation",
       "source": "https://www.periodicalpress.senate.gov/tuesday-december-15-2026-2/"
+    },
+    "senate_passage": {
+      "date": "2026-12-18",
+      "time": "09:03 CST",
+      "time_basis": "Senate roll call time converted from Eastern",
+      "event_at": "2026-12-18T09:03-06:00",
+      "title": "Senate passes the Farm Bill",
+      "detail": "The Senate passed H.R. 11270 by 88 to 9. The Senate Agriculture Committee confirmed the bill advances to the president.",
+      "measure": "H.R. 11270",
+      "stage": "Senate passage",
+      "roll_call": 317,
+      "yeas": 88,
+      "nays": 9,
+      "not_voting": 3,
+      "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+      "result_source": "https://www.agriculture.senate.gov/newsroom/rep/press/release/boozman-klobuchar-applaud-senate-passage-of-the-farm-bill",
+      "louisiana": {
+        "Bill Cassidy": "Yea",
+        "John Kennedy": "Nay"
+      }
     }
   },
   "research_expansion": {
@@ -681,9 +792,29 @@
     "school_inventory_status": "source located; complete extraction and reconciliation pending"
   },
   "congressional_watch": {
-    "reviewed_at": "2026-12-16",
-    "status": "The House passed H.R. 11270 by 376 to 43 on December 11. The Senate invoked cloture on the motion to proceed by 83 to 6 on December 14, approved the motion to proceed by voice vote on December 15, and Majority Leader Thune filed cloture on the bill itself. Final Senate passage and enactment remain pending verification. Section 4102 in the Senate received text would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029. The separate 75% state administrative share remains in effect.",
-    "event_log": "data/congressional-watch.json"
+    "reviewed_at": "2026-12-18",
+    "status": "The House passed H.R. 11270 by 376 to 43 on December 11. The Senate voted 92 to 7 for cloture on December 17 and 88 to 9 for passage on December 18. Enactment was unconfirmed at review. If enacted, Section 4102 would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029. The 75% state administrative share would continue.",
+    "event_log": "data/congressional-watch.json",
+    "latest_vote": {
+      "date": "2026-12-18",
+      "time": "09:03 CST",
+      "time_basis": "Senate roll call time converted from Eastern",
+      "event_at": "2026-12-18T09:03-06:00",
+      "title": "Senate passes the Farm Bill",
+      "detail": "The Senate passed H.R. 11270 by 88 to 9. The Senate Agriculture Committee confirmed the bill advances to the president.",
+      "measure": "H.R. 11270",
+      "stage": "Senate passage",
+      "roll_call": 317,
+      "yeas": 88,
+      "nays": 9,
+      "not_voting": 3,
+      "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+      "result_source": "https://www.agriculture.senate.gov/newsroom/rep/press/release/boozman-klobuchar-applaud-senate-passage-of-the-farm-bill",
+      "louisiana": {
+        "Bill Cassidy": "Yea",
+        "John Kennedy": "Nay"
+      }
+    }
   },
   "regulatory_watch": {
     "reviewed_at": "2026-12-11T10:13:00-06:00",
@@ -710,14 +841,41 @@
   },
   "closure_events": {
     "file": "data/closure-events-monthly.csv",
-    "first_effective_month": "2025-08",
-    "last_effective_month": "2026-07",
+    "first_report_month": "2026-07",
+    "last_report_month": "2026-11",
+    "first_effective_month": "2026-08",
+    "last_effective_month": "2026-12",
     "unit": "Recorded closure events across all ages",
-    "total": 322048,
-    "procedural": 242560,
-    "share_percent": 75.3,
-    "sensitivity_excluding_february_2026_percent": 74.8,
-    "condition": "Published totals retained. Matching major categories in December 2025 and February 2026 require reconciliation.",
-    "source": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Closures.pdf"
+    "total": 103773,
+    "procedural": 72351,
+    "share_percent": 69.7,
+    "source": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Closures.pdf?v=20261218",
+    "condition": "This five month window is separate from the earlier twelve months. LDH extended August renewals and simplified reports by one month due to Tropical Storm Arthur.",
+    "reviewed_on": "2026-12-18"
+  },
+  "closure_events_history": [
+    {
+      "file": "data/closure-events-monthly.csv",
+      "first_effective_month": "2025-08",
+      "last_effective_month": "2026-07",
+      "unit": "Recorded closure events across all ages",
+      "total": 322048,
+      "procedural": 242560,
+      "share_percent": 75.3,
+      "sensitivity_excluding_february_2026_percent": 74.8,
+      "condition": "Published totals retained. Matching major categories in December 2025 and February 2026 require reconciliation.",
+      "source": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Closures.pdf"
+    }
+  ],
+  "redeterminations": {
+    "source": "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Redets.pdf?v=20261218",
+    "month": "2026-11",
+    "reviewed_on": "2026-12-18",
+    "certified": 2927,
+    "rejected": 4212,
+    "total": 7139,
+    "certified_pct": 41.0,
+    "rejected_pct": 59.0,
+    "unit": "Redetermination decisions. These cannot be added to the closure totals."
   }
 }

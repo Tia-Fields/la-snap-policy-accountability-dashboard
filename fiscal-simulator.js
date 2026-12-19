@@ -29,7 +29,7 @@
       get('rates').hidden = deferred;
       for (const rate of rates) rate.disabled = deferred;
       setText('timing', deferred
-        ? 'The proposed delay would start benefit sharing on October 1, 2029. Louisiana would pay no state benefit share in FY2028 or FY2029. Added administrative costs would continue.'
+        ? 'If enacted, Section 4102 would start benefit sharing on October 1, 2029 using the FY2027 payment error rate. Louisiana would pay no state benefit share in FY2028 or FY2029. Added administrative costs would continue.'
         : 'The general start for benefit sharing is October 1, 2027. This model excludes special statutory start dates. Louisiana’s higher administrative share began October 1, 2026.');
 
       const messages = [];
@@ -60,7 +60,7 @@
         setText('total-' + year, money(cost + additional));
         return money(cost + additional);
       });
-      const name = deferred ? 'Proposed delay if enacted' : 'Current law under the general start date';
+      const name = deferred ? 'Farm Bill if enacted' : 'Current law under the general start date';
       setText('summary', name + '. Estimated additional state costs are ' + totals[0] + ' in FY2028 and ' + totals[1] + ' in FY2029.');
       const exception = !deferred && rates.some(rate => rate.valueAsNumber * 1.5 >= 20);
       setText('exception', exception

@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-16",
-  "status": "The House passed H.R. 11270 by 376 to 43 on December 11. The Senate invoked cloture on the motion to proceed by 83 to 6 on December 14, approved the motion to proceed by voice vote on December 15, and Majority Leader Thune filed cloture on the bill itself. Final Senate passage and enactment remain pending verification. Section 4102 in the Senate received text would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029. The separate 75% state administrative share remains in effect.",
+  "reviewed_at": "2026-12-18",
+  "status": "The House passed H.R. 11270 by 376 to 43 on December 11. The Senate voted 92 to 7 for cloture on December 17 and 88 to 9 for passage on December 18. Enactment was unconfirmed at review. If enacted, Section 4102 would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029. The 75% state administrative share would continue.",
   "events": [
     {
       "date": "2026-12-09",
@@ -148,13 +148,22 @@
       "event_at": "2026-12-11T09:54:22-06:00",
       "time_basis": "House Clerk floor event time converted from Eastern",
       "title": "House passes Farm Bill",
-      "detail": "Roll call 355: 376 yeas, 43 nays. Senate passage and enactment remain pending.",
-      "source": "https://clerk.house.gov/FloorSummary/ViewFloorActions",
+      "detail": "The House passed H.R. 11270 by 376 to 43 on December 11.",
+      "source": "https://clerk.house.gov/Votes/2026355",
       "roll_call": 355,
       "yeas": 376,
       "nays": 43,
       "measure": "H.R. 11270",
-      "stage": "House passage"
+      "stage": "House passage",
+      "not_voting": 12,
+      "louisiana": {
+        "Troy Carter": "Yea",
+        "Cleo Fields": "Yea",
+        "Clay Higgins": "Nay",
+        "Mike Johnson": "No recorded vote",
+        "Julia Letlow": "Yea",
+        "Steve Scalise": "Nay"
+      }
     },
     {
       "date": "2026-12-11",
@@ -230,6 +239,45 @@
       "measure": "H.R. 11270",
       "stage": "Senate considering bill; cloture filed on legislation",
       "source": "https://www.periodicalpress.senate.gov/tuesday-december-15-2026-2/"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "10:00 CST",
+      "time_basis": "Senate roll call time converted from Eastern",
+      "event_at": "2026-12-17T10:00-06:00",
+      "title": "Senate limits debate on the Farm Bill",
+      "detail": "Both Louisiana senators supported cloture. The Senate held a separate vote on passage on December 18.",
+      "measure": "H.R. 11270",
+      "stage": "Cloture on the bill",
+      "roll_call": 315,
+      "yeas": 92,
+      "nays": 7,
+      "not_voting": 1,
+      "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.htm",
+      "louisiana": {
+        "Bill Cassidy": "Yea",
+        "John Kennedy": "Yea"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "time": "09:03 CST",
+      "time_basis": "Senate roll call time converted from Eastern",
+      "event_at": "2026-12-18T09:03-06:00",
+      "title": "Senate passes the Farm Bill",
+      "detail": "The Senate passed H.R. 11270 by 88 to 9. The Senate Agriculture Committee confirmed the bill advances to the president.",
+      "measure": "H.R. 11270",
+      "stage": "Senate passage",
+      "roll_call": 317,
+      "yeas": 88,
+      "nays": 9,
+      "not_voting": 3,
+      "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+      "result_source": "https://www.agriculture.senate.gov/newsroom/rep/press/release/boozman-klobuchar-applaud-senate-passage-of-the-farm-bill",
+      "louisiana": {
+        "Bill Cassidy": "Yea",
+        "John Kennedy": "Nay"
+      }
     }
   ],
   "sources": {
@@ -245,7 +293,7 @@
     "section_4102": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-119hr11270rds.htm",
     "senate_committee": "https://www.agriculture.senate.gov/farm-bill",
     "governors_letter": "https://governor.nc.gov/december-10-2026-joint-letter-led-governor-stein-letter-us-department-agriculture",
-    "house_passage_vote": "https://clerk.house.gov/Votes/2026355?Page=1",
+    "house_passage_vote": "https://clerk.house.gov/Votes/2026355",
     "senate_floor_log": "https://www.periodicalpress.senate.gov/",
     "congress_gov": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
     "independent_corroboration": "https://apnews.com/article/776d9ada83725235ce650b4cb83e5e43",
@@ -262,37 +310,44 @@
     "senate_december_15_log": "https://www.periodicalpress.senate.gov/tuesday-december-15-2026-2/",
     "senate_december_15_schedule": "https://www.democrats.senate.gov/2026/12/14/schedule-for-tuesday-december-15-2026",
     "bbce_proposed_rule": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22936.htm",
-    "senate_december_16_schedule": "https://www.democrats.senate.gov/2026/12/15/schedule-for-wednesday-december-16-2026"
+    "senate_december_16_schedule": "https://www.democrats.senate.gov/2026/12/15/schedule-for-wednesday-december-16-2026",
+    "senate_bill_cloture_vote": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.htm",
+    "senate_passage_vote": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+    "senate_passage_log": "https://www.dailypress.senate.gov/friday-december-18-2026/",
+    "senate_agriculture_passage": "https://www.agriculture.senate.gov/newsroom/rep/press/release/boozman-klobuchar-applaud-senate-passage-of-the-farm-bill",
+    "white_house_statements": "https://www.whitehouse.gov/briefings-statements/"
   },
   "previous_review": {
-    "reviewed_at": "2026-12-11T12:52:00-06:00",
-    "status": "House passed H.R. 11270 on December 11 at 9:54:22 a.m. CST, 376 yeas to 43 nays (roll call 355). The House Clerk floor record reconfirms passage under a closed rule. Section 4102 in the introduced text proposes moving the general benefit cost share start to October 1, 2029 (FY2030), using FY2027 payment error rates for the initial year. Senate receipt, passage and enactment are not verified. The December 11 Senate vote 303 concerns cloture on H.R. 1520, not the Farm Bill. Current law retains the general October 1, 2027 start, subject to statutory exceptions. The 75 percent state administrative share is separate and unchanged by the proposed benefit delay.",
+    "reviewed_at": "2026-12-16",
+    "status": "The House passed H.R. 11270 by 376 to 43 on December 11. The Senate invoked cloture on the motion to proceed by 83 to 6 on December 14, approved the motion to proceed by voice vote on December 15, and Majority Leader Thune filed cloture on the bill itself. Final Senate passage and enactment remain pending verification. Section 4102 in the Senate received text would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029. The separate 75% state administrative share remains in effect.",
     "verification": {
-      "house_floor_latest": "2026-12-11T10:28:07-06:00",
-      "congress_gov": "direct retrieval blocked",
-      "roll_call_detail": "reported accessible during 12:35 p.m. review; repeat direct retrieval unsuccessful; official floor summary reconfirms 376 to 43",
-      "introduced_section_4102": "pages 322 and 323 visually verified",
-      "engrossed_text": "not independently retrieved",
-      "senate_receipt": "not verified",
-      "senate_passage": "not verified",
-      "enactment": "not verified",
-      "senate_vote_303": "H.R. 1520 cloture, not H.R. 11270",
-      "senate_committee_status": "negotiated December 6 text, corrected December 8"
+      "house_passage": "December 11, 2026. The House Clerk reports 376 yeas and 43 nays on vote 355.",
+      "roll_call_detail": "House roll call 355 and Senate roll call 307 verified directly.",
+      "engrossed_text": "Section 4102 verified in the House engrossed text.",
+      "senate_receipt": "The Senate received H.R. 11270 and read it twice on December 11, 2026.",
+      "senate_received_text": "Section 4102 verified in the text received by the Senate on December 11, 2026.",
+      "senate_cloture": "On December 14 the Senate invoked cloture on the motion to proceed by 83 to 6. The vote limited debate on taking up the bill.",
+      "senate_passage": "Pending at the December 16 review.",
+      "enactment": "Pending at the December 16 review.",
+      "congress_gov": "Direct retrieval unavailable. Verification used the House Clerk, Senate floor records, Senate votes and GovInfo.",
+      "senate_motion_to_proceed": "Approved by voice vote December 15, 2026.",
+      "senate_bill_cloture": "Filed December 15, 2026; vote pending verification.",
+      "amendment_verification": "Individual amendment texts and December 16 filing deadline not independently retrieved during this update."
     }
   },
   "verification": {
     "house_passage": "December 11, 2026. The House Clerk reports 376 yeas and 43 nays on vote 355.",
-    "roll_call_detail": "House roll call 355 and Senate roll call 307 verified directly.",
+    "roll_call_detail": "Verified House vote 355 and Senate votes 307, 315 and 317.",
     "engrossed_text": "Section 4102 verified in the House engrossed text.",
     "senate_receipt": "The Senate received H.R. 11270 and read it twice on December 11, 2026.",
     "senate_received_text": "Section 4102 verified in the text received by the Senate on December 11, 2026.",
     "senate_cloture": "On December 14 the Senate invoked cloture on the motion to proceed by 83 to 6. The vote limited debate on taking up the bill.",
-    "senate_passage": "Pending at the December 16 review.",
-    "enactment": "Pending at the December 16 review.",
-    "congress_gov": "Direct retrieval unavailable. Verification used the House Clerk, Senate floor records, Senate votes and GovInfo.",
+    "senate_passage": "Verified December 18, 2026. Senate vote 317 passed 88 to 9 with three senators not voting.",
+    "enactment": "Unconfirmed as of December 18, 2026. The calculator keeps the existing statute as its default.",
+    "congress_gov": "The retrieved Congress.gov record ended December 17. The Senate roll call and committee statement establish final passage on December 18.",
     "senate_motion_to_proceed": "Approved by voice vote December 15, 2026.",
-    "senate_bill_cloture": "Filed December 15, 2026; vote pending verification.",
-    "amendment_verification": "Individual amendment texts and December 16 filing deadline not independently retrieved during this update."
+    "senate_bill_cloture": "The Senate invoked cloture on the bill on December 17 by 92 to 7 in roll call 315.",
+    "amendment_verification": "The committee confirmed the bill advances to the president. Section 4102 was checked in the text received by the Senate. No enrolled copy was available for a separate comparison."
   },
   "review_history": [
     {
@@ -331,6 +386,24 @@
         "senate_vote_303": "H.R. 1520 cloture, not H.R. 11270",
         "senate_committee_status": "negotiated December 6 text, corrected December 8"
       }
+    },
+    {
+      "reviewed_at": "2026-12-16",
+      "status": "The House passed H.R. 11270 by 376 to 43 on December 11. The Senate invoked cloture on the motion to proceed by 83 to 6 on December 14, approved the motion to proceed by voice vote on December 15, and Majority Leader Thune filed cloture on the bill itself. Final Senate passage and enactment remain pending verification. Section 4102 in the Senate received text would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029. The separate 75% state administrative share remains in effect.",
+      "verification": {
+        "house_passage": "December 11, 2026. The House Clerk reports 376 yeas and 43 nays on vote 355.",
+        "roll_call_detail": "House roll call 355 and Senate roll call 307 verified directly.",
+        "engrossed_text": "Section 4102 verified in the House engrossed text.",
+        "senate_receipt": "The Senate received H.R. 11270 and read it twice on December 11, 2026.",
+        "senate_received_text": "Section 4102 verified in the text received by the Senate on December 11, 2026.",
+        "senate_cloture": "On December 14 the Senate invoked cloture on the motion to proceed by 83 to 6. The vote limited debate on taking up the bill.",
+        "senate_passage": "Pending at the December 16 review.",
+        "enactment": "Pending at the December 16 review.",
+        "congress_gov": "Direct retrieval unavailable. Verification used the House Clerk, Senate floor records, Senate votes and GovInfo.",
+        "senate_motion_to_proceed": "Approved by voice vote December 15, 2026.",
+        "senate_bill_cloture": "Filed December 15, 2026; vote pending verification.",
+        "amendment_verification": "Individual amendment texts and December 16 filing deadline not independently retrieved during this update."
+      }
     }
   ],
   "related_senate_proceedings": {
@@ -344,23 +417,27 @@
     "source": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
   },
   "measure": "H.R. 11270",
-  "stage": "Senate considering bill; cloture filed on legislation",
-  "review_basis": "December 15 floor log confirms the voice vote and cloture filing. Roll call 307 remains the latest recorded Farm Bill roll call. Individual amendment texts and the amendment deadline were not independently retrieved during the December 16 update.",
+  "stage": "Passed Congress. Enactment unconfirmed.",
+  "review_basis": "House Clerk vote 355, Senate votes 315 and 317, Senate Agriculture Committee announcement and Section 4102 in the bill received by the Senate.",
   "latest_vote": {
-    "date": "2026-12-14",
-    "time": "16:22 CST",
-    "time_basis": "The Senate roll call record lists 5:22 p.m. Eastern. The Senate Press Gallery logged the result at 6:33 p.m. Eastern.",
-    "title": "Senate limits debate on taking up the Farm Bill",
-    "detail": "The Senate voted 83 to 6 to invoke cloture on the motion to proceed to H.R. 11270. Final passage requires separate Senate action.",
+    "date": "2026-12-18",
+    "time": "09:03 CST",
+    "time_basis": "Senate roll call time converted from Eastern",
+    "event_at": "2026-12-18T09:03-06:00",
+    "title": "Senate passes the Farm Bill",
+    "detail": "The Senate passed H.R. 11270 by 88 to 9. The Senate Agriculture Committee confirmed the bill advances to the president.",
     "measure": "H.R. 11270",
-    "stage": "Senate invoked cloture on the motion to proceed",
-    "roll_call": 307,
-    "yeas": 83,
-    "nays": 6,
-    "not_voting": 11,
-    "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00307.htm",
-    "result_source": "https://www.dailypress.senate.gov/monday-december-14-2026/",
-    "event_at": "2026-12-14T16:22-06:00"
+    "stage": "Senate passage",
+    "roll_call": 317,
+    "yeas": 88,
+    "nays": 9,
+    "not_voting": 3,
+    "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+    "result_source": "https://www.agriculture.senate.gov/newsroom/rep/press/release/boozman-klobuchar-applaud-senate-passage-of-the-farm-bill",
+    "louisiana": {
+      "Bill Cassidy": "Yea",
+      "John Kennedy": "Nay"
+    }
   },
   "benefit_cost_sharing": {
     "current_law": {
@@ -377,7 +454,7 @@
     },
     "proposed": {
       "authority": "H.R. 11270, section 4102",
-      "status": "Pending",
+      "status": "Passed Congress. Enactment unconfirmed.",
       "general_start": "2029-10-01",
       "first_federal_fiscal_year": 2030,
       "first_year_payment_error_rate_year": 2027,
