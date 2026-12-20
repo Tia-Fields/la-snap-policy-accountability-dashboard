@@ -502,6 +502,16 @@
   "release_history": [
     {
       "updated_at": "2026-12-20",
+      "verified_at": "2026-12-20T11:35:00-06:00",
+      "change": "Updated federal legislative status to presidential presentment and enrollment; presidential signature, enactment and public law number remain unverified. Published figures and reporting periods remain unchanged.",
+      "period": "December 20, 2026 federal status review",
+      "sources": [
+        "policy_legislative_review",
+        "congressional_watch"
+      ]
+    },
+    {
+      "updated_at": "2026-12-20",
       "change": "Recorded FNS source verification, repaired archive links and added a pending CBPP November transparency note. Published figures and periods remain unchanged.",
       "period": "October 2026 state series and September 2026 federal series",
       "sources": [
@@ -581,8 +591,8 @@
     }
   },
   "policy_legislative_review": {
-    "reviewed_at": "2026-12-16",
-    "status": "Senate considering bill; cloture filed on legislation. Final Senate passage and enactment pending verification.",
+    "reviewed_at": "2026-12-20T11:35:00-06:00",
+    "status": "Presented to President December 18, 2026; enrollment dated December 19, 2026. Presidential signature, enactment and public law number remain unverified. Official sources: Congress.gov and GovInfo.",
     "agreement_released": "2026-12-06",
     "technical_corrections": "2026-12-08",
     "house_vote": {
@@ -603,7 +613,7 @@
     "proposed_general_benefit_start": "2029-10-01",
     "administrative_state_share": 0.75,
     "administrative_share_effective": "2026-10-01",
-    "summary": "The House passed H.R. 11270 by 376 to 43 on December 11. The Senate invoked cloture on the motion to proceed by 83 to 6 on December 14, approved the motion to proceed by voice vote on December 15, and Majority Leader Thune filed cloture on the bill itself. Final Senate passage and enactment remain pending verification. Section 4102 in the Senate received text would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029. The separate 75% state administrative share remains in effect.",
+    "summary": "The Senate passed H.R. 11270 without amendment on December 18, 2026, by 88 to 9 (roll call 317). Presented to President December 18, 2026; enrollment dated December 19, 2026. Presidential signature, enactment and public law number remain unverified. Official sources: Congress.gov and GovInfo. Section 4102 in the Senate received text would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029, using the FY2027 payment error rate for the first year. The operative Section 4102 text in the enrolled bill was not independently extracted during the December 20, 2026, 11:35 AM CST verification. The separate 75% state administrative share remains in effect.",
     "sources": {
       "agreement": "https://www.agriculture.senate.gov/farm-bill",
       "text": "https://www.agriculture.senate.gov/agricultural-act-of-2026-farm-bill-20",
@@ -638,7 +648,10 @@
       "senate_december_15_log": "https://www.periodicalpress.senate.gov/tuesday-december-15-2026-2/",
       "senate_december_15_schedule": "https://www.democrats.senate.gov/2026/12/14/schedule-for-tuesday-december-15-2026",
       "bbce_proposed_rule": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22936.htm",
-      "senate_december_16_schedule": "https://www.democrats.senate.gov/2026/12/15/schedule-for-wednesday-december-16-2026"
+      "senate_december_16_schedule": "https://www.democrats.senate.gov/2026/12/15/schedule-for-wednesday-december-16-2026",
+      "congress_gov_actions": "https://www.congress.gov/bill/119th-congress/house-bill/11270/all-actions",
+      "enrolled_bill": "https://www.govinfo.gov/app/details/BILLS-119hr11270enr",
+      "senate_passage_vote": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm"
     },
     "rule_votes": [
       {
@@ -687,12 +700,13 @@
       "senate_receipt": "The Senate received H.R. 11270 and read it twice on December 11, 2026.",
       "senate_received_text": "Section 4102 verified in the text received by the Senate on December 11, 2026.",
       "senate_cloture": "On December 14 the Senate invoked cloture on the motion to proceed by 83 to 6. The vote limited debate on taking up the bill.",
-      "senate_passage": "Pending at the December 16 review.",
-      "enactment": "Pending at the December 16 review.",
-      "congress_gov": "Direct retrieval unavailable. Verification used the House Clerk, Senate floor records, Senate votes and GovInfo.",
+      "senate_passage": "December 18, 2026; passed without amendment, 88 to 9, roll call 317.",
+      "enactment": "Presidential signature, enactment and public law number remain unverified as of December 20, 2026 at 11:35 AM CST.",
+      "congress_gov": "Congress.gov confirms presidential presentment on December 18, 2026.",
       "senate_motion_to_proceed": "Approved by voice vote December 15, 2026.",
-      "senate_bill_cloture": "Filed December 15, 2026; vote pending verification.",
-      "amendment_verification": "Individual amendment texts and December 16 filing deadline not independently retrieved during this update."
+      "senate_bill_cloture": "December 17, 2026; invoked 92 to 7, roll call 315.",
+      "amendment_verification": "Individual amendment texts and December 16 filing deadline not independently retrieved during this update.",
+      "enrolled_text": "GovInfo enrollment dated December 19, 2026; operative Section 4102 text not independently extracted during the December 20 verification."
     },
     "related_senate_proceedings": {
       "date": "2026-12-11",
@@ -744,7 +758,26 @@
       "measure": "H.R. 11270",
       "stage": "Senate considering bill; cloture filed on legislation",
       "source": "https://www.periodicalpress.senate.gov/tuesday-december-15-2026-2/"
-    }
+    },
+    "senate_passage": {
+      "date": "2026-12-18",
+      "roll_call": 317,
+      "yeas": 88,
+      "nays": 9,
+      "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+      "stage": "Passed Senate without amendment"
+    },
+    "presidential_presentment": {
+      "date": "2026-12-18",
+      "source": "https://www.congress.gov/bill/119th-congress/house-bill/11270/all-actions"
+    },
+    "enrollment": {
+      "date": "2026-12-19",
+      "source": "https://www.govinfo.gov/app/details/BILLS-119hr11270enr"
+    },
+    "presidential_signature": null,
+    "public_law_number": null,
+    "enactment_status": "unverified"
   },
   "research_expansion": {
     "review_date": "2026-12-09",
@@ -754,9 +787,11 @@
     "school_inventory_status": "source located; complete extraction and reconciliation pending"
   },
   "congressional_watch": {
-    "reviewed_at": "2026-12-16",
-    "status": "The House passed H.R. 11270 by 376 to 43 on December 11. The Senate invoked cloture on the motion to proceed by 83 to 6 on December 14, approved the motion to proceed by voice vote on December 15, and Majority Leader Thune filed cloture on the bill itself. Final Senate passage and enactment remain pending verification. Section 4102 in the Senate received text would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029. The separate 75% state administrative share remains in effect.",
-    "event_log": "data/congressional-watch.json"
+    "reviewed_at": "2026-12-20T11:35:00-06:00",
+    "status": "Presented to President December 18, 2026; enrollment dated December 19, 2026. Presidential signature, enactment and public law number remain unverified. Official sources: Congress.gov and GovInfo.",
+    "event_log": "data/congressional-watch.json",
+    "summary": "The Senate passed H.R. 11270 without amendment on December 18, 2026, by 88 to 9 (roll call 317). Presented to President December 18, 2026; enrollment dated December 19, 2026. Presidential signature, enactment and public law number remain unverified. Official sources: Congress.gov and GovInfo. Section 4102 in the Senate received text would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029, using the FY2027 payment error rate for the first year. The operative Section 4102 text in the enrolled bill was not independently extracted during the December 20, 2026, 11:35 AM CST verification. The separate 75% state administrative share remains in effect.",
+    "event_log_note": "Historical action log retained unchanged under the three-file maintenance scope; current status is recorded here."
   },
   "regulatory_watch": {
     "reviewed_at": "2026-12-11T10:13:00-06:00",

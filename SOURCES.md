@@ -20,6 +20,8 @@ The monthly tables compare September 2025 with August 2026 (Preliminary) and Sep
 
 FNS also updated the [September 2026 Keydata Report](https://www.fna.usda.gov/pd/overview/keydata-sept26) and [September 2026 Performance Report](https://www.fna.usda.gov/pd/overview/performance-sept26) on December 17, 2026. Federal reporting coverage remains September 2026.
 
+**Federal legislative verification · December 20, 2026 at 11:35 AM CST (America/Chicago).** Presented to President December 18, 2026; enrollment dated December 19, 2026. Presidential signature, enactment and public law number remain unverified. Official sources: [Congress.gov](https://www.congress.gov/bill/119th-congress/house-bill/11270/all-actions) and [GovInfo](https://www.govinfo.gov/app/details/BILLS-119hr11270enr). The Senate passed H.R. 11270 without amendment on December 18 by 88 to 9 ([roll call 317](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm)). The operative Section 4102 text in the enrolled bill was not independently extracted during this review. The proposed delay remains conditional on enactment; existing fiscal projections are unchanged. The dated congressional action log preserves earlier reviews.
+
 **Transparency footnote · Compromised/Gapped Records**
 
 The [CBPP SNAP Tracker](https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-harmful-2025) published December 17, 2026 uses state agency data through December 16. Its [workbook](https://snaptracker.apps.cbpp.org/data/downloadable_data.xlsx) lists 286,013 Louisiana children in November, a decline of 77,152 (21.2%) since July 2025. Workbook SHA256 is `24bb7f8658906d1013a04fdd3cfe9baba28a30f49159ae00fc4c3a8a95823d7a`.
