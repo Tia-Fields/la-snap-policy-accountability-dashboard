@@ -1,6 +1,6 @@
 {
-  "review_date": "2026-12-17",
-  "dashboard_updated_at": "2026-12-17",
+  "review_date": "2026-12-20",
+  "dashboard_updated_at": "2026-12-20",
   "time_zone": "America/Chicago",
   "baseline_month": "2025-07",
   "implementation": "One reviewed GitHub release updates the display, downloads and evidence. Timestamps are set at release preparation. The reporting period and agency publication date are separate.",
@@ -81,16 +81,16 @@
       }
     ],
     "cautions": [
-      "August and September 2026 observations are preliminary and subject to significant revision.",
+      "August 2026 is Preliminary and September 2026 is Initial. Both are subject to significant revision.",
       "Federal data may include disaster assistance.",
       "The federal recipient and household counts differ from LDH's published counts. The reason for Louisiana's differences was not independently established.",
       "All federal comparisons use federal observations for both endpoints. They are not appended to the LDH series or used to calculate child participation."
     ],
     "august_revision": "August values agree with the November 13 tables; status moved from initial to preliminary.",
     "original_table_last_verified": {
-      "persons": "2026-12-15",
-      "households": "2026-12-15",
-      "benefits": "2026-12-15"
+      "persons": "2026-12-20",
+      "households": "2026-12-20",
+      "benefits": "2026-12-20"
     },
     "change_from_previous_month": {
       "comparison_month": "2026-08",
@@ -122,8 +122,71 @@
         "percent_change": -15.7
       }
     },
-    "verification_updated_at": "2026-12-17",
+    "verification_updated_at": "2026-12-20T10:27:03.389247-06:00",
+    "source_verification": {
+      "agency": "USDA Food and Nutrition Service (FNS)",
+      "time_zone": "America/Chicago",
+      "visual_verification_run": {
+        "started_at": "2026-12-20T08:19:14.871652-06:00",
+        "result_at": "2026-12-20T08:21:23.200545-06:00",
+        "completed_at": "2026-12-20T08:21:24.028242-06:00"
+      },
+      "integrity_note": "Timestamps and SHA256 hashes identify subsequent audit downloads. The visual review did not log individual retrieval times.",
+      "monthly_last_modified_http": "Thu, 10 Dec 2026 15:15:02 GMT",
+      "monthly_data_as_of": "2026-12-11",
+      "quality_control_report_date": "2026-06-24",
+      "quality_control_period": [
+        "2024-10-01",
+        "2025-09-30"
+      ],
+      "documents": {
+        "persons": {
+          "title": "Supplemental Nutrition Assistance Program: Number of Persons Participating",
+          "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-12.pdf",
+          "retrieved_at": "2026-12-20T10:27:03.352158-06:00",
+          "sha256": "640a55d7ca3bb40a9541f3e9f25a732eb15c0125b955b39bf97b2b4f909e3e06"
+        },
+        "households": {
+          "title": "Supplemental Nutrition Assistance Program: Number of Households Participating",
+          "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-12.pdf",
+          "retrieved_at": "2026-12-20T10:27:03.361554-06:00",
+          "sha256": "2a5bff69156e0603cbcc130b35229941af1f5d15f93390a493bb6429022fa310"
+        },
+        "benefits": {
+          "title": "Supplemental Nutrition Assistance Program: Benefits",
+          "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-12.pdf",
+          "retrieved_at": "2026-12-20T10:27:03.389247-06:00",
+          "sha256": "5da9e98ec681919b19e1ab38da5e7038de638989e407c711300598cfe959909b"
+        },
+        "per": {
+          "title": "Supplemental Nutrition Assistance Program: Payment Error Rates Fiscal Year 2025",
+          "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-per.pdf",
+          "retrieved_at": "2026-12-20T10:26:49.806652-06:00",
+          "sha256": "ae3fc57f2398cea36e9c1322f9f2208a39a7045a4524d259bd1ac22e890c754e"
+        },
+        "caper": {
+          "title": "Supplemental Nutrition Assistance Program: Case and Procedural Error Rates (CAPER) Fiscal Year 2025",
+          "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-caper.pdf",
+          "retrieved_at": "2026-12-20T10:26:54.886220-06:00",
+          "sha256": "c256688a86cf58fd723bd61afc3b184f9c20208b24b49cfa8e69adaa3996c6ce"
+        }
+      }
+    },
     "index_note": "The December 16 index lists September 2026 as the latest month. The Louisiana figures match the December 11 tables."
+  },
+  "pending_cbpp_november_note": {
+    "classification": "Compromised/Gapped Records",
+    "included_in_live_metrics": false,
+    "observation_month": "2026-11",
+    "tracker_published": "2026-12-17",
+    "state_agency_data_as_of": "2026-12-16",
+    "tracker_url": "https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-harmful-2025",
+    "workbook_url": "https://snaptracker.apps.cbpp.org/data/downloadable_data.xlsx",
+    "workbook_sha256": "24bb7f8658906d1013a04fdd3cfe9baba28a30f49159ae00fc4c3a8a95823d7a",
+    "children": 286013,
+    "decline_since_july_2025": 77152,
+    "decline_percent": 21.2,
+    "reason": "The original public LDH November age report remains unavailable for independent confirmation. The headline series ends in October 2026."
   },
   "original_ldh_cutoffs": {
     "participation": "2026-10",
@@ -133,7 +196,8 @@
     "closures_report_month": "2026-06",
     "closures_effective_month": "2026-07",
     "district_benefit_month": "2025-12",
-    "statewide_child_age_report": "2026-06",
+    "statewide_child_age_report": "2026-10",
+    "statewide_child_age_report_note": "Extracted LDH age records corroborate statewide child counts through October 2026. The archived age PDF and parish series end in June 2026.",
     "parish_children": "2026-06",
     "households": "2026-10"
   },
@@ -207,8 +271,8 @@
         "source_data_as_of": "2026-10-09",
         "observation_month": "2026-07",
         "sources": {
-          "persons": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-10.pdf",
-          "households": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-10.pdf",
+          "persons": "https://www.fna.usda.gov/sites/default/files/resource-files/snap-persons-10.pdf",
+          "households": "https://www.fna.usda.gov/sites/default/files/resource-files/snap-households-10.pdf",
           "benefits": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-10.pdf"
         },
         "records": [
@@ -436,6 +500,15 @@
     }
   },
   "release_history": [
+    {
+      "updated_at": "2026-12-20",
+      "change": "Recorded FNS source verification, repaired archive links and added a pending CBPP November transparency note. Published figures and periods remain unchanged.",
+      "period": "October 2026 state series and September 2026 federal series",
+      "sources": [
+        "usda_published_snapshot",
+        "pending_cbpp_november_note"
+      ]
+    },
     {
       "updated_at": "2026-12-17",
       "change": "Checked the USDA index and corroborated four child counts against LDH. All displayed figures and reporting periods remain unchanged.",

@@ -4,7 +4,7 @@
 
 Dashboard development and coding, research, policy analysis and spatial analysis by **Tia Fields**, Safety Net Policy Analyst at Invest in Louisiana.
 
-[Source review dated December 17, 2026](SOURCES.md#source-review-of-december-17-2026). The reporting periods and figures are unchanged.
+[Source review dated December 20, 2026](SOURCES.md#source-review-of-december-20-2026). The reporting periods and figures are unchanged.
 
 Louisiana counted **82,959 fewer children receiving SNAP** in October 2026 than in July 2025. Of 322,048 closure events across all ages effective August 2025 through July 2026, 242,560 carried procedural codes. These totals cannot identify which children left because of paperwork, how long households waited for benefits, or whether churn changed payment accuracy.
 
@@ -68,6 +68,6 @@ Open the repository root index.html directly or serve this directory as a static
 2. Update the relevant files under data and their HTML tables, chart coordinates, narrative and labels together. The page is a reviewed static snapshot. Replacing a CSV alone will leave the public display unchanged.
 3. For congressional changes, verify the measure, motion, vote number and date. Keep the dated log, current snapshot, tracker, calculators and fiscal assumptions consistent. A procedural vote cannot establish final passage. Verify enactment separately.
 4. Run `python3 scripts/check_dashboard.py` from the project root to verify the current snapshot. Update dated assertions when adding a new release. Check both calculators, links, print view and small screens. Use the optional release stamp helper only on files containing its documented markers.
-5. Update citation metadata when a version changes. The version reflects the evidence review. Record the release date when published. The [repository metadata file](.github/repository.json) contains suggested GitHub About values. GitHub does not automatically apply those settings.
+5. Update citation metadata when a version changes. The version reflects the evidence review. Record the release date when published. The [repository metadata file](https://github.com/Tia-Fields/la-snap-policy-accountability-dashboard/blob/main/.github/repository.json) contains suggested GitHub About values. GitHub does not automatically apply those settings.
 
 The [MIT license](LICENSE) covers dashboard code. Source agencies and publishers retain their own terms for data, reports and identity assets.

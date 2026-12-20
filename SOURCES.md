@@ -2,6 +2,30 @@
 
 Dashboard development and coding, research, policy analysis and spatial analysis by **Tia Fields**, Safety Net Policy Analyst at Invest in Louisiana. The sources below identify the agencies and publishers responsible for the underlying data.
 
+## Source review of December 20, 2026
+
+**Verified Actuals**
+
+USDA Food and Nutrition Service (FNS). All times below are for December 20, 2026 in America/Chicago (CST, UTC−06:00). The visual verification run began at 08:19:14.871652, produced its result at 08:21:23.200545 and ended at 08:21:24.028242. It recorded no individual download times or hashes. The retrieval times and SHA256 values below identify the subsequent audit downloads.
+
+The monthly tables compare September 2025 with August 2026 (Preliminary) and September 2026 (Initial). All three files returned a Last Modified header of December 10, 2026 at 15:15:02 GMT. The printed data date is December 11, 2026. The [index](https://www.fna.usda.gov/pd/supplemental-nutrition-assistance-program-snap) was updated December 16. These dates do not establish the exact publication time. The certified quality control reports are dated June 24, 2026 and cover October 1, 2024 through September 30, 2025.
+
+| Original FNS document | Retrieved (CST) | SHA256 |
+| --- | --- | --- |
+| [Supplemental Nutrition Assistance Program: Number of Persons Participating](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-12.pdf) | 10:27:03.352158 | `640a55d7ca3bb40a9541f3e9f25a732eb15c0125b955b39bf97b2b4f909e3e06` |
+| [Supplemental Nutrition Assistance Program: Number of Households Participating](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-12.pdf) | 10:27:03.361554 | `2a5bff69156e0603cbcc130b35229941af1f5d15f93390a493bb6429022fa310` |
+| [Supplemental Nutrition Assistance Program: Benefits](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-12.pdf) | 10:27:03.389247 | `5da9e98ec681919b19e1ab38da5e7038de638989e407c711300598cfe959909b` |
+| [Supplemental Nutrition Assistance Program: Payment Error Rates Fiscal Year 2025](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-per.pdf) | 10:26:49.806652 | `ae3fc57f2398cea36e9c1322f9f2208a39a7045a4524d259bd1ac22e890c754e` |
+| [Supplemental Nutrition Assistance Program: Case and Procedural Error Rates (CAPER) Fiscal Year 2025](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-caper.pdf) | 10:26:54.886220 | `c256688a86cf58fd723bd61afc3b184f9c20208b24b49cfa8e69adaa3996c6ce` |
+
+FNS also updated the [September 2026 Keydata Report](https://www.fna.usda.gov/pd/overview/keydata-sept26) and [September 2026 Performance Report](https://www.fna.usda.gov/pd/overview/performance-sept26) on December 17, 2026. Federal reporting coverage remains September 2026.
+
+**Transparency footnote · Compromised/Gapped Records**
+
+The [CBPP SNAP Tracker](https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-harmful-2025) published December 17, 2026 uses state agency data through December 16. Its [workbook](https://snaptracker.apps.cbpp.org/data/downloadable_data.xlsx) lists 286,013 Louisiana children in November, a decline of 77,152 (21.2%) since July 2025. Workbook SHA256 is `24bb7f8658906d1013a04fdd3cfe9baba28a30f49159ae00fc4c3a8a95823d7a`.
+
+Extracted [LDH fiscal totals](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_SFY_Totals.pdf) list 630,330 recipients, 314,527 households, 84,453 households with earnings, $117,297,535.25 in recipient benefits and a $372.93 average household benefit for November. The [parish cases report](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Cases.pdf) accounts for 314,436 households across 64 parishes plus 91 in Other. The [benefits report](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Ben_FY.pdf#page=1) lists $117,297,535 in whole dollars. The original public LDH November age report remains unavailable for independent confirmation. All November observations here are pending and excluded from the live series, which ends in October 2026.
+
 ## Source review of December 17, 2026
 
 **Child participation.** The [CBPP SNAP Tracker](https://www.cbpp.org/research/food-assistance/snap-tracker-people-are-losing-food-assistance-as-the-republican-megabill) reports 82,959 fewer children receiving SNAP in Louisiana in October 2026 than in July 2025. The [monthly series](data/child-participation-monthly.csv) uses the archived LDH age report through June 2026 and CBPP’s workbook for July through October.
@@ -213,8 +237,8 @@ Newer published snapshots remain separately attributed. Their source identities 
 
 **July 2026, original USDA snapshot.** The [official federal index](https://fns-prod.azureedge.us/pd/supplemental-nutrition-assistance-program-snap), updated October 20, identifies July 2026 as its latest month. The three original tables are dated October 9, 2026. Each has one page, with a Louisiana row:
 
-* [Persons](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-persons-10.pdf)
-* [Households](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-households-10.pdf)
+* [Persons](https://www.fna.usda.gov/sites/default/files/resource-files/snap-persons-10.pdf)
+* [Households](https://www.fna.usda.gov/sites/default/files/resource-files/snap-households-10.pdf)
 * [Benefits](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-benefits-10.pdf)
 
 | Federal observation | Persons | Households | Benefits |
@@ -481,7 +505,7 @@ These twelve month totals are author calculations. LDH publishes the underlying 
 
 ### Important Closure Data Caveat
 
-The reports for closures effective December 2025 and February 2026 have matching major category totals but differing detailed reason codes. Their report months are November 2025 and January 2026. No duplication has been established. Excluding the February effective month only as a sensitivity check produces 294,405 events, including 220,112 procedural events, or 74.8 percent.
+The reports for closures effective December 2025 and February 2026 have matching major category totals but differing detailed reason codes. Their report months are November 2025 and January 2026. Within Other eligibility, the count for “Individual does not meet Program Requirement” rose from 2 to 2,336 while “Other” fell from 2,397 to 63. The changes offset by exactly 2,334 events. The two codes total 2,399 in each month. See [December, page 8](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Closures.pdf#page=8) and [February, page 6](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Closures.pdf#page=6). The cause remains unresolved. Both months remain in the published series. No duplication has been established. Excluding the February effective month only as a sensitivity check produces 294,405 events, including 220,112 procedural events, or 74.8 percent.
 
 The procedural share remains a majority under this sensitivity check. Matching major totals do not establish that either published month is a duplicate.
 
