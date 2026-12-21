@@ -1,6 +1,6 @@
 {
-  "review_date": "2026-12-20",
-  "dashboard_updated_at": "2026-12-20",
+  "review_date": "2026-12-21",
+  "dashboard_updated_at": "2026-12-21",
   "time_zone": "America/Chicago",
   "baseline_month": "2025-07",
   "implementation": "One reviewed GitHub release updates the display, downloads and evidence. Timestamps are set at release preparation. The reporting period and agency publication date are separate.",
@@ -500,6 +500,27 @@
     }
   },
   "release_history": [
+    {
+      "updated_at": "2026-12-21",
+      "verified_at": "2026-12-21T17:33:22-06:00",
+      "change": "Clarified SNAP closure definitions, reporting periods and fiscal sources. Participation figures, closure totals and calculator assumptions are unchanged.",
+      "period": "SNAP evidence review",
+      "sources": [
+        "https://app.lla.state.la.us/publicreports.nsf/0/6b5bf45bfba5716686258ecf0074b96e/$file/0000c52b.pdf?openelement&.7773098",
+        "https://www.legis.la.gov/legis/Law.aspx?d=96659",
+        "https://www.doa.louisiana.gov/doa/opb/performance/",
+        "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1479586#page=8",
+        "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Closures.pdf",
+        "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-per.pdf",
+        "https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats24-25/SNAP/fy2025_FS_SFY_Totals.pdf#page=1",
+        "https://frac.org/wp-content/uploads/2026/10/SNAP-Cost-Shift-Table-1.pdf",
+        "https://www.fna.usda.gov/sites/default/files/resource-files/snap-BBCEstatesChart-Nov2026.pdf#page=2",
+        "https://www.congress.gov/crs_external_products/R/PDF/R49525/R49525.3.pdf",
+        "https://www.congress.gov/bill/119th-congress/house-bill/11270/all-actions",
+        "https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/pdf/BILLS-119hr11270enr.pdf",
+        "https://www.fna.usda.gov/snap/fr-111026a"
+      ]
+    },
     {
       "updated_at": "2026-12-20",
       "verified_at": "2026-12-20T11:35:00-06:00",

@@ -20,6 +20,16 @@
   <link rel="preload" href="fonts/antonio.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/hind-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="dashboard.css?v=2b4922006b">
+  <style>
+    .field :is(input,select):not([aria-invalid=true]) {border-color:#718c81}
+    @media screen and (min-width:976px) {
+      .mast-inner nav {min-width:0;flex-wrap:wrap;align-content:center;row-gap:0}
+      .mast-inner .brand {min-width:125px}
+    }
+    @media print {
+      #action .source {line-height:1.35;margin-top:.5rem}
+    }
+  </style>
   <script src="dashboard.js" defer></script>
   <script src="fiscal-simulator.js" defer></script>
   <script src="cep-exposure.js" defer></script>
@@ -45,10 +55,10 @@
 <main id="main-content">
   <section id="overview" class="hero" aria-labelledby="main-title">
     <div class="wrap">
-      <div class="kicker"><p class="eyebrow">Louisiana SNAP Policy Accountability Dashboard</p><p class="reviewed"><svg class="icon i-clock" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg> Reviewed <time datetime="2026-12-20">December 20, 2026</time></p></div>
+      <div class="kicker"><p class="eyebrow">Louisiana SNAP Policy Accountability Dashboard</p><p class="reviewed"><svg class="icon i-clock" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg> Reviewed <time datetime="2026-12-21">December 21, 2026</time></p></div>
       <p class="byline">
         <span class="byline-author">By <strong>Tia Fields</strong><span class="separator">,</span> <span class="role">Safety Net Policy Analyst at Invest in Louisiana</span></span>
-        <span class="byline-work" aria-label="Author contributions: Development and coding, Research, Policy analysis, Spatial analysis"><span class="pair"><span>Development and coding</span> · <span>Research</span></span><span class="separator"> · </span><span class="pair"><span>Policy analysis</span> · <span>Spatial analysis</span></span></span>
+        <span class="byline-work" role="group" aria-label="Author contributions"><span class="pair"><span>Development and coding</span> · <span>Research</span></span><span class="separator"> · </span><span class="pair"><span>Policy analysis</span> · <span>Spatial analysis</span></span></span>
       </p>
       <div class="hero-grid">
         <div class="headline">
@@ -224,6 +234,7 @@
     <p class="eyebrow">State oversight</p>
     <h2 id="closures-title">Three in four recorded closures were procedural</h2>
     <p class="lede">LDH recorded 242,560 procedural closures among 322,048 closure events effective August 2025 through July 2026. A household can appear more than once. A procedural code alone cannot establish an error or a loss of eligibility.</p>
+    <p class="note"><span class="status gap">Compromised or Gapped Records</span> How often do households regain SNAP after a procedural closure, and how many days pass before benefits are available again? Published closure counts do not answer either question.</p>
     <div class="grid-2 oversight">
       <figure class="panel">
         <figcaption><h3>Recorded reasons for closure</h3>All ages · August 2025 through July 2026</figcaption>
@@ -241,11 +252,14 @@
         <h3>2027 Louisiana House Study Resolution</h3>
         <p>The House could ask LDH to study procedural terminations, administrative accuracy and federal payment error exposure.</p>
         <ul>
-          <li>Count children affected and households returning within 30, 60 and 90 days. Measure days without benefits and report cases still closed.</li>
+          <li>Count children affected. Report returns within 30, 60 and 90 days separately for reinstatements and new applications. Count days from the first missed issuance to the date benefits become available. Show cases still waiting.</li>
           <li>Review notices, interviews and verification requests. Separate agency errors from other reasons for closure.</li>
           <li>Assess payment accuracy separately. Estimate the cost of reopening cases and compare corrective options.</li>
         </ul>
         <p class="deadline">Request one public report by <strong>February 1, 2028</strong>, before the 2028 Regular Session, to the House Committees on Health and Welfare and Appropriations.</p>
+        <p class="source"><span class="status">Verified Actuals</span> Under <a href="https://www.legis.la.gov/legis/Law.aspx?d=96659">La. R.S. 39:87.3</a>, midyear performance reports are due <a href="https://www.doa.louisiana.gov/doa/opb/performance/">February 8, 2027 at 5 p.m. Central</a>, and the Joint Legislative Committee on the Budget may request additional information and verification by the Louisiana Legislative Auditor (LLA).</p>
+        <p class="source"><strong>Related workforce deadline</strong> · <a href="https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1479586#page=8">Act 313 of 2026 (La. R.S. 23:2065.1)</a> requires the first annual report by February 15, 2027 on parish level workforce outcomes, not SNAP eligibility or legislative district participation.</p>
+        <p class="source"><span class="status">Verified Actuals</span> The LLA’s <a href="https://app.lla.state.la.us/publicreports.nsf/0/6b5bf45bfba5716686258ecf0074b96e/$file/0000c52b.pdf?openelement&amp;.7773098">December 16, 2026 informational report</a> on HR 241 (Audit Control 40250017), prepared outside Government Auditing Standards, lists the recommendation for outcome measures and targets across programs as “Not Yet Implemented” (Matter 5, page 35). In December 2026, LITE (SNAP, FITAP and KCSP) and LA MEDS (Medicaid) did not share data automatically, and the proposed Benefits Bridge would combine intake only, keeping eligibility systems separate (pages 43 and 44).</p>
       </article>
     </div>
     <p class="note warning"><span class="status gap">Data gap</span> December 2025 and February 2026 have matching category totals but different detailed codes. Both months remain in the calculation. Excluding February as a sensitivity check yields 74.8%. The available reports do not establish duplication.</p>
@@ -284,7 +298,7 @@
       <article>
         <p class="eyebrow">Payment error rate (PER)</p>
         <h3>8.14% <small>of benefit dollars</small></h3>
-        <p>USDA counts overpayments and underpayments. Its certified FY2025 rate rose 1.52 percentage points from FY2024. PER measures payment accuracy and cannot establish fraud.</p>
+        <p><span class="status">Verified Actuals</span> USDA certified Louisiana’s federal FY 2025 SNAP payment error rate at 8.14%. It includes overpayments and underpayments. It does not measure fraud. This rate is the starting point for the calculator.</p>
       </article>
       <article>
         <p class="eyebrow">Case and procedural error rate (CAPER)</p>
@@ -432,7 +446,7 @@
           <input id="fs-per-2029" type="number" inputmode="decimal" min="0" max="100" step="0.01" required value="8.14" aria-describedby="fs-rate-note fs-error">
         </div>
       </div>
-      <p class="note" id="fs-rate-note">For FY2028, Louisiana may choose its FY2025 or FY2026 rate. FY2029 generally uses FY2026. Both inputs start at the certified FY2025 rate of 8.14% for comparison. The FY2026 rate remains unknown.</p>
+      <p class="note" id="fs-rate-note">For FY2028, Louisiana may choose its FY2025 or FY2026 rate. FY2029 generally uses FY2026. Both inputs start at the certified FY2025 rate of 8.14% for comparison. The FY2026 rate remains unknown. <span class="status model">Projections</span> The calculator illustrates possible state costs. The amount depends on the applicable federal rate, the benefits issued and the law in effect for that year.</p>
     </div>
     <button type="button" class="button secondary" id="fs-reset">Reset assumptions</button>
     <p class="note" id="fs-error" role="alert" hidden></p>
@@ -486,10 +500,10 @@
     </details>
     <details id="bbce">
       <summary>USDA proposal on broad based categorical eligibility</summary>
-      <p><span class="status model">Proposed rule</span> USDA set December 10, 2026 as the deadline for assured consideration of comments. Louisiana’s guidance sets the gross income limit at 200% of the federal poverty level for households covered by broad based categorical eligibility (BBCE). The ordinary limit is 130% where it applies. Since October 1, 2026, countable resource limits are generally $3,000 or $4,750 for households with an older member or a member with a disability. Exceptions apply.</p>
+      <p><span class="status model">Proposed rule</span> USDA set December 10, 2026 as the deadline for assured consideration of comments. <span class="status">Verified Actuals</span> Louisiana uses a gross income limit of 200% of the federal poverty level under broad based categorical eligibility and retains the federal resource test, making it the only state identified by the Congressional Research Service as combining both. Meeting the income limit alone does not guarantee benefits. The ordinary limit is 130% where it applies. Since October 1, 2026, countable resource limits are generally $3,000 or $4,750 for households with an older member or a member with a disability. Exceptions apply.</p>
       <p><strong>Historical Louisiana estimate.</strong> CBPP estimates the higher income limit helped 39,000 people in federal FY2023. About 25,000 were people of all ages living in households with children.</p>
-      <p><strong>National projection.</strong> USDA projects 6.3 million fewer participants nationwide in FY2029 if the proposal takes full effect. Estimating Louisiana losses would require current household income, asset and eligibility data.</p>
-      <p class="source"><a href="https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22936.htm">Federal Register proposal</a> · <a href="https://www.cbpp.org/research/food-assistance/snaps-broad-based-categorical-eligibility-supports-working-families-and-0">CBPP analysis</a> · <a href="https://public.powerdms.com/LADCFS/documents/399187">Louisiana eligibility guidance</a> · <a href="https://public.powerdms.com/LADCFS/documents/398860">Resource rules</a> · <a href="data/bbce-policy-impact.json">Inputs (JSON)</a></p>
+      <p><strong>National projection.</strong> USDA projects 6.3 million fewer participants nationwide in FY2029 if the proposal takes full effect. <span class="status gap">Compromised or Gapped Records</span> The published rules do not establish how many Louisiana households would lose benefits under the federal proposal.</p>
+      <p class="source"><a href="https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22936.htm">Federal Register proposal</a> · <a href="https://www.fna.usda.gov/sites/default/files/resource-files/snap-BBCEstatesChart-Nov2026.pdf#page=2">USDA state chart, November 2026</a> · <a href="https://www.congress.gov/crs_external_products/R/PDF/R49525/R49525.3.pdf">CRS R49525, December 1, 2026</a> · <a href="https://www.cbpp.org/research/food-assistance/snaps-broad-based-categorical-eligibility-supports-working-families-and-0">CBPP analysis</a> · <a href="https://public.powerdms.com/LADCFS/documents/399187">Louisiana eligibility guidance</a> · <a href="https://public.powerdms.com/LADCFS/documents/398860">Resource rules</a> · <a href="data/bbce-policy-impact.json">Inputs (JSON)</a></p>
     </details>
   </section>
   <section class="block" id="usda-monthly" aria-labelledby="usda-title">
@@ -603,7 +617,8 @@
   <section class="block" id="methodology" aria-labelledby="sources-title">
     <p class="eyebrow">Sources</p>
     <h2 id="sources-title">Evidence and methods</h2>
-    <p class="lede">The dashboard was last reviewed December 20, 2026. Louisiana participation figures run through October 2026. Federal figures run through September 2026.</p>
+    <p class="lede">The dashboard was last reviewed December 21, 2026. Louisiana participation figures run through October 2026. Federal figures run through September 2026.</p>
+    <p class="source"><span class="status gap">Compromised or Gapped Records</span> Some state performance records use different figures for the same reporting year. We keep those measures out of headline comparisons while the definitions and reporting periods are checked.</p>
     <p class="source">Note: The Center on Budget and Policy Priorities (CBPP) SNAP Tracker update published December 17, 2026, drawing on state agency data reported through December 16, 2026, lists 286,013 Louisiana children participating in November 2026, which would narrow the decline since July 2025 to 77,152 fewer children (21.2%). That figure is noted here for transparency and remains pending independent confirmation against the original public LDH November age report before updating the headline series.</p>
     <details>
       <summary>Administrative records and downloads</summary>

@@ -4,9 +4,9 @@
 
 Dashboard development and coding, research, policy analysis and spatial analysis by **Tia Fields**, Safety Net Policy Analyst at Invest in Louisiana.
 
-[Source review dated December 20, 2026](SOURCES.md#source-review-of-december-20-2026). The reporting periods and figures are unchanged.
+[Source review dated December 21, 2026](SOURCES.md#source-review-of-december-21-2026). The reporting periods and figures are unchanged.
 
-Louisiana counted **82,959 fewer children receiving SNAP** in October 2026 than in July 2025. Of 322,048 closure events across all ages effective August 2025 through July 2026, 242,560 carried procedural codes. These totals cannot identify which children left because of paperwork, how long households waited for benefits, or whether churn changed payment accuracy.
+Louisiana counted **82,959 fewer children receiving SNAP** in October 2026 than in July 2025. Of 322,048 closure events across all ages effective August 2025 through July 2026, 242,560 carried procedural codes. The dashboard leads with children receiving SNAP. Closure records count events across all ages. They cannot show how many children returned or how long assistance was interrupted.
 
 ## Read the dashboard
 
@@ -40,7 +40,7 @@ A **proposed 2027 Louisiana House Study Resolution** would request one public LD
 
 Under [H.R. 1 as enacted](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm), the state administrative share rose to 75% on October 1, 2026. Benefit sharing generally starts October 1, 2027, subject to exceptions. The [FRAC scenario](https://frac.org/wp-content/uploads/2026/10/SNAP-Cost-Shift-Table-1.pdf) illustrates $184.1 million for benefits plus $42.3 million for added administration. The resulting $226.4 million is conditional on issuance and the applicable certified rate. The school calculator separately illustrates how the share of meals reimbursed at the free rate could change.
 
-The House passed H.R. 11270 on December 11, 2026, by 376 to 43 in [roll call 355](https://clerk.house.gov/Votes/2026355?Page=1). [Section 4102 in the Senate received text](https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-119hr11270rds.htm) would delay the general benefit share until October 1, 2029. [Senate roll call 307](https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm) on December 14 was an interim procedural vote, 83 to 6, invoking cloture on the motion to proceed. The [Senate floor record](https://www.dailypress.senate.gov/monday-december-14-2026/) confirms the question. **Final Senate passage and enactment remain pending verification** as of the December 15 review. See the [dated event log](data/congressional-watch.json) and [separate eligibility proposal](data/bbce-policy-impact.json).
+Use the [dated federal record](https://tia-fields.github.io/la-snap-policy-accountability-dashboard/#legislative-intelligence) for the latest verified legislative stage. The dashboard distinguishes proposed changes from enacted law and effective dates.
 
 ## Historical geographic records
 

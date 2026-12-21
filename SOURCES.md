@@ -2,6 +2,99 @@
 
 Dashboard development and coding, research, policy analysis and spatial analysis by **Tia Fields**, Safety Net Policy Analyst at Invest in Louisiana. The sources below identify the agencies and publishers responsible for the underlying data.
 
+## Source review of December 21, 2026
+
+### State Oversight
+
+**Verified Actuals**
+
+The [Louisiana Legislative Auditor report of December 16, 2026](https://app.lla.state.la.us/publicreports.nsf/0/6b5bf45bfba5716686258ecf0074b96e/$file/0000c52b.pdf?openelement&.7773098) responds to HR 241 under Audit Control 40250017. Page 35 records Matter 5 on developing outcome measures and targets as “Not Yet Implemented.” Pages 43 and 44 describe separate eligibility systems and the proposed common intake. The verified fact is what the report documents. The agencies supplied the descriptions of system operations.
+
+[La. R.S. 39:87.3(A) and (D)](https://www.legis.la.gov/legis/Law.aspx?d=96659) sets the February 8 midyear reporting deadline and authorizes the Joint Legislative Committee on the Budget to seek more data and request verification by the auditor. The [Office of Planning and Budget calendar](https://www.doa.louisiana.gov/doa/opb/performance/) sets the time at 5 p.m. Central on February 8, 2027. The February 15, 2027 deadline in [Act 313 of 2026, La. R.S. 23:2065.1(A) and (B)](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1479586#page=8) covers the first annual workforce outcomes report by parish of residence at entry. Neither deadline changes the proposed House study date.
+
+**Verified Actuals · Separate November and December 2026 closure records**
+
+LDH recorded 36,560 closures effective in November and December 2026. Of these, 51 were coded as failed resource tests and 12,546 as missing information. These are separate categories. The missing information code does not identify a savings check.
+
+In [LDH cases closed by reason](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Closures.pdf), the October report on page 2 covers November (19,091 total, 27 resource failures, 6,830 missing information). The November report on page 1 covers December (17,469 total, 24 resource failures, 5,716 missing information). These are events across all ages. They are outside the August 2025 through July 2026 series and do not count unique households, children or reinstatements.
+
+**Compromised or Gapped Records · State reporting**
+
+The Louisiana Legislative Auditor’s informational report relies largely on agency submissions. It was not conducted under Government Auditing Standards. State FY 2025 timeliness, recipiency, benefits and targets require reconciliation.
+
+Compare report pages 3 through 8, Exhibits 4 and 5 and Appendix A with the [LDH FY 2027 Executive Budget, page 779, objective 3052 13](https://www.doa.la.gov/media/tmynvdu4/louisianadepartmentofhealth.pdf#page=57) and the [DCFS FY 2026 Executive Budget, objective 3603 03](https://www.doa.la.gov/media/rjrfv1we/childrenandfamilyservices.pdf#page=21). Keep agency submissions, budget actuals and approved standards distinct pending confirmation of the measures, periods and denominators.
+
+**Compromised or Gapped Records · Resource verification**
+
+Published materials describe resource checks and an exemption after categorical eligibility is established. The sequence of these decisions requires clarification from LDH.
+
+Compare Appendix B.2 with [LAC 67:III.1987(E)(3), November 2026](https://www.doa.la.gov/media/oq1j3hys/67.docx), LDH [B 1022](https://public.powerdms.com/LADCFS/documents/398825) and [B 1030](https://public.powerdms.com/LADCFS/documents/398860) effective October 1, 2026, and [E 280](https://public.powerdms.com/LADCFS/documents/398402) effective November 15, 2026. Ask whether the resource decision occurs when determining eligibility for a qualifying noncash service or after categorical eligibility is established for SNAP.
+
+### State Fiscal Exposure
+
+**Verified Actuals**
+
+Louisiana reported $1.867 billion in state FY 2025 benefits after excluding reinstated or reissued benefits. The dashboard’s $1.841 billion federal FY 2025 reference comes from FRAC. These amounts cover different periods.
+
+The twelve monthly entries in [LDH state FY 2025 totals, page 1, note 1](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats24-25/SNAP/fy2025_FS_SFY_Totals.pdf#page=1) sum to $1,866,896,333.97 for July 2024 through June 2025. The Louisiana row in the [August 2026 FRAC table](https://frac.org/wp-content/uploads/2026/10/SNAP-Cost-Shift-Table-1.pdf), a secondary source, gives $1,840,754,476 for October 2024 through September 2025. The sole fiscal rate baseline is [USDA’s certified federal FY 2025 payment error rate, June 24, 2026](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-per.pdf). Overpayments of 6.84% plus underpayments of 1.30% equal 8.14%.
+
+**Compromised or Gapped Records**
+
+The cost decline described by the auditor covers SNAP administration and program expenses. It excludes benefits. The state accuracy measure is separate from USDA’s payment error rate.
+
+**Projections**
+
+At an illustrative 10% share, the FRAC federal reference yields $184,075,448 when rounded to the nearest dollar. Adding the separate $42,300,000 administrative estimate gives $226,375,448. The applicable law, rate year and actual issuance determine the benefit obligation. See [Public Law 119 21, sections 10105 and 10106](https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf).
+
+### Federal Developments
+
+**Verified Actuals**
+
+USDA renamed the Food and Nutrition Service (FNS) the Food and Nutrition Administration (FNA) on June 1, 2026. Historical citations retain the names used in the original publications.
+
+See the [USDA Inspector General report, note 2](https://www.oig.usda.gov/sites/default/files/reports/2026-07/50024-0017-11_FR_FOIA_508.pdf#page=8) and [USDA reorganization notice updated October 15, 2026](https://www.fna.usda.gov/about/reorganization). The [November 2026 USDA chart, page 2](https://www.fna.usda.gov/sites/default/files/resource-files/snap-BBCEstatesChart-Nov2026.pdf#page=2) and [CRS R49525, December 1, 2026](https://www.congress.gov/crs_external_products/R/PDF/R49525/R49525.3.pdf) document Louisiana’s combination of a 200% gross income limit and the federal asset test.
+
+**Compromised or Gapped Records**
+
+The [USDA rule page](https://www.fna.usda.gov/snap/fr-111026a) identifies [91 FR 72454, November 10, 2026](https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22936.pdf) as a proposal. Published rules alone do not establish the number of Louisiana households that would lose benefits.
+
+The December 21 review found no change to the December 20 legislative status. [Congress.gov](https://www.congress.gov/bill/119th-congress/house-bill/11270/all-actions) lists presentment on December 18. [GovInfo](https://www.govinfo.gov/app/details/BILLS-119hr11270enr) dates enrollment December 19. Section 4102 of the [enrolled text](https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/pdf/BILLS-119hr11270enr.pdf) would move the general start of benefit sharing to federal FY 2030 if enacted. Signature, enactment and a public law number remain unverified. The [dashboard timeline](https://tia-fields.github.io/la-snap-policy-accountability-dashboard/#legislative-intelligence) includes events after the [December 16 historical log](data/congressional-watch.json).
+
+### December 21 source retrieval record
+
+Times include the Central offset for America/Chicago. Each digest identifies the bytes checked. Web page digests may change with the page. The two archived LDH PDFs are dated by this review’s local file check. For state FY 2027 age and closure reports the public file server returned HTTP 403. The two extract digests identify only the retrieved text, not the original PDFs. Observation and effective dates are separate from publication dates.
+
+| Source and material checked | Time checked | Bytes | SHA256 |
+| --- | --- | ---: | --- |
+| [Louisiana Legislative Auditor 40250017, December 16, 2026, PDF](https://app.lla.state.la.us/publicreports.nsf/0/6b5bf45bfba5716686258ecf0074b96e/$file/0000c52b.pdf?openelement&.7773098) | `2026-12-21T17:28:15-06:00` | 2,595,214 | `f551953cab02e1121e0b9d4e8e80371b5fda053ed71b1c0edb47ceffd64ee8ee` |
+| [Louisiana R.S. 39:87.3, HTML](https://www.legis.la.gov/legis/Law.aspx?d=96659) | `2026-12-21T17:28:28-06:00` | 39,420 | `ff4ef4d80fc08712e822f0d58bb9c98b6bc081b054e47c5faa44a6f9d77aeb74` |
+| [Louisiana performance reporting calendar, state FY 2027, HTML](https://www.doa.louisiana.gov/doa/opb/performance/) | `2026-12-21T17:28:30-06:00` | 138,776 | `1bb9280620f86147e2352c8860df88a6c57db2b55a889561dd57e98b4e6cdc58` |
+| [Act 313 of 2026, R.S. 23:2065.1, PDF](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1479586#page=8) | `2026-12-21T17:28:28-06:00` | 90,032 | `135cdea8ce0fd0b39f14b25f08c31c9f1b839d38c48bd2d53d89cadce6e457e3` |
+| [LDH age, state FY 2026, archived PDF](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Age.pdf) | `2026-12-21T17:30:42-06:00` | 599,765 | `bf9f5977bfe878007f1f997dab96b0e79e2256541302797996396d657ec87e41` |
+| [LDH age, state FY 2027, Exa text extract only](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Age.pdf) | `2026-12-21T17:29:23-06:00` | 11,001 | `582df21cadb430b3421d24bef0c40f4ee04d4011bb0b8a0481687612e21543f8` |
+| [LDH closures, state FY 2026, archived PDF](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Closures.pdf) | `2026-12-21T17:30:42-06:00` | 348,179 | `a8fd8869aed83183c15f2c0b83882ec6b1a74342fa0c3b08c3dde1428c773d7b` |
+| [LDH closures, state FY 2027, Exa text extract only](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats26-27/SNAP/fy2027_FS_Closures.pdf) | `2026-12-21T17:29:23-06:00` | 8,083 | `245f707062d09c7a1047d6c6a4abca0fdb8512f01e64269be9120d4811422253` |
+| [LDH FY 2027 Executive Budget supporting document, PDF](https://www.doa.la.gov/media/tmynvdu4/louisianadepartmentofhealth.pdf#page=57) | `2026-12-21T17:28:12-06:00` | 2,367,944 | `c535e5f5202882f22395d2d34078216ed2e845e44e94f638e9220bdb1ddd1cfd` |
+| [DCFS FY 2026 Executive Budget supporting document, PDF](https://www.doa.la.gov/media/rjrfv1we/childrenandfamilyservices.pdf#page=21) | `2026-12-21T17:28:12-06:00` | 382,552 | `649a68d9962707f23dcc50113dee19d602cdd26eb617311d4eab7e680b45dda8` |
+| [Louisiana Administrative Code, Title 67, DOCX](https://www.doa.la.gov/media/oq1j3hys/67.docx) | `2026-12-21T17:28:15-06:00` | 1,070,894 | `3fd1fd1480482d007d880c0fa17ddca7d818569850a97571da7409032b4e2302` |
+| [LDH B 1020, including B 1022, October 1, 2026, PDF](https://public.powerdms.com/LADCFS/documents/398825) | `2026-12-21T17:28:16-06:00` | 117,511 | `c54c8da29d5b4ab076aae6bd254700c0d38b30f7eb2171f9302e7083047a1f23` |
+| [LDH B 1030, October 1, 2026, PDF](https://public.powerdms.com/LADCFS/documents/398860) | `2026-12-21T17:28:16-06:00` | 81,499 | `c74d873a855f384fe10fd936ea78938f4825a6f55ff28d484150030e6c5407a8` |
+| [LDH E 280, November 15, 2026, PDF](https://public.powerdms.com/LADCFS/documents/398402) | `2026-12-21T17:28:16-06:00` | 142,752 | `f89af36637a4d72e56c5b497468fb34dc4c803e06662e951f19ac912a592ce81` |
+| [LDH SNAP totals, state FY 2025, PDF](https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats24-25/SNAP/fy2025_FS_SFY_Totals.pdf#page=1) | `2026-12-21T17:28:20-06:00` | 237,468 | `82a26a9ba1efb2e4400d2728e072c396ba2084b922a1032caf823d0985dcfe9d` |
+| [FRAC SNAP cost shift table, August 2026, PDF](https://frac.org/wp-content/uploads/2026/10/SNAP-Cost-Shift-Table-1.pdf) | `2026-12-21T17:28:22-06:00` | 74,019 | `648ade0fa9cd60d01284b613fa28bd8187cffba91be23a65e554f510d4f0ba51` |
+| [USDA payment error rates, federal FY 2025, PDF](https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-per.pdf) | `2026-12-21T17:27:45-06:00` | 157,943 | `ae3fc57f2398cea36e9c1322f9f2208a39a7045a4524d259bd1ac22e890c754e` |
+| [Public Law 119 21, July 4, 2025, PDF](https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf) | `2026-12-21T17:27:45-06:00` | 968,588 | `42f86c3d408bccb1a663c11a51a90d207b3dbc25e689240da51726154be51c8b` |
+| [USDA Inspector General, note 2, 2026, PDF](https://www.oig.usda.gov/sites/default/files/reports/2026-07/50024-0017-11_FR_FOIA_508.pdf#page=8) | `2026-12-21T17:28:22-06:00` | 4,160,690 | `d9a4152d68455a01cbf522c7505b4a8f10a3bcbe884aec54483a6589d5845d30` |
+| [USDA reorganization, October 15, 2026, HTML](https://www.fna.usda.gov/about/reorganization) | `2026-12-21T17:28:22-06:00` | 60,396 | `a9f7636d551d8b2e0a431feef101d2bcdb8bba3db79f0d0afbaedd9f22c14bac` |
+| [USDA BBCE state chart, November 2026, PDF](https://www.fna.usda.gov/sites/default/files/resource-files/snap-BBCEstatesChart-Nov2026.pdf#page=2) | `2026-12-21T17:27:50-06:00` | 210,492 | `ea39d51429acbe2452f9e1d19bf8c5362247425039a5218e4a60d713bb02026c` |
+| [CRS R49525, December 1, 2026, PDF](https://www.congress.gov/crs_external_products/R/PDF/R49525/R49525.3.pdf) | `2026-12-21T17:27:48-06:00` | 794,755 | `1390cc0ed8020d5115a3878dac1daa0fcd9cc7be306c4df9f54769e066b86444` |
+| [USDA categorical eligibility proposal, November 10, 2026, HTML](https://www.fna.usda.gov/snap/fr-111026a) | `2026-12-21T17:32:16-06:00` | 48,332 | `4b109f9bd300ccc5e660d275ebdae176289af13d390d765bb79a96095349b1cf` |
+| [Federal Register, November 10, 2026, 91 FR 72454, PDF](https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22936.pdf) | `2026-12-21T17:28:06-06:00` | 521,746 | `21f65d43f8dc6ecc82106bc75038c58800d9bcb911d5c5ed494b083d1bab7b4a` |
+| [Congress.gov, H.R. 11270 actions, HTML](https://www.congress.gov/bill/119th-congress/house-bill/11270/all-actions) | `2026-12-21T17:32:16-06:00` | 434,923 | `98c87189f3bd94d90f1223b76f5d564cd7129d9af858c11c45b7cc77d395caeb` |
+| [GovInfo, H.R. 11270 enrollment, HTML](https://www.govinfo.gov/app/details/BILLS-119hr11270enr) | `2026-12-21T17:28:27-06:00` | 51,216 | `395601c5467a6b147cad29bae0b9a15058f00eb3f5d929a948e95c4fb87cabb9` |
+| [GovInfo enrolled H.R. 11270, section 4102, PDF](https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/pdf/BILLS-119hr11270enr.pdf) | `2026-12-21T17:32:16-06:00` | 1,256,361 | `d865009fbce88e62c98339d6aec3dc6f4dd1ef8d7bcf45139bcbca093e9270de` |
+| [White House, briefings and statements, HTML](https://www.whitehouse.gov/briefings-statements/) | `2026-12-21T17:32:16-06:00` | 263,509 | `966558b7310dc3b06dc9bb97bf7c835684ce5817379b9371cc2b22836f9d144c` |
+
 ## Source review of December 20, 2026
 
 **Verified Actuals**
