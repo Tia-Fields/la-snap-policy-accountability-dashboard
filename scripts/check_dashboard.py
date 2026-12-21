@@ -112,8 +112,20 @@ def main():
     for name in doc.paths:
         assert (ROOT / name).is_file(), name
     assert '@@' not in source and source.count('February 1, 2028') == 1
-    public = source + read('dashboard.js') + read('dashboard.css') + read('cep-exposure.js') + read('fiscal-simulator.js')
-    assert not re.search(r'parish|legislative district|district-brief|HOUSE_GEO|SENATE_GEO|leaflet|arcgis|districts\.json', public, re.I)
+    # Exempt only the cited workforce deadline in the study panel from the geography check.
+    action = source.partition('<article id="action"')[2].partition('</article>')[0]
+    workforce_note = (
+        '<a href="https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1479586#page=8">'
+        'Act 313 of 2026 (La. R.S. 23:2065.1)</a> requires the first annual report by '
+        'February 15, 2027 on parish level workforce outcomes, not SNAP eligibility '
+        'or legislative district participation.'
+    )
+    assert 'February 8, 2027 at 5 p.m. Central' in action
+    assert action.count(workforce_note) == source.count(workforce_note) == 1
+    public = source.replace(workforce_note, '', 1)
+    public += read('dashboard.js') + read('dashboard.css') + read('cep-exposure.js') + read('fiscal-simulator.js')
+    assert not re.search(r'parish|legislative[\s_-]+district|district-brief|HOUSE_GEO|SENATE_GEO|'
+                         r'leaflet|arcgis|districts\.json', public, re.I)
     redirect = read('parish-arcgis.html')
     assert 'url=./index.html#children' in redirect and '<script' not in redirect
     print('Checked nine sections,', len(doc.tables), 'tables,', len(doc.ids), 'unique IDs,',
@@ -156,12 +168,38 @@ def main():
         assert text[3:] == [f'Up {(c-b)*100/b:.1f}%', f'Down {(a-c)*100/a:.1f}%']
     assert snap['study_option']['report_requested_by'] == '2028-02-01'
     watch = facts('data/congressional-watch.json')
-    assert snap['congressional_watch']['status'] == watch['status']
-    assert watch['latest_vote']['roll_call'] == 307 and watch['latest_vote']['date'] == '2026-12-14'
-    assert watch['verification']['senate_passage'].startswith('Pending')
-    assert watch['verification']['enactment'].startswith('Pending')
-    assert 'Interim step' in source and 'Final Senate passage and enactment pending verification' in source
-    for key in ['senate','senate_cloture_log','house_passage_vote','senate_received_text','enacted_law']:
+    policy = snap['policy_legislative_review']
+    assert snap['congressional_watch']['status'] == watch['status'] == policy['status']
+    assert watch['status'] in source and watch['stage'] in source
+    assert watch['stage'] == 'Presented to President · Enactment unverified'
+    assert 'Senate procedural vote · Interim step' in source
+    assert 'Final Senate passage and enactment pending verification' not in source
+    events = [e for e in watch['events'] if e.get('measure') == 'H.R. 11270']
+    for roll, date, yeas, nays, key in [
+        (307, '2026-12-14', 83, 6, 'senate_cloture_vote'),
+        (315, '2026-12-17', 92, 7, 'senate_bill_cloture_vote'),
+        (317, '2026-12-18', 88, 9, 'senate_passage_vote'),
+    ]:
+        vote, = [e for e in events if e.get('roll_call') == roll]
+        assert (vote['date'], vote['yeas'], vote['nays']) == (date, yeas, nays)
+        assert vote['source'] == watch['sources'][key] and vote['not_voting'] == 100 - yeas - nays
+    latest = watch['latest_vote']
+    assert latest == [e for e in events if 'roll_call' in e][-1] and latest['roll_call'] == 317
+    assert all(latest[k] == v for k, v in policy['senate_passage'].items())
+    assert latest['detail'] in source and 'roll call 317' in watch['verification']['senate_passage']
+    for key, date in [('presidential_presentment', '2026-12-18'), ('enrollment', '2026-12-19')]:
+        record = watch[key]
+        assert record == policy[key] and record['date'] == date
+        assert any(e['date'] == date and e['source'] == record['source'] for e in events)
+    assert watch['enactment_status'] == policy['enactment_status'] == 'unverified'
+    assert 'remain unverified' in watch['verification']['enactment']
+    for key in ['presidential_signature', 'public_law_number']:
+        assert watch[key] is None and policy[key] is None
+    costs = watch['benefit_cost_sharing']
+    assert costs['current_law']['general_start'] == '2027-10-01'
+    assert costs['proposed']['general_start'] == '2029-10-01' and costs['administration']['state_share'] == 0.75
+    for key in ['senate', 'senate_cloture_log', 'house_passage_vote', 'senate_received_text',
+                'enacted_law', 'senate_passage_vote', 'congress_gov_actions', 'enrolled_bill']:
         assert watch['sources'][key] in source
     for row in facts('data/payment-accuracy.json')['rows'][1:]:
         assert round(row['louisiana_overpayment_pct'] + row['louisiana_underpayment_pct'],2) == row['louisiana_per_pct']

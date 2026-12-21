@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-16",
-  "status": "The House passed H.R. 11270 by 376 to 43 on December 11. The Senate invoked cloture on the motion to proceed by 83 to 6 on December 14, approved the motion to proceed by voice vote on December 15, and Majority Leader Thune filed cloture on the bill itself. Final Senate passage and enactment remain pending verification. Section 4102 in the Senate received text would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029. The separate 75% state administrative share remains in effect.",
+  "reviewed_at": "2026-12-21T17:46:49-06:00",
+  "status": "Presented to President December 18, 2026; enrollment dated December 19, 2026. Presidential signature, enactment and public law number remain unverified. Official sources: Congress.gov and GovInfo.",
   "events": [
     {
       "date": "2026-12-09",
@@ -230,6 +230,52 @@
       "measure": "H.R. 11270",
       "stage": "Senate considering bill; cloture filed on legislation",
       "source": "https://www.periodicalpress.senate.gov/tuesday-december-15-2026-2/"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "10:00 CST",
+      "time_basis": "The Senate roll call record lists 11:00 a.m. Eastern.",
+      "title": "Senate limits debate on the Farm Bill",
+      "detail": "The Senate voted 92 to 7 to invoke cloture on H.R. 11270 itself. A separate vote was required for passage.",
+      "measure": "H.R. 11270",
+      "stage": "Senate invoked cloture on the bill",
+      "roll_call": 315,
+      "yeas": 92,
+      "nays": 7,
+      "not_voting": 1,
+      "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.htm",
+      "event_at": "2026-12-17T10:00-06:00"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "09:03 CST",
+      "time_basis": "The Senate roll call record lists 10:03 a.m. Eastern.",
+      "title": "Senate passes the Farm Bill",
+      "detail": "The Senate passed H.R. 11270 without amendment by 88 to 9.",
+      "measure": "H.R. 11270",
+      "stage": "Passed Senate without amendment",
+      "roll_call": 317,
+      "yeas": 88,
+      "nays": 9,
+      "not_voting": 3,
+      "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+      "event_at": "2026-12-18T09:03-06:00"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Bill presented to the President",
+      "detail": "Congress.gov records presentment to the President on December 18, 2026.",
+      "measure": "H.R. 11270",
+      "stage": "Presented to President",
+      "source": "https://www.congress.gov/bill/119th-congress/house-bill/11270/all-actions"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Enrolled bill dated December 19",
+      "detail": "GovInfo dates the enrolled text of H.R. 11270 December 19, 2026. Enrollment alone does not establish enactment.",
+      "measure": "H.R. 11270",
+      "stage": "Enrolled text dated",
+      "source": "https://www.govinfo.gov/app/details/BILLS-119hr11270enr"
     }
   ],
   "sources": {
@@ -262,37 +308,47 @@
     "senate_december_15_log": "https://www.periodicalpress.senate.gov/tuesday-december-15-2026-2/",
     "senate_december_15_schedule": "https://www.democrats.senate.gov/2026/12/14/schedule-for-tuesday-december-15-2026",
     "bbce_proposed_rule": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22936.htm",
-    "senate_december_16_schedule": "https://www.democrats.senate.gov/2026/12/15/schedule-for-wednesday-december-16-2026"
+    "senate_december_16_schedule": "https://www.democrats.senate.gov/2026/12/15/schedule-for-wednesday-december-16-2026",
+    "congress_gov_actions": "https://www.congress.gov/bill/119th-congress/house-bill/11270/all-actions",
+    "enrolled_bill": "https://www.govinfo.gov/app/details/BILLS-119hr11270enr",
+    "senate_passage_vote": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+    "senate_bill_cloture_vote": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.htm",
+    "enrolled_text": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/pdf/BILLS-119hr11270enr.pdf",
+    "public_laws": "https://www.congress.gov/public-laws/119th-congress",
+    "white_house": "https://www.whitehouse.gov/briefings-statements/"
   },
   "previous_review": {
-    "reviewed_at": "2026-12-11T12:52:00-06:00",
-    "status": "House passed H.R. 11270 on December 11 at 9:54:22 a.m. CST, 376 yeas to 43 nays (roll call 355). The House Clerk floor record reconfirms passage under a closed rule. Section 4102 in the introduced text proposes moving the general benefit cost share start to October 1, 2029 (FY2030), using FY2027 payment error rates for the initial year. Senate receipt, passage and enactment are not verified. The December 11 Senate vote 303 concerns cloture on H.R. 1520, not the Farm Bill. Current law retains the general October 1, 2027 start, subject to statutory exceptions. The 75 percent state administrative share is separate and unchanged by the proposed benefit delay.",
+    "reviewed_at": "2026-12-16",
+    "status": "The House passed H.R. 11270 by 376 to 43 on December 11. The Senate invoked cloture on the motion to proceed by 83 to 6 on December 14, approved the motion to proceed by voice vote on December 15, and Majority Leader Thune filed cloture on the bill itself. Final Senate passage and enactment remain pending verification. Section 4102 in the Senate received text would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029. The separate 75% state administrative share remains in effect.",
     "verification": {
-      "house_floor_latest": "2026-12-11T10:28:07-06:00",
-      "congress_gov": "direct retrieval blocked",
-      "roll_call_detail": "reported accessible during 12:35 p.m. review; repeat direct retrieval unsuccessful; official floor summary reconfirms 376 to 43",
-      "introduced_section_4102": "pages 322 and 323 visually verified",
-      "engrossed_text": "not independently retrieved",
-      "senate_receipt": "not verified",
-      "senate_passage": "not verified",
-      "enactment": "not verified",
-      "senate_vote_303": "H.R. 1520 cloture, not H.R. 11270",
-      "senate_committee_status": "negotiated December 6 text, corrected December 8"
+      "house_passage": "December 11, 2026. The House Clerk reports 376 yeas and 43 nays on vote 355.",
+      "roll_call_detail": "House roll call 355 and Senate roll call 307 verified directly.",
+      "engrossed_text": "Section 4102 verified in the House engrossed text.",
+      "senate_receipt": "The Senate received H.R. 11270 and read it twice on December 11, 2026.",
+      "senate_received_text": "Section 4102 verified in the text received by the Senate on December 11, 2026.",
+      "senate_cloture": "On December 14 the Senate invoked cloture on the motion to proceed by 83 to 6. The vote limited debate on taking up the bill.",
+      "senate_passage": "Pending at the December 16 review.",
+      "enactment": "Pending at the December 16 review.",
+      "congress_gov": "Direct retrieval unavailable. Verification used the House Clerk, Senate floor records, Senate votes and GovInfo.",
+      "senate_motion_to_proceed": "Approved by voice vote December 15, 2026.",
+      "senate_bill_cloture": "Filed December 15, 2026; vote pending verification.",
+      "amendment_verification": "Individual amendment texts and December 16 filing deadline not independently retrieved during this update."
     }
   },
   "verification": {
     "house_passage": "December 11, 2026. The House Clerk reports 376 yeas and 43 nays on vote 355.",
-    "roll_call_detail": "House roll call 355 and Senate roll call 307 verified directly.",
+    "roll_call_detail": "House roll call 355 and Senate roll calls 307, 315 and 317 concern H.R. 11270.",
     "engrossed_text": "Section 4102 verified in the House engrossed text.",
     "senate_receipt": "The Senate received H.R. 11270 and read it twice on December 11, 2026.",
     "senate_received_text": "Section 4102 verified in the text received by the Senate on December 11, 2026.",
     "senate_cloture": "On December 14 the Senate invoked cloture on the motion to proceed by 83 to 6. The vote limited debate on taking up the bill.",
-    "senate_passage": "Pending at the December 16 review.",
-    "enactment": "Pending at the December 16 review.",
-    "congress_gov": "Direct retrieval unavailable. Verification used the House Clerk, Senate floor records, Senate votes and GovInfo.",
+    "senate_passage": "The Senate passed H.R. 11270 without amendment by 88 to 9 on December 18, 2026 on roll call 317.",
+    "enactment": "Presidential signature, enactment and public law number remain unverified as of December 21, 2026.",
+    "congress_gov": "Congress.gov lists presentment to the President on December 18, 2026 as the latest action.",
     "senate_motion_to_proceed": "Approved by voice vote December 15, 2026.",
-    "senate_bill_cloture": "Filed December 15, 2026; vote pending verification.",
-    "amendment_verification": "Individual amendment texts and December 16 filing deadline not independently retrieved during this update."
+    "senate_bill_cloture": "Filed December 15. On December 17 the Senate invoked cloture on the bill by 92 to 7 on roll call 315.",
+    "amendment_verification": "Congress.gov records that Senate amendments 7097 through 7099 fell on December 17. Amendment 7095 was withdrawn and 7096 fell on December 18.",
+    "enrolled_text": "Section 4102 on page 123 of the enrolled bill would move the general start of benefit cost sharing to federal fiscal year 2030 and use the payment error rate from the third preceding fiscal year."
   },
   "review_history": [
     {
@@ -331,6 +387,24 @@
         "senate_vote_303": "H.R. 1520 cloture, not H.R. 11270",
         "senate_committee_status": "negotiated December 6 text, corrected December 8"
       }
+    },
+    {
+      "reviewed_at": "2026-12-16",
+      "status": "The House passed H.R. 11270 by 376 to 43 on December 11. The Senate invoked cloture on the motion to proceed by 83 to 6 on December 14, approved the motion to proceed by voice vote on December 15, and Majority Leader Thune filed cloture on the bill itself. Final Senate passage and enactment remain pending verification. Section 4102 in the Senate received text would move the general start of SNAP benefit cost sharing from October 1, 2027 to October 1, 2029. The separate 75% state administrative share remains in effect.",
+      "verification": {
+        "house_passage": "December 11, 2026. The House Clerk reports 376 yeas and 43 nays on vote 355.",
+        "roll_call_detail": "House roll call 355 and Senate roll call 307 verified directly.",
+        "engrossed_text": "Section 4102 verified in the House engrossed text.",
+        "senate_receipt": "The Senate received H.R. 11270 and read it twice on December 11, 2026.",
+        "senate_received_text": "Section 4102 verified in the text received by the Senate on December 11, 2026.",
+        "senate_cloture": "On December 14 the Senate invoked cloture on the motion to proceed by 83 to 6. The vote limited debate on taking up the bill.",
+        "senate_passage": "Pending at the December 16 review.",
+        "enactment": "Pending at the December 16 review.",
+        "congress_gov": "Direct retrieval unavailable. Verification used the House Clerk, Senate floor records, Senate votes and GovInfo.",
+        "senate_motion_to_proceed": "Approved by voice vote December 15, 2026.",
+        "senate_bill_cloture": "Filed December 15, 2026; vote pending verification.",
+        "amendment_verification": "Individual amendment texts and December 16 filing deadline not independently retrieved during this update."
+      }
     }
   ],
   "related_senate_proceedings": {
@@ -344,23 +418,22 @@
     "source": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm"
   },
   "measure": "H.R. 11270",
-  "stage": "Senate considering bill; cloture filed on legislation",
-  "review_basis": "December 15 floor log confirms the voice vote and cloture filing. Roll call 307 remains the latest recorded Farm Bill roll call. Individual amendment texts and the amendment deadline were not independently retrieved during the December 16 update.",
+  "stage": "Presented to President · Enactment unverified",
+  "review_basis": "Congress.gov records presentment on December 18. GovInfo dates the enrolled bill December 19. Neither record establishes presidential signature or enactment.",
   "latest_vote": {
-    "date": "2026-12-14",
-    "time": "16:22 CST",
-    "time_basis": "The Senate roll call record lists 5:22 p.m. Eastern. The Senate Press Gallery logged the result at 6:33 p.m. Eastern.",
-    "title": "Senate limits debate on taking up the Farm Bill",
-    "detail": "The Senate voted 83 to 6 to invoke cloture on the motion to proceed to H.R. 11270. Final passage requires separate Senate action.",
+    "date": "2026-12-18",
+    "time": "09:03 CST",
+    "time_basis": "The Senate roll call record lists 10:03 a.m. Eastern.",
+    "title": "Senate passes the Farm Bill",
+    "detail": "The Senate passed H.R. 11270 without amendment by 88 to 9.",
     "measure": "H.R. 11270",
-    "stage": "Senate invoked cloture on the motion to proceed",
-    "roll_call": 307,
-    "yeas": 83,
-    "nays": 6,
-    "not_voting": 11,
-    "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00307.htm",
-    "result_source": "https://www.dailypress.senate.gov/monday-december-14-2026/",
-    "event_at": "2026-12-14T16:22-06:00"
+    "stage": "Passed Senate without amendment",
+    "roll_call": 317,
+    "yeas": 88,
+    "nays": 9,
+    "not_voting": 3,
+    "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+    "event_at": "2026-12-18T09:03-06:00"
   },
   "benefit_cost_sharing": {
     "current_law": {
@@ -377,12 +450,12 @@
     },
     "proposed": {
       "authority": "H.R. 11270, section 4102",
-      "status": "Pending",
+      "status": "Enrolled, enactment unverified",
       "general_start": "2029-10-01",
       "first_federal_fiscal_year": 2030,
       "first_year_payment_error_rate_year": 2027,
       "calculation": "Use the payment error rate from the third preceding federal fiscal year.",
-      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-119hr11270rds.htm"
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/pdf/BILLS-119hr11270enr.pdf#page=123"
     },
     "administration": {
       "authority": "Section 10106 of H.R. 1 as enacted July 4, 2025",
@@ -400,5 +473,50 @@
     "published_comment_deadline": "2026-12-10",
     "description": "USDA listed December 10 as the deadline for comments to receive assured consideration. The review found no extension or final rule.",
     "source": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22936.htm"
+  },
+  "presidential_presentment": {
+    "date": "2026-12-18",
+    "source": "https://www.congress.gov/bill/119th-congress/house-bill/11270/all-actions"
+  },
+  "enrollment": {
+    "date": "2026-12-19",
+    "source": "https://www.govinfo.gov/app/details/BILLS-119hr11270enr"
+  },
+  "presidential_signature": null,
+  "public_law_number": null,
+  "enactment_status": "unverified",
+  "source_checks": {
+    "congress_gov_actions": {
+      "retrieved_at": "2026-12-21T17:46:47-06:00",
+      "sha256": "b86826115647792375f436563a4a1d42eee6df1018227ff2074c00d8e5a898cb"
+    },
+    "enrolled_bill": {
+      "retrieved_at": "2026-12-21T17:46:46-06:00",
+      "sha256": "b31d9534e7ca4b9d5b253cf70a1457583b59e892095b13046d9351b40624605d"
+    },
+    "senate_passage_vote": {
+      "retrieved_at": "2026-12-21T17:46:47-06:00",
+      "sha256": "51660cf8228f4a0b99e196d10d51c7febaf8f184b2c838496ca660417f79d657"
+    },
+    "senate_cloture_vote": {
+      "retrieved_at": "2026-12-21T17:46:46-06:00",
+      "sha256": "1dd2ed53dba2e73b8dff2e138b5bd66a9c3a2bcdf38933d2d175ab5d60a2998c"
+    },
+    "senate_bill_cloture_vote": {
+      "retrieved_at": "2026-12-21T17:46:46-06:00",
+      "sha256": "23a6f5c457b65c9158df8b54cc7ba3e78d0cd31668187c3ef97bb55e834c0828"
+    },
+    "enrolled_text": {
+      "retrieved_at": "2026-12-21T17:46:47-06:00",
+      "sha256": "d865009fbce88e62c98339d6aec3dc6f4dd1ef8d7bcf45139bcbca093e9270de"
+    },
+    "public_laws": {
+      "retrieved_at": "2026-12-21T17:46:47-06:00",
+      "sha256": "9e84cf320afa97fcb843935b9fd26cb6c4e831c3305eb7ffa5a51c618b0a46ef"
+    },
+    "white_house": {
+      "retrieved_at": "2026-12-21T17:46:49-06:00",
+      "sha256": "966558b7310dc3b06dc9bb97bf7c835684ce5817379b9371cc2b22836f9d144c"
+    }
   }
 }
