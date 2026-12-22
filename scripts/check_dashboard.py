@@ -116,13 +116,13 @@ def main():
     action = source.partition('<article id="action"')[2].partition('</article>')[0]
     assert action.count('<aside class="auditor"') == 1
     auditor = action.partition('<aside class="auditor"')[2].partition('</aside>')[0]
-    for phrase in ('December 2026 Legislative Auditor Snapshot', 'Matter 5', 'Benefits Bridge',
-                   'February 8, 2027 at 5 p.m.', 'February 15, 2027', 'February 1, 2028'):
+    assert '|' not in auditor and auditor.count('<div class="audit-item">') == 3
+    for phrase in ('What the State Auditor Found', 'Louisiana still lacks consistent measures',
+                   'Benefits Bridge', 'Key 2027 deadlines', 'February 8', 'February 15', 'February 1, 2028'):
         assert auditor.count(phrase) == action.count(phrase) == 1, phrase
     workforce_note = (
-        'Separate parish level workforce outcomes are due <time datetime="2027-02-15">February 15, 2027</time> under '
-        '<a href="https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1479586#page=8">'
-        'Act 313 (La. R.S. 23:2065.1)</a>.'
+        'A separate parish workforce report is due '
+        '<a href="https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1479586#page=8">February 15</a>.'
     )
     assert auditor.count(workforce_note) == source.count(workforce_note) == 1
     public = source.replace(workforce_note, '', 1)
