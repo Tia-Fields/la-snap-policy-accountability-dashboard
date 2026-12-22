@@ -19,15 +19,12 @@
   <meta name="twitter:description" content="Louisiana SNAP dashboard by Tia Fields, Safety Net Policy Analyst at Invest in Louisiana. Development and coding, research, policy analysis and spatial analysis.">
   <link rel="preload" href="fonts/antonio.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/hind-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="dashboard.css?v=2b4922006b">
+  <link rel="stylesheet" href="dashboard.css?v=2fb7eb70fe">
   <style>
     .field :is(input,select):not([aria-invalid=true]) {border-color:#718c81}
     @media screen and (min-width:976px) {
       .mast-inner nav {min-width:0;flex-wrap:wrap;align-content:center;row-gap:0}
       .mast-inner .brand {min-width:125px}
-    }
-    @media print {
-      #action .source {line-height:1.35;margin-top:.5rem}
     }
   </style>
   <script src="dashboard.js" defer></script>
@@ -235,7 +232,28 @@
     <h2 id="closures-title">Three in four recorded closures were procedural</h2>
     <p class="lede">LDH recorded 242,560 procedural closures among 322,048 closure events effective August 2025 through July 2026. A household can appear more than once. A procedural code alone cannot establish an error or a loss of eligibility.</p>
     <p class="note"><span class="status gap">Compromised or Gapped Records</span> How often do households regain SNAP after a procedural closure, and how many days pass before benefits are available again? Published closure counts do not answer either question.</p>
-    <div class="grid-2 oversight">
+    <article id="action" class="grid-2 oversight">
+      <aside class="auditor" aria-labelledby="auditor-title">
+        <h3 id="auditor-title">December 2026 Legislative Auditor Snapshot</h3>
+        <p class="source">LLA Informational Report 40250017 | <time datetime="2026-12-16">December 16, 2026</time> | <span>Verified Oversight Context</span></p>
+        <ol>
+          <li><strong>Outcome Metrics Missing</strong> Matter 5 remains "Not Yet Implemented." Reviewed public assistance programs still lack meaningful outcome based performance targets (report page 35).</li>
+          <li><strong>Separate Eligibility Systems</strong> LITE (SNAP, FITAP, KCSP) and LA MEDS (Medicaid) do not share data automatically. The proposed Benefits Bridge portal unifies front door application intake only, not backend eligibility processing (report pages 43 and 44).</li>
+          <li><strong>Active 2027 Oversight Clock</strong> Midyear performance reports are due <a href="https://www.doa.louisiana.gov/doa/opb/performance/">February 8, 2027 at 5 p.m.</a> under <a href="https://www.legis.la.gov/legis/Law.aspx?d=96659">La. R.S. 39:87.3</a>, with JLCB authority to seek LLA verification. Separate parish level workforce outcomes are due <time datetime="2027-02-15">February 15, 2027</time> under <a href="https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1479586#page=8">Act 313 (La. R.S. 23:2065.1)</a>.</li>
+        </ol>
+        <p class="source auditor-note"><span>Informational report conducted outside Government Auditing Standards; relies largely on agency submissions. The proposed House study report date remains <strong>February 1, 2028</strong>.</span> <a href="https://app.lla.state.la.us/publicreports.nsf/0/6b5bf45bfba5716686258ecf0074b96e/$file/0000c52b.pdf">Read the LLA report (PDF)</a></p>
+      </aside>
+      <div class="panel study">
+        <span class="status model">Policy option · Proposed</span>
+        <h3>2027 Louisiana House Study Resolution</h3>
+        <p>The House could ask LDH to study procedural terminations, administrative accuracy and federal payment error exposure.</p>
+        <ul>
+          <li>Count children affected. Report returns within 30, 60 and 90 days separately for reinstatements and new applications. Count days from the first missed issuance to the date benefits become available. Show cases still waiting.</li>
+          <li>Review notices, interviews and verification requests. Separate agency errors from other reasons for closure.</li>
+          <li>Assess payment accuracy separately. Estimate the cost of reopening cases and compare corrective options.</li>
+        </ul>
+        <p class="deadline">Request one public report to the House Committees on Health and Welfare and Appropriations before the 2028 Regular Session.</p>
+      </div>
       <figure class="panel">
         <figcaption><h3>Recorded reasons for closure</h3>All ages · August 2025 through July 2026</figcaption>
         <ul class="bars">
@@ -247,21 +265,7 @@
         </ul>
         <p class="source">Calculated from <a href="https://ldh.la.gov/assets/docs/searchable/OFS/Statistics/Stats25-26/SNAP/fy2026_FS_Closures.pdf">LDH monthly closure reports</a> · <a href="data/closure-events-monthly.csv" download>Monthly events (CSV)</a></p>
       </figure>
-      <article id="action" class="panel study">
-        <span class="status model">Policy option · Proposed</span>
-        <h3>2027 Louisiana House Study Resolution</h3>
-        <p>The House could ask LDH to study procedural terminations, administrative accuracy and federal payment error exposure.</p>
-        <ul>
-          <li>Count children affected. Report returns within 30, 60 and 90 days separately for reinstatements and new applications. Count days from the first missed issuance to the date benefits become available. Show cases still waiting.</li>
-          <li>Review notices, interviews and verification requests. Separate agency errors from other reasons for closure.</li>
-          <li>Assess payment accuracy separately. Estimate the cost of reopening cases and compare corrective options.</li>
-        </ul>
-        <p class="deadline">Request one public report by <strong>February 1, 2028</strong>, before the 2028 Regular Session, to the House Committees on Health and Welfare and Appropriations.</p>
-        <p class="source"><span class="status">Verified Actuals</span> Under <a href="https://www.legis.la.gov/legis/Law.aspx?d=96659">La. R.S. 39:87.3</a>, midyear performance reports are due <a href="https://www.doa.louisiana.gov/doa/opb/performance/">February 8, 2027 at 5 p.m. Central</a>, and the Joint Legislative Committee on the Budget may request additional information and verification by the Louisiana Legislative Auditor (LLA).</p>
-        <p class="source"><strong>Related workforce deadline</strong> · <a href="https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1479586#page=8">Act 313 of 2026 (La. R.S. 23:2065.1)</a> requires the first annual report by February 15, 2027 on parish level workforce outcomes, not SNAP eligibility or legislative district participation.</p>
-        <p class="source"><span class="status">Verified Actuals</span> The LLA’s <a href="https://app.lla.state.la.us/publicreports.nsf/0/6b5bf45bfba5716686258ecf0074b96e/$file/0000c52b.pdf?openelement&amp;.7773098">December 16, 2026 informational report</a> on HR 241 (Audit Control 40250017), prepared outside Government Auditing Standards, lists the recommendation for outcome measures and targets across programs as “Not Yet Implemented” (Matter 5, page 35). In December 2026, LITE (SNAP, FITAP and KCSP) and LA MEDS (Medicaid) did not share data automatically, and the proposed Benefits Bridge would combine intake only, keeping eligibility systems separate (pages 43 and 44).</p>
-      </article>
-    </div>
+    </article>
     <p class="note warning"><span class="status gap">Data gap</span> December 2025 and February 2026 have matching category totals but different detailed codes. Both months remain in the calculation. Excluding February as a sensitivity check yields 74.8%. The available reports do not establish duplication.</p>
     <details>
       <summary>What the records can tell us about churn</summary>

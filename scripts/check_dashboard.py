@@ -112,16 +112,19 @@ def main():
     for name in doc.paths:
         assert (ROOT / name).is_file(), name
     assert '@@' not in source and source.count('February 1, 2028') == 1
-    # Exempt only the cited workforce deadline in the study panel from the geography check.
+    # Exempt only the cited workforce deadline in the auditor snapshot.
     action = source.partition('<article id="action"')[2].partition('</article>')[0]
+    assert action.count('<aside class="auditor"') == 1
+    auditor = action.partition('<aside class="auditor"')[2].partition('</aside>')[0]
+    for phrase in ('December 2026 Legislative Auditor Snapshot', 'Matter 5', 'Benefits Bridge',
+                   'February 8, 2027 at 5 p.m.', 'February 15, 2027', 'February 1, 2028'):
+        assert auditor.count(phrase) == action.count(phrase) == 1, phrase
     workforce_note = (
+        'Separate parish level workforce outcomes are due <time datetime="2027-02-15">February 15, 2027</time> under '
         '<a href="https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1479586#page=8">'
-        'Act 313 of 2026 (La. R.S. 23:2065.1)</a> requires the first annual report by '
-        'February 15, 2027 on parish level workforce outcomes, not SNAP eligibility '
-        'or legislative district participation.'
+        'Act 313 (La. R.S. 23:2065.1)</a>.'
     )
-    assert 'February 8, 2027 at 5 p.m. Central' in action
-    assert action.count(workforce_note) == source.count(workforce_note) == 1
+    assert auditor.count(workforce_note) == source.count(workforce_note) == 1
     public = source.replace(workforce_note, '', 1)
     public += read('dashboard.js') + read('dashboard.css') + read('cep-exposure.js') + read('fiscal-simulator.js')
     assert not re.search(r'parish|legislative[\s_-]+district|district-brief|HOUSE_GEO|SENATE_GEO|'
